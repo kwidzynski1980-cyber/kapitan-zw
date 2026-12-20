@@ -3,14 +3,34 @@ export const DZIEN = 86400000;
 export const PROG = 0.6;
 const PRZERWY = [2, 5, 12, 30, 60]; // dni do kolejnej powtórki po kolejnych poprawnych odpowiedziach
 
-export function zbudujBaze(json) {
-  const dzialy = json.map((d, i) => ({ i, nazwa: d.dzial, funkcja: i < 3 ? 1 : 2, ids: d.pytania.map((p) => `${i + 1}-${p.nr}`) }));
-  const pytania = {};
-  json.forEach((d, i) => d.pytania.forEach((p) => { pytania[`${i + 1}-${p.nr}`] = { ...p, id: `${i + 1}-${p.nr}`, dzial: i }; }));
-  return { dzialy, pytania };
+// Dwa zestawy: CMK (urzędowa baza, id "1-5") i dodatkowe z aplikacji Baza Pytań (id "d123").
+export function zbudujBaze(cmk, dod) {
+  const pytania = {}, zestawy = {};
+  const dodaj = (z, nazwa, json, grupa, skrot, id) => {
+    const dzialy = json.map((d, i) => {
+      const ids = d.pytania.map((p) => { const x = id(d, i, p); pytania[x] = { ...p, id: x, z, dzial: i }; return x; });
+      return { z, i, nazwa: d.dzial, grupa: grupa(d, i), skrot: skrot(d), ids };
+    });
+    zestawy[z] = { z, nazwa, dzialy, grupy: [...new Set(dzialy.map((d) => d.grupa))], ids: dzialy.flatMap((d) => d.ids) };
+  };
+  dodaj('cmk', 'Pytania CMK', cmk, (d, i) => `Funkcja ${i < 3 ? 1 : 2}`, () => '', (d, i, p) => `${i + 1}-${p.nr}`);
+  dodaj('dod', 'Pytania dodatkowe', dod || [], (d) => d.grupa, (d) => d.skrot, (d, i, p) => `d${p.id}`);
+  return { zestawy, pytania };
 }
 
-export const pustyStan = () => ({ v: 1, q: {}, egzaminy: [], sesja: null, ostatnia: null, motyw: 'auto' });
+export const pustyStan = (teraz = Date.now()) => ({ v: 1, q: {}, egzaminy: [], sesja: null, ostatnia: null, motyw: 'auto', stat: { czas: 0, odp: 0, od: teraz } });
+
+// Starsze zapisy nie miały statystyk: liczbę odpowiedzi da się odtworzyć, czasu nie.
+export function uzupelnij(d, teraz) {
+  const st = { ...pustyStan(teraz), ...d };
+  if (!d.stat) st.stat = { czas: 0, odp: Object.values(st.q).reduce((s, w) => s + w.ok + w.zle, 0), od: teraz };
+  return st;
+}
+
+export function czasSlownie(ms) {
+  const m = Math.floor(ms / 60000), h = Math.floor(m / 60);
+  return h ? `${h} godz. ${m % 60} min` : `${m} min`;
+}
 
 // Zwraca nowy wpis postępu: s = seria poprawnych, t = termin powtórki (ms), ok/zle = liczniki.
 export function ocen(wpis, dobrze, teraz) {
@@ -71,15 +91,49 @@ export function czas(ms) {
 
 // Kopia zapasowa pochodzi z pliku, więc przepuszczamy tylko znane pytania i poprawne typy.
 export function wczytajKopie(tekst, pytania) {
+  const znane = typeof pytania === 'function' ? pytania : (id) => Object.hasOwn(pytania, id);
   const d = JSON.parse(tekst);
   if (!d || d.v !== 1 || typeof d.q !== 'object' || !d.q) throw new Error('zły format');
   const liczba = (x) => Number.isFinite(x) && x >= 0;
   const st = pustyStan();
+  delete st.stat;
   for (const [id, w] of Object.entries(d.q)) {
-    if (Object.hasOwn(pytania, id) && w && [w.s, w.t, w.ok, w.zle].every(liczba)) st.q[id] = { s: w.s, t: w.t, ok: w.ok, zle: w.zle };
+    if (znane(id) && w && [w.s, w.t, w.ok, w.zle].every(liczba)) st.q[id] = { s: w.s, t: w.t, ok: w.ok, zle: w.zle };
   }
-  st.egzaminy = (Array.isArray(d.egzaminy) ? d.egzaminy : []).filter((e) => e && liczba(e.ts) && liczba(e.czas) && typeof e.tytul === 'string' && Array.isArray(e.ids) && e.ids.length && e.ids.every((id) => Object.hasOwn(pytania, id)) && e.odp && typeof e.odp === 'object')
+  st.egzaminy = (Array.isArray(d.egzaminy) ? d.egzaminy : []).filter((e) => e && liczba(e.ts) && liczba(e.czas) && typeof e.tytul === 'string' && Array.isArray(e.ids) && e.ids.length && e.ids.every(znane) && e.odp && typeof e.odp === 'object')
     .slice(0, 50).map((e) => ({ ts: e.ts, czas: e.czas, tytul: e.tytul.slice(0, 80), rodzaj: 'egzamin', ids: e.ids, odp: Object.fromEntries(e.ids.filter((id) => 'ABCD'.includes(e.odp[id] || '-')).map((id) => [id, e.odp[id]])) }));
   if (['auto', 'jasny', 'ciemny'].includes(d.motyw)) st.motyw = d.motyw;
+  const t = d.stat;
+  st.stat = t && [t.czas, t.odp, t.od].every(liczba) ? { czas: t.czas, odp: t.odp, od: t.od } : { czas: 0, odp: Object.values(st.q).reduce((s, w) => s + w.ok + w.zle, 0), od: Date.now() };
   return st;
+}
+
+// ---------- szyfrowanie pytań dodatkowych ----------
+// Format pliku: "KZW1" + sól (16 B) + IV (12 B) + AES-GCM(gzip(JSON)). Klucz z hasła przez PBKDF2.
+const MAGIA = 'KZW1', ITERACJE = 600000;
+export const normujHaslo = (h) => h.toUpperCase().replace(/[^0-9A-Z]/g, '');
+async function przetworz(dane, strumien) { return new Uint8Array(await new Response(new Blob([dane]).stream().pipeThrough(strumien)).arrayBuffer()); }
+
+export async function kluczZHasla(haslo, sol) {
+  const b = await crypto.subtle.importKey('raw', new TextEncoder().encode(normujHaslo(haslo)), 'PBKDF2', false, ['deriveBits']);
+  return new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: sol, iterations: ITERACJE }, b, 256));
+}
+export const solPliku = (bufor) => new Uint8Array(bufor, 4, 16);
+
+export async function odszyfruj(bufor, kluczSurowy) {
+  const b = new Uint8Array(bufor);
+  if (new TextDecoder().decode(b.slice(0, 4)) !== MAGIA) throw new Error('zły plik');
+  const k = await crypto.subtle.importKey('raw', kluczSurowy, 'AES-GCM', false, ['decrypt']);
+  const gz = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(20, 32) }, k, b.slice(32));
+  return JSON.parse(new TextDecoder().decode(await przetworz(gz, new DecompressionStream('gzip'))));
+}
+
+// IV wyliczamy z klucza i treści: ta sama treść daje ten sam plik, inna treść zawsze inny IV.
+export async function zaszyfruj(obiekt, haslo, sol) {
+  const klucz = await kluczZHasla(haslo, sol);
+  const gz = await przetworz(new TextEncoder().encode(JSON.stringify(obiekt)), new CompressionStream('gzip'));
+  const iv = new Uint8Array(await crypto.subtle.digest('SHA-256', new Uint8Array([...klucz, ...gz]))).slice(0, 12);
+  const k = await crypto.subtle.importKey('raw', klucz, 'AES-GCM', false, ['encrypt']);
+  const szyfr = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, k, gz));
+  return new Uint8Array([...new TextEncoder().encode(MAGIA), ...sol, ...iv, ...szyfr]);
 }

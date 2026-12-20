@@ -1,7 +1,8 @@
 // WERSJA jest ustawiana przez: node przygotuj.mjs
-const WERSJA = '549ae32fbf';
+const WERSJA = '41b95637c6';
 const CACHE = `kapitan-${WERSJA}`, CZCIONKI = 'kapitan-czcionki-1';
-const PLIKI = ['./', 'index.html', 'styl.css', 'aplikacja.js', 'logika.js', 'pytania.json', 'manifest.webmanifest', 'ikony/192.png', 'ikony/512.png'];
+// PLIKI ustawia: node przygotuj.mjs
+const PLIKI = ["./","index.html","styl.css","aplikacja.js","logika.js","pytania.json","dodatkowe.bin","manifest.webmanifest","ikony/192.png","ikony/512.png"];
 const CSS = 'https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Barlow:wght@400;600&display=swap';
 
 // Czcionki są dodatkiem: ich brak nie może zablokować działania offline.
