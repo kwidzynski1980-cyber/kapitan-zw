@@ -1,0 +1,5133 @@
+[
+ {
+  "dzial": "Nawigacja",
+  "pytania": [
+   {
+    "nr": 1,
+    "tresc": "Błąd odwzorowania pozycji obiektu lub nanoszonej przez nawigatora wynika z:",
+    "odpowiedzi": {
+     "A": "różnych elipsoid odniesienia (dla systemów satelitarnych i map nawigacyjnych)",
+     "B": "pomylenia odczytu na skali szerokości geograficznej",
+     "C": "pomylenia odczytu na skali długości geograficznej"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 2,
+    "tresc": "Błędy instrumentalne, powodujące niedokładność wskazań przyrządów pomiarowych, zaliczamy do:",
+    "odpowiedzi": {
+     "A": "błędów systematycznych",
+     "B": "błędów przypadkowych",
+     "C": "błędów grubych"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 3,
+    "tresc": "Błędy, które powstały podczas obserwacji nawigacyjnych jako wynik nieprawidłowego odczytu zaliczamy do:",
+    "odpowiedzi": {
+     "A": "błędów systematycznych",
+     "B": "błędów przypadkowych",
+     "C": "błędów grubych"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 4,
+    "tresc": "Błędy przypadkowe w poszczególnych pomiarach nawigacyjnych:",
+    "odpowiedzi": {
+     "A": "można wyeliminować poprzez zastosowanie poprawek",
+     "B": "można zmniejszyć wartość błędu w końcowym wyniku poprzez zastosowanie serii pomiarów",
+     "C": "można wyeliminować poprzez porównanie pomiarów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 5,
+    "tresc": "By wyróżnić na ekranie wszystkie pojedyncze głębokości równe lub mniejsze od zdefiniowanej wartości, należy w systemie wprowadzić wartość:",
+    "odpowiedzi": {
+     "A": "izobaty bezpieczeństwa (safety contour )",
+     "B": "zapasu wody pod stępką UKC (under keel clearance )",
+     "C": "głębokości bezpiecznej (safety depth )"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 6,
+    "tresc": "Celem prób przeprowadzanych na tzw. mili pomiarowej jest:",
+    "odpowiedzi": {
+     "A": "określenie prędkości statku nad dnem i wyznaczenie współczynnika korekcyjnego logu",
+     "B": "określenie prędkości statku po wodzie i wyznaczenie współczynnika korekcyjnego logu",
+     "C": "określenie prędkości statku po wodzie i wyznaczenie parametrów prądu (jego kierunku i prędkości)"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 7,
+    "tresc": "Co oznacza skrót ECDIS?",
+    "odpowiedzi": {
+     "A": "Electronic Chart Display",
+     "B": "Electronic Chart Display and Information System",
+     "C": "Electric Chart Data International Scheme"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 8,
+    "tresc": "Dewiacja przechyłowa zmienia się:",
+    "odpowiedzi": {
+     "A": "proporcjonalnie do cosinusa kursu",
+     "B": "proporcjonalnie do prędkości statku",
+     "C": "proporcjonalnie do cosinusa podwojonego kursu"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 9,
+    "tresc": "Dla akwenu ograniczonego Rezolucja IMO A.529, Standardy dokładności dla nawigacji :",
+    "odpowiedzi": {
+     "A": "ustala wymagania dokładnościowe bieżącej pozycji statku",
+     "B": "nie ustala wymagań dokładnościowych bieżącej pozycji statku",
+     "C": "wymagania powinny być ustalone przez odpowiednie władze administracyjne"
+    },
+    "klucz": "A",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": "B",
+     "tekst": "Rezolucja A.529 nie podaje wartości dla akwenów ograniczonych. Wymagania zależą od warunków lokalnych."
+    }
+   },
+   {
+    "nr": 10,
+    "tresc": "Dla akwenu otwartego Rezolucja IMO A.529, Standardy dokładności dla nawigacji, określa wymaganą dokładność bieżącej pozycji statku jako:",
+    "odpowiedzi": {
+     "A": "4% odległości od niebezpieczeństwa, nie gorsza jednak niż 4 Mm",
+     "B": "1% odległości od niebezpieczeństwa",
+     "C": "0,5 Mm od niebezpieczeństwa"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 11,
+    "tresc": "Dokładność pozycji określonej z dwóch namiarów:",
+    "odpowiedzi": {
+     "A": "nie zależy od kąta przecięcia się linii pozycyjnych",
+     "B": "zależy wyłącznie od dokładności obu linii",
+     "C": "zależy między innymi od kąta przecięcia się linii pozycyjnych"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 12,
+    "tresc": "Fala pływowa typu bore powstaje na rzekach i estuariach przy pływach:",
+    "odpowiedzi": {
+     "A": "kwadraturowych",
+     "B": "syzygijnych",
+     "C": "przy każdym typie pływów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 13,
+    "tresc": "Flinders Bar służy do:",
+    "odpowiedzi": {
+     "A": "usunięcia dewiacji powstałej od stali miękkiej",
+     "B": "zwiększenia czułości kompasu magnetycznego",
+     "C": "redukcji deklinacji magnetycznej"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 14,
+    "tresc": "Informacje o systemach rozgraniczenia ruchu, trasach głębokowodnych, obszarach których należy unikać (area to be avoided), można znaleźć w publikacji:",
+    "odpowiedzi": {
+     "A": "IMO Guidelines for Voyage Planning",
+     "B": "Ocean Passages for the World",
+     "C": "IMO Ships’ Routeing"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 15,
+    "tresc": "Izobata wybierana przez operatora systemu ECDIS ze zbioru izobat wprowadzonych do SENC wchodząca po wyborze w skład podstawy zobrazowania (Display Base) to:",
+    "odpowiedzi": {
+     "A": "linia brzegowa (coastline)",
+     "B": "izobata płytkiej wody (shallow water contour)",
+     "C": "izobata bezpieczeństwa (safety contour)"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 16,
+    "tresc": "Jaka jest właściwa kolejność dokonywania pomiarów odległości, jeżeli pierwszy obiekt jest na trawersie, a drugi na prawym kącie kursowym np. 20°?",
+    "odpowiedzi": {
+     "A": "pierwsza odległość odczytana dla obiektu na trawersie",
+     "B": "pierwsza odległość odczytana dla obiektu na prawym kącie kursowym 20°",
+     "C": "kolejność pomiaru nie ma znaczenia dla dokładności pozycji"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 17,
+    "tresc": "Jaka jest właściwa kolejność namierzania, jeżeli pierwszy obiekt jest na trawersie, a drugi na prawym kącie kursowym, np. 20°?",
+    "odpowiedzi": {
+     "A": "pierwszy namiar powinien być odczytany dla obiektu na trawersie",
+     "B": "pierwszy namiar powinien być odczytany dla obiektu na prawym kącie kursowym 20°",
+     "C": "kolejność namiarów nie ma znaczenia dla dokładności pozycji"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 18,
+    "tresc": "Jeżeli inspektor PSC zażąda okazania planu podróży w wersji papierowej, kapitan statku:",
+    "odpowiedzi": {
+     "A": "może odmówić, zasłaniając się tajemnicą handlową armatora lub czarterującego",
+     "B": "jest zobowiązany go okazać",
+     "C": "powinien go okazać, jeżeli zezwalają na to procedury ISPS"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 19,
+    "tresc": "Jeżeli z powodu ograniczeń pogodowych lub występowania niebezpieczeństw nawigacyjnych na wyższych szerokościach geograficznych nie można podjąć żeglugi po ortodromie, należy:",
+    "odpowiedzi": {
+     "A": "podjąć żeglugę po loksodromie",
+     "B": "podjąć żeglugę mieszaną",
+     "C": "podjąć żeglugę po krzywej najbardziej zbliżonej do ortodromy"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 20,
+    "tresc": "Kalkulując czas przejścia i wyznaczając ETA w poszczególnych punktach, system ECDIS może uwzględnić:",
+    "odpowiedzi": {
+     "A": "działanie prądów pływowych i powierzchniowych",
+     "B": "charakterystykę prędkościową/prędkość statku",
+     "C": "wydłużenie trasy związane z koniecznością ominięcia obszarów zakazanych"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 21,
+    "tresc": "Krzywą będącą zbiorem wszystkich punktów, w których dany pomiar nawigacyjny ma stałą wartość nazywamy:",
+    "odpowiedzi": {
+     "A": "gradientem izolinii",
+     "B": "linią nawigacyjną",
+     "C": "izolinią"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 22,
+    "tresc": "Który z przykładów będzie oznaczał statek niezdatny do żeglugi:",
+    "odpowiedzi": {
+     "A": "statek z uszkodzonym kompasem magnetycznym",
+     "B": "statek z uszkodzoną wciągarką cumowniczą",
+     "C": "statek z nieszczelnymi pokrywami lukowymi ładowni"
+    },
+    "klucz": "A",
+    "ostrzezenie": {
+     "poziom": "dyskusyjne",
+     "sugerowana": "C",
+     "tekst": "Nieszczelne pokrywy lukowe to także klasyczny przykład niezdatności do żeglugi."
+    }
+   },
+   {
+    "nr": 23,
+    "tresc": "Których z poniższych świateł nie obejmuje Morski System Oznakowania Nawigacyjnego IALA?",
+    "odpowiedzi": {
+     "A": "świateł znaków kardynalnych",
+     "B": "świateł znaków specjalnych",
+     "C": "świateł sektorowych"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 24,
+    "tresc": "Maksymalny odstęp czasu między pozycjami obserwowanymi, określony w rezolucji IMO A. 529, nie zależy od:",
+    "odpowiedzi": {
+     "A": "minimalnej odległości do niebezpieczeństwa nawigacyjnego",
+     "B": "wymaganej dokładności określenia pozycji",
+     "C": "warunków hydrometeorologicznych"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 25,
+    "tresc": "Międzynarodowe standardy dokładności określania pozycji statku podane w rezolucji IMO 529 dzielą żeglugę na:",
+    "odpowiedzi": {
+     "A": "dwie fazy",
+     "B": "trzy fazy",
+     "C": "cztery fazy"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 26,
+    "tresc": "Na której z szerokości geograficznych obserwator widzi Słońce dwukrotnie w zenicie w ciągu roku?",
+    "odpowiedzi": {
+     "A": "23°27′N",
+     "B": "00°",
+     "C": "23°27′S"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 27,
+    "tresc": "Na rzekach, gdzie działają prądy pływowe, najlepszym czasem na zacumowanie bez asysty holowników jest:",
+    "odpowiedzi": {
+     "A": "czas wystąpienia wody wysokiej",
+     "B": "czas martwej wody",
+     "C": "czas odpływu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 28,
+    "tresc": "Najbardziej precyzyjną metodą oceny dokładności pozycji statku jest:",
+    "odpowiedzi": {
+     "A": "błąd kołowy – błąd średni pozycji statku",
+     "B": "elipsa błędów",
+     "C": "równoległobok błędów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 29,
+    "tresc": "Najbliżej pozycji zliczonej leży zawsze:",
+    "odpowiedzi": {
+     "A": "punkt wytyczny metody wysokościowej",
+     "B": "punkt wytyczny metody szerokościowej",
+     "C": "punkt wytyczny metody długościowej"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 30,
+    "tresc": "Największy zysk w żegludze po ortodromie osiąga się, gdy:",
+    "odpowiedzi": {
+     "A": "punkt wyjścia i docelowy leżą na zbliżonej szerokości geograficznej",
+     "B": "punkt wyjścia i docelowy leżą na jednym kole wielkim",
+     "C": "punkt wyjścia i docelowy leżą na zbliżonej, dużej szerokości geograficznej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 31,
+    "tresc": "Obiekty naniesione przez użytkownika w systemie ECDIS będą generowały alarm „niebezpieczeństwo nawigacyjne”, jeżeli:",
+    "odpowiedzi": {
+     "A": "obiekt leży na głębokości mniejszej od izobaty bezpieczeństwa",
+     "B": "obiekt leży na głębokości większej od izobaty bezpieczeństwa",
+     "C": "użytkownik nadał obiektowi atrybut „Danger ”"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 32,
+    "tresc": "Obniżenie widnokręgu powoduje:",
+    "odpowiedzi": {
+     "A": "zaniżenie pomiaru zmierzonej wysokości ciała niebieskiego",
+     "B": "nie wpływa na wartość zmierzonej wysokości ciała niebieskiego",
+     "C": "zawyżenie pomiaru zmierzonej wysokości ciała niebieskiego"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 33,
+    "tresc": "Obserwator będący na biegunie południowym w dniu 23 grudnia widzi Słońce w azymucie:",
+    "odpowiedzi": {
+     "A": "północnym",
+     "B": "południowym",
+     "C": "nie widzi Słońca"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 34,
+    "tresc": "Określając wymaganą głębokość akwenu dla bezpiecznego postoju statku na kotwicy należy uwzględnić:",
+    "odpowiedzi": {
+     "A": "średni poziom morza",
+     "B": "poziom najniższej wody niskiej",
+     "C": "poziom najwyższej wody wysokiej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 35,
+    "tresc": "Optymalizację pogodową planowanej podróży z uwzględnieniem kryterium bezpieczeństwa ładunku może przeprowadzić:",
+    "odpowiedzi": {
+     "A": "kapitan statku korzystając z prognoz pogody, serwisów pogodowego prowadzenia/doradztwa lub programów do optymalizacji trasy",
+     "B": "tylko ośrodek lądowy",
+     "C": "tylko czarterujący statek we współpracy z ośrodkiem pogodowego prowadzenia/doradztwa"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 36,
+    "tresc": "Pływy syzygijne są pływami, które:",
+    "odpowiedzi": {
+     "A": "pojawiają się dwa razy do roku",
+     "B": "mają wody niskie niższe niż średnie wody niskie i wody wysokie wyższe niż średnie wody wysokie",
+     "C": "mają wody niskie wyższe niż średnie wody niskie i wody wysokie niższe niż średnie wody wysokie"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 37,
+    "tresc": "Po czynności kompensacji dewiacji kompasu magnetycznego należy:",
+    "odpowiedzi": {
+     "A": "pozostawić poprzednią tabelę dewiacji",
+     "B": "ponownie określić tabelę dewiacji",
+     "C": "nie należy określać tabeli dewiacji"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 38,
+    "tresc": "Poszczególne współczynniki dewiacji kompensujemy:",
+    "odpowiedzi": {
+     "A": "na kursach, gdzie przyjmują one największe wartości",
+     "B": "na kursach, gdzie przyjmują one najmniejsze wartości",
+     "C": "nie jest istotny dobór kursów podczas kompensacji"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 39,
+    "tresc": "Prowadząc statek kapitan obowiązany jest korzystać z usług pilota, gdy:",
+    "odpowiedzi": {
+     "A": "wymagają tego przepisy lub bezpieczeństwo statku",
+     "B": "uzna to za wskazane",
+     "C": "obie odpowiedzi są właściwe"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 40,
+    "tresc": "Przyspieszenie pływu występuje:",
+    "odpowiedzi": {
+     "A": "w czasie, gdy Księżyc jest w nowiu lub pełni",
+     "B": "gdy Ziemia, Księżyc i Słońce znajdują się w przybliżeniu na jednej linii",
+     "C": "gdy Księżyc znajduje się pomiędzy nowiem a pierwszą kwadrą lub pomiędzy pełnią a trzecią kwadrą"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 41,
+    "tresc": "Przyczyną nierówności dobowych pływów jest:",
+    "odpowiedzi": {
+     "A": "zmiana faz Księżyca",
+     "B": "zmiana odległości Księżyca od Ziemi",
+     "C": "zmiana deklinacji Księżyca"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 42,
+    "tresc": "Statek 5 czerwca znajduje się na półkuli wschodniej; płynąc kursem wschodnim, o godz. 0900 czasu strefowego przekracza Międzynarodową Linię Zmiany Daty (IDL). Proszę wskazać datę i godzinę, która jest w Greenwich, w momencie gdy statek mija granicę IDL:",
+    "odpowiedzi": {
+     "A": "0900, 6 czerwca",
+     "B": "2100, 5 czerwca",
+     "C": "2100, 4 czerwca"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 43,
+    "tresc": "Statek osiadł na mieliźnie, rodzaj dna pozwala na próbę samodzielnego uwolnienia się z mielizny. Największa szansa na uwolnienie się z mielizny przy następnym pływie wystąpi w przypadku, gdy statek wszedł na mieliznę podczas:",
+    "odpowiedzi": {
+     "A": "niskiej wody kwadraturowej",
+     "B": "niskiej wody syzygijnej",
+     "C": "wysokiej wody kwadraturowej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 44,
+    "tresc": "Statek powinien być wyposażony obligatoryjnie w kompas magnetyczny, gdy:",
+    "odpowiedzi": {
+     "A": "jego długość przekracza 12 m",
+     "B": "jego pojemność brutto przekracza 500",
+     "C": "niezależnie od wielkości"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 45,
+    "tresc": "System ECDIS dokonując wstępnej weryfikacji planowanej trasy analizuje:",
+    "odpowiedzi": {
+     "A": "obszary o głębokościach większych od ustawionej wartości izobaty bezpieczeństwa",
+     "B": "tor ruchu statku wyznaczony limitem poprzecznego zejścia z trasy na poszczególnych odcinkach",
+     "C": "planowaną trasę jako zestaw odcinków między punktami zwrotów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 46,
+    "tresc": "System ECDIS dokonuje kontroli planu podróży statku w zakresie naruszenia przez planowaną trasę:",
+    "odpowiedzi": {
+     "A": "domyślnych parametrów bezpieczeństwa specyficznych dla systemu",
+     "B": "parametrów bezpieczeństwa takich, jak: skala bezpieczeństwa, izobata bezpieczeństwa, głębokość bezpieczna, limit zejśćia z trasy, określonych przez operatora",
+     "C": "parametrów bezpieczeństwa zakodowanych w poszczególnych komórkach map ENC"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 47,
+    "tresc": "System ECDIS musi ostrzegać w przypadku:",
+    "odpowiedzi": {
+     "A": "zbliżenia się do lądu",
+     "B": "zbliżenia się do izobaty bezpiecznej",
+     "C": "zbliżenia się do innego statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 48,
+    "tresc": "System ECDIS posiada możliwość:",
+    "odpowiedzi": {
+     "A": "wyznaczenia trasy alternatywnej",
+     "B": "automatycznego ominięcia lądu i obszarów płytkowodnych",
+     "C": "automatycznej korekty limitu zajścia z trasy, jeżeli planowana trasa przebiega zbyt blisko niebezpieczeństw"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 49,
+    "tresc": "Tidal window oznacza:",
+    "odpowiedzi": {
+     "A": "prześwit pod/nad przeszkodami nawigacyjnymi",
+     "B": "przedział czasu, w którym wystąpi założona wysokość pływu",
+     "C": "diagram z krzywą pływów w granicy 5-7 godzin"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 50,
+    "tresc": "Uczestnictwo w systemach zgłaszania na trasie podróży jest:",
+    "odpowiedzi": {
+     "A": "zawsze obowiązkowe",
+     "B": "dowolne, według uznania kapitana statku i zaleceń armatora",
+     "C": "zależy od systemu, należy sprawdzić w odpowiednich wydawnictwach (np. ALRS)"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 51,
+    "tresc": "Układ pływowy, który ukształtowuje się w danym akwenie w wyniku oddziaływania siły Coriolisa, nazywa się:",
+    "odpowiedzi": {
+     "A": "barycentrum",
+     "B": "amfidroma",
+     "C": "fala typu bore"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 52,
+    "tresc": "W jakiej publikacji podane są wskazówki dotyczące treści „Master’s standing orders” ?",
+    "odpowiedzi": {
+     "A": "The Mariner’s Handbook",
+     "B": "SOLAS, Ch V, Regulation14 – Ships’ Manning",
+     "C": "Bridge Procedures Guide"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 53,
+    "tresc": "W niektórych portach świata podczas wody wysokiej, w połowie czasu jej trwania, występuje nieznaczne opadanie pływu. Efekt ten powoduje dłuższy bezruch pływu podczas wody wysokiej. Zjawisko to określane jest mianem:",
+    "odpowiedzi": {
+     "A": "podwójnej wody wysokiej",
+     "B": "pływu typu bore",
+     "C": "pływu mieszanego"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 54,
+    "tresc": "W planie podróży nie ma obowiązku uwzględniania:",
+    "odpowiedzi": {
+     "A": "niezbędnej zmiany prędkości na trasie związanej z występowaniem prądów pływowych, wzrostem zanurzenia przy osiadaniu rufy i występowaniem przechy",
+     "B": "punktów zgłaszania do „Weather Routeing Service ”",
+     "C": "wymagań dotyczących ochrony środowiska morskiego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 55,
+    "tresc": "W przypadku awarii urządzeń elektronicznych współrzędne punktów zwrotu w żegludze po ortodromie można zawsze uzyskać z:",
+    "odpowiedzi": {
+     "A": "publikacji „Ocean Passages For the World”",
+     "B": "publikacji „Routeing Chart”",
+     "C": "mapy gnomonicznej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 56,
+    "tresc": "W przypadku wystąpienia zlodzenia akwenów:",
+    "odpowiedzi": {
+     "A": "niektóre pławy oznakowania nawigacyjnego mogą być czasowo zdejmowane z pozycji",
+     "B": "niektóre SRR (Systemy Rozgraniczenia Ruchu) mogą być okresowo unieważniane",
+     "C": "obie odpowiedzi są właściwe"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 57,
+    "tresc": "Wartość dewiacji magnetycznej można wyznaczyć:",
+    "odpowiedzi": {
+     "A": "na podstawie informacji z róży magnetycznej na mapie",
+     "B": "przez porównanie wskazań kompasu magnetycznego oraz kąta drogi nad dnem",
+     "C": "na podstawie pomiarów na nabieżniku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 58,
+    "tresc": "Wstępna kontrola planu podróży przez system ECDIS nie uwzględnia:",
+    "odpowiedzi": {
+     "A": "zmiany dostępnej głębokości spowodowanej pływami",
+     "B": "obszarów specjalnych",
+     "C": "przecięcia izobaty bezpieczeństwa"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 59,
+    "tresc": "Wymagania w zakresie prowadzenia zapisów dotyczących nawigacji wprowadza:",
+    "odpowiedzi": {
+     "A": "konwencja SOLAS 74, rozdział V/28",
+     "B": "konwencja STCW, Kodeks A/II.1",
+     "C": "konwencja MLC 2006, rozdział III"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 60,
+    "tresc": "Zastosowanie techniki „parallel indexing” w żegludze na wodach ograniczonych pozwala:",
+    "odpowiedzi": {
+     "A": "utrzymać wymaganą minimalną odległość od niebezpieczeństw nawigacyjnych",
+     "B": "wyznaczyć kolejny kurs po zwrocie",
+     "C": "oznaczyć miejsce wyłożenia steru przy zwrocie w kolejnym punkcie trasy (WP)"
+    },
+    "klucz": "A"
+   }
+  ]
+ },
+ {
+  "dzial": "Urządzenia nawigacyjne",
+  "pytania": [
+   {
+    "nr": 1,
+    "tresc": "AIS nie ma zastosowania:",
+    "odpowiedzi": {
+     "A": "do wyznaczania kursu statku",
+     "B": "do celów nawigacyjnych",
+     "C": "do celów informacyjnych państw nadbrzeżnych o statku i jego ładunku",
+     "D": "jako narzędzie VTS"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 2,
+    "tresc": "Czas propagacji sygnału z satelity do odbiornika GPS:",
+    "odpowiedzi": {
+     "A": "oblicza się na podstawie współrzędnych satelity i odbiornika z uwzględnieniem opóźnienia jonosferycznego",
+     "B": "określa się na podstawie przesunięcia czasowego kodu odebranego z satelity względem kodu generowanego w naszym odbiorniku",
+     "C": "zawarty jest w depeszy nawigacyjnej nadawanej przez satelity"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 3,
+    "tresc": "Czy system GMDSS ma zastosowanie do statków żeglugi krajowej?",
+    "odpowiedzi": {
+     "A": "ma zastosowanie dla jednostek o pojemności brutto 3000 i powyżej",
+     "B": "nie, chyba, że dane państwo tak zdecyduje",
+     "C": "nie ma zastosowania",
+     "D": "ma zastosowanie, ale z ograniczeniami wynikającymi z konwencji SOLAS"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 4,
+    "tresc": "Dewiacja inercyjna nie powstaje podczas:",
+    "odpowiedzi": {
+     "A": "zmiany prędkości statku",
+     "B": "zmiany kursu statku",
+     "C": "ruchu statku ze stałą prędkością i kursem"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 5,
+    "tresc": "Dewiacja prędkościowa nie zależy od:",
+    "odpowiedzi": {
+     "A": "prędkości i kursu statku",
+     "B": "szerokości geograficznej",
+     "C": "długości geograficznej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 6,
+    "tresc": "DGPS bazuje na:",
+    "odpowiedzi": {
+     "A": "systemie ECDIS",
+     "B": "współpracy LRiT z AIS",
+     "C": "odbiorniku o znanej pozycji, który wypracowuje poprawki dla poszczególnych satelitów",
+     "D": "poprawkach jonosferycznych"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 7,
+    "tresc": "Do głównych źródeł błędów echosond zaliczyć można:",
+    "odpowiedzi": {
+     "A": "zamianę sygnału akustycznego na elektryczny",
+     "B": "opóźnienie jonosferyczne",
+     "C": "zjawisko prądów morskich",
+     "D": "różnice pomiędzy prędkością użytą do obliczeń, a rzeczywistą prędkością propagacji fali akustycznej w wodzie"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 8,
+    "tresc": "Do pozytywnych właściwości propagacyjnych fal akustycznych zaliczyć można:",
+    "odpowiedzi": {
+     "A": "w przybliżeniu prostoliniową propagację w środowisku wodnym",
+     "B": "brak zdolności odbijania się części emitowanej energii od spotkanych na drodze przeszkód",
+     "C": "bardzo małą prędkość propagacji"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 9,
+    "tresc": "Zasada działania żyrokompasu wykorzystuje między innymi zjawisko:",
+    "odpowiedzi": {
+     "A": "stałej składowej pola magnetycznego Ziemi",
+     "B": "ruchu obrotowego Ziemi",
+     "C": "ruchu Gwiazdy Polarnej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 10,
+    "tresc": "Do zadań przetwornika w echosondzie należy:",
+    "odpowiedzi": {
+     "A": "wyznaczanie czasu od chwili pobudzenia przetwornika nadawczego do chwili odebrania echa",
+     "B": "zamiana sygnału z akustycznego na elektryczny",
+     "C": "wzmacnianie odebranych impulsów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 11,
+    "tresc": "Dobór częstotliwości powtarzania impulsów sondujacych w echosondzie nawigacyjnej zależy od:",
+    "odpowiedzi": {
+     "A": "wartości opóźnienia jonosferycznego",
+     "B": "siły Coriolisa",
+     "C": "przewidywanej głębokości akwenu"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 12,
+    "tresc": "Dokładność pozycji DGPS w stosunku do pozycji GPS jest:",
+    "odpowiedzi": {
+     "A": "około 100 razy większa",
+     "B": "około 50 razy większa",
+     "C": "około 1000 razy większa",
+     "D": "około 10 razy większa"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 13,
+    "tresc": "Funkcję kontroli bezpiecznej drogi statku i unikania kolizji spełnia:",
+    "odpowiedzi": {
+     "A": "odbiornik DGPS",
+     "B": "ARPA",
+     "C": "zintegrowany system nawigacyjny",
+     "D": "odbiornik FURUNO"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 14,
+    "tresc": "Informacjami niezbędnymi do wyznaczenia pozycji w systemie GPS są:",
+    "odpowiedzi": {
+     "A": "różnica odległości od satelitów",
+     "B": "pseudoodległości od anteny odbiornika do satelitów oraz położenie satelitów na orbitach",
+     "C": "sfery ze środkiem w pozycji satelity"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 15,
+    "tresc": "Jakie jest główne zadanie systemu LRiT (Long-Range Identification and Tracking) zainstalowanego na statku?",
+    "odpowiedzi": {
+     "A": "automatyczna wymiana danych nawigacyjnych (pozycja, kurs, prędkość) z innymi statkami znajdującymi się w pobliżu w celu unikania kolizji",
+     "B": "zapewnienie zdalnej identyfikacji i śledzenia pozycji statku przez uprawnione podmioty (np. administracje morskie państw bandery) dla celów bezpieczeństwa i ochrony żeglugi oraz ochrony środowiska morskiego",
+     "C": "natychmiastowe alarmowanie Centrum Koordynacji Ratownictwa Morskiego (MRCC) w przypadku wykrycia sytuacji zagrożenia życia na morzu (np. człowiek za burtą, pożar)"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 16,
+    "tresc": "Jakie statki muszą posiadać zapasowy kompas magnetyczny?",
+    "odpowiedzi": {
+     "A": "statki pasażerskie i towarowe o pojemności brutto 150 i powyżej",
+     "B": "statki towarowe o pojemności brutto 300 i powyżej",
+     "C": "wszystkie statki w żegludze międzynarodowej",
+     "D": "nie ma obowiązku posiadania zapasowego kompasu magnetycznego"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 17,
+    "tresc": "Jakie statki muszą posiadać żyrokompas?",
+    "odpowiedzi": {
+     "A": "statki pasażerskie i towarowe o pojemności brutto 150 i powyżej",
+     "B": "statki towarowe o pojemności brutto 300 i powyżej",
+     "C": "wszystkie statki o pojemności brutto 500 i powyżej",
+     "D": "nie ma obowiązku posiadania żyrokompasu"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 18,
+    "tresc": "Kiedy system BNWAS powinien być włączony?",
+    "odpowiedzi": {
+     "A": "cały czas podczas eksploatacji statku",
+     "B": "kiedy statek przewozi ładunek",
+     "C": "kiedy statek jest pod balastem",
+     "D": "kiedy statek jest w drodze"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 19,
+    "tresc": "Kompensację dewiacji ćwierćokrężnej kompasu magnetycznego przeprowadza się, redukując:",
+    "odpowiedzi": {
+     "A": "działanie stali twardej na kompas",
+     "B": "działanie stali miękkiej na kompas",
+     "C": "działanie magnetyzmu ziemskiego na kompas"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 20,
+    "tresc": "Kompensację dewiacji półokrężnej kompasu magnetycznego przeprowadza się, redukując:",
+    "odpowiedzi": {
+     "A": "działanie stali twardej na kompas",
+     "B": "działanie stali miękkiej na kompas",
+     "C": "działanie magnetyzmu ziemskiego na kompas"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 21,
+    "tresc": "Który obszar GMDSS ma najmniejszy zasięg?",
+    "odpowiedzi": {
+     "A": "A4",
+     "B": "A3",
+     "C": "A2",
+     "D": "A1"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 22,
+    "tresc": "Linia (powierzchnia) pozycyjna w systemie GPS ma kształt:",
+    "odpowiedzi": {
+     "A": "hiperboli",
+     "B": "sfery ze środkiem w środku Ziemi",
+     "C": "sfery ze środkiem w pozycji satelity"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 23,
+    "tresc": "Log akustyczny na dużych głębokościach:",
+    "odpowiedzi": {
+     "A": "przechodzi w stan czuwania",
+     "B": "nie jest w stanie dokonać pomiaru prędkości",
+     "C": "rozpoczyna pomiar prędkości względem wody",
+     "D": "wprowadza poprawki na błąd pomiaru"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 24,
+    "tresc": "Logi elektromagnetyczne wyposażone są w korektory, które:",
+    "odpowiedzi": {
+     "A": "uwzględniają prądy morskie",
+     "B": "uwzględniają wpływ wiatru",
+     "C": "umożliwiają zerowanie wskazań logu przy zerowej prędkości oraz korektę wskazań dla małych prędkości"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 25,
+    "tresc": "Minimalna liczba widocznych satelitów niezbędna do wyznaczenia pozycji 2-D to:",
+    "odpowiedzi": {
+     "A": "2",
+     "B": "3",
+     "C": "4"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 26,
+    "tresc": "Minimalna liczba widocznych satelitów niezbędna do wyznaczenia pozycji 3-D to:",
+    "odpowiedzi": {
+     "A": "2",
+     "B": "3",
+     "C": "4"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 27,
+    "tresc": "Na dokładność pozycji GPS nie ma wpływu:",
+    "odpowiedzi": {
+     "A": "ilość widocznych satelitów",
+     "B": "opóźnienie jonosferyczne",
+     "C": "położenie satelitów",
+     "D": "siła Coriolisa"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 28,
+    "tresc": "Na jakich statkach obowiązuje system LRiT?",
+    "odpowiedzi": {
+     "A": "na wszystkich statkach w żegludze międzynarodowej",
+     "B": "w żegludze międzynarodowej: na wszystkich statkach pasażerskich, mobilnych platformach wiertniczych oraz statkach towarowych o pojemności brutto 300 i powyżej",
+     "C": "w żegludze międzynarodowej: na wszystkich statkach pasażerskich oraz statkach towarowych o pojemności brutto 500 i powyżej",
+     "D": "na statkach konwencyjnych (SOLAS), rybackich i żaglowych w żegludze międzynarodowej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 29,
+    "tresc": "Obowiązek wyposażenia statku w dwa radary działające niezależnie dotyczy:",
+    "odpowiedzi": {
+     "A": "zbiornikowców (niezależnie od daty ich budowy)",
+     "B": "zbiornikowców wybudowanych po 01 września 1981",
+     "C": "wszystkich statków, które nie są wyposażone w urządzenie ARPA",
+     "D": "statków o pojemności brutto 10000 i większej"
+    },
+    "klucz": "D",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": null,
+     "tekst": "SOLAS V/19 wymaga drugiego radaru już od 3000 GT. Żadna odpowiedź nie podaje tego progu."
+    }
+   },
+   {
+    "nr": 30,
+    "tresc": "Obowiązek wyposażenia w LRiT nie dotyczy statków:",
+    "odpowiedzi": {
+     "A": "zbudowanych przed 31 grudnia 2008 i uprawiających żeglugę w obszarach A1 i A2",
+     "B": "uprawiających żeglugę w obszarach A1 i wyposażonych w AIS",
+     "C": "zbudowanych przed 31 grudnia 2008 i uprawiających żeglugę w obszarach A1, A2 i A3",
+     "D": "zbudowanych przed 31 grudnia 2008 i uprawiających żeglugę w obszarach A1, A2, A3 i A4"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 31,
+    "tresc": "Obowiązek wyposażenia statku w magnetyczny kompas sterowy istnieje dla:",
+    "odpowiedzi": {
+     "A": "statków o pojemności brutto 150 i większej",
+     "B": "statków o pojemności brutto 150 i większej zbudowanych przed 01.07.2002, jeżeli informacje o kursie z głównego kompasu nie są dostępne dla sterującego",
+     "C": "jeżeli informacje o kursie z głównego kompasu nie są dostępne dla sterującego",
+     "D": "nie ma takiego obowiązku jeżeli jest kompas główny"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 32,
+    "tresc": "Obowiązek zainstalowania powtarzaczy żyrokompasu w miejscach takich, aby widoczność przy namierzaniu wynosła 360°:",
+    "odpowiedzi": {
+     "A": "dotyczy statków o pojemności brutto 500 i większej",
+     "B": "dotyczy statków zbudowanych po 01 września 1984",
+     "C": "dotyczy statków zbudowanych po 01 września 1984 i o pojemności brutto 1600 i większej",
+     "D": "nie ma takiego obowiązku"
+    },
+    "klucz": "D",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": "A",
+     "tekst": "SOLAS V/19 wymaga od 500 GT powtarzacza lub innych środków do namiarów w łuku 360°. Poniżej 1600 GT w miarę możliwości."
+    }
+   },
+   {
+    "nr": 33,
+    "tresc": "Opóźnienie jonosferyczne w odbiornikach autoryzowanych (dwuczęstotliwościowych):",
+    "odpowiedzi": {
+     "A": "oblicza się wykorzystując zjawisko refrakcji fali elektromagnetycznej",
+     "B": "wyznacza się przy pomocy modelu opóźnienia jonosferycznego",
+     "C": "jego wartość w metrach podawana jest w depeszy nawigacyjnej"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 34,
+    "tresc": "Organizacją odpowiedzialną za przydział pasm radiowych i orbit dla satelitów jest:",
+    "odpowiedzi": {
+     "A": "ITU",
+     "B": "IMO",
+     "C": "UN",
+     "D": "EMSA"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 35,
+    "tresc": "Parametrem mierzonym w echosondach jest:",
+    "odpowiedzi": {
+     "A": "różnica częstotliwości sygnałów nadawanego i odbieranego",
+     "B": "opóźnienie jonosferyczne",
+     "C": "czas niezbędny do pokonania odległości przez sygnał akustyczny"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 36,
+    "tresc": "Podstawowe składniki systemu GMDSS to:",
+    "odpowiedzi": {
+     "A": "NAVTEX, GPS, AIS, DSC",
+     "B": "COSPAS-SARSAT, DSC, INMARSAT",
+     "C": "COSPAS-SARSAT, GPS, GLONASS, VHF",
+     "D": "AIS, VHF, GPS, DSC"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 37,
+    "tresc": "Pomiar prędkości nad dnem możliwy jest za pomocą logu:",
+    "odpowiedzi": {
+     "A": "elektromagnetycznego",
+     "B": "akustycznego",
+     "C": "ciśnieniowego",
+     "D": "mechanicznego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 38,
+    "tresc": "Poprawki różnicowe przesyłane sa do odbiorników DGPS:",
+    "odpowiedzi": {
+     "A": "za pośrednictwem poczty elektronicznej",
+     "B": "z wykorzystaniem standardu RTCM",
+     "C": "z Notice to Mariners"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 39,
+    "tresc": "Prędkość propagacji fali hydroakustycznej zależy od:",
+    "odpowiedzi": {
+     "A": "rodzaju dna",
+     "B": "temperatury wody",
+     "C": "prędkości statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 40,
+    "tresc": "Przy określaniu namiaru w czasie przechyłów bocznych statku występuje błąd paralaksy. Osiąga on największe wartości dla kątów kursowych występujących:",
+    "odpowiedzi": {
+     "A": "na trawersach statku własnego",
+     "B": "przed dziobem i za rufą statku śledzonego",
+     "C": "przed dziobem i za rufą statku własnego"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 41,
+    "tresc": "Regulacją autopilota nie jest:",
+    "odpowiedzi": {
+     "A": "nastawa maksymalnego wychylenia steru",
+     "B": "zmniejszenie czułości",
+     "C": "nastawienie zadanego kursu",
+     "D": "zwiększenie czułości"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 42,
+    "tresc": "Statek na kotwicy nadaje raporty pozycyjne AIS:",
+    "odpowiedzi": {
+     "A": "raz na 10 sekund",
+     "B": "co najmniej raz na 3 minuty",
+     "C": "w zależności od liczby transponderów AIS"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 43,
+    "tresc": "Statek własny płynie kursem 0950 z prędkością 20 w. Przy stabilizacji obrazu radarowego względem wody wyświetlono meldunek radarowy śledzonego obiektu stałego. Odczytany kurs rzeczywisty obiektu wynosił 2750 a jego prędkość 1,8 w. Oznacza to, iż parametry całkowitego znosu statku własnego są następujące:",
+    "odpowiedzi": {
+     "A": "kierunek Kp=0950, prędkość Vp=1,8 w",
+     "B": "kierunek Kp=2750, prędkość Vp=2,0 w",
+     "C": "kierunek Kp=0950, prędkość Vp=0,2 w"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 44,
+    "tresc": "Status statku Navigational Status) w urządzeniu AIS:",
+    "odpowiedzi": {
+     "A": "jest wprowadzany ręcznie przez załogę i powinien być zawsze aktualny",
+     "B": "zmieniany jest przez urządzenie automatycznie",
+     "C": "jest wprowadzany jednorazowo przy instalacji urządzenia na statku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 45,
+    "tresc": "S-VDR w stosunku do VDR:",
+    "odpowiedzi": {
+     "A": "nie rejestruje rozmów prowadzonych na mostku",
+     "B": "nie rejestruje pozycji statku",
+     "C": "rejestruje dane z jednej UKF i z jednego radaru",
+     "D": "nie musi być wyposażony w zewnętrzną kapsułę gromadzącą dane"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 46,
+    "tresc": "System AIS pracuje na częstotliwości:",
+    "odpowiedzi": {
+     "A": "9 GHz",
+     "B": "406 MHz",
+     "C": "2182 KHz",
+     "D": "162 MHz"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 47,
+    "tresc": "System alarmowy żyrokompasu uruchamiany jest, gdy:",
+    "odpowiedzi": {
+     "A": "wskazania żyrokompasu są lub będą obarczone błędem",
+     "B": "wystąpi zagrożenie pożarowe",
+     "C": "wystąpi wysoki stan morza"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 48,
+    "tresc": "System ECDIS:",
+    "odpowiedzi": {
+     "A": "prezentuje mapy w formie elektronicznej",
+     "B": "prezentuje system nawigacyjny",
+     "C": "prezentuje aktualizowaną bazę danych",
+     "D": "prezentuje na wspólnym ekranie sytuację z radaru i mapy elektronicznej"
+    },
+    "klucz": "D",
+    "ostrzezenie": {
+     "poziom": "dyskusyjne",
+     "sugerowana": "A",
+     "tekst": "Podstawową funkcją ECDIS są mapy elektroniczne z pozycją statku. Nakładka radarowa jest opcjonalna."
+    }
+   },
+   {
+    "nr": 49,
+    "tresc": "System EGNOS jest wykorzystywany:",
+    "odpowiedzi": {
+     "A": "na terenie Europy",
+     "B": "na terenie USA",
+     "C": "na całym świecie",
+     "D": "na Północnym Atlantyku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 50,
+    "tresc": "System EGNOS to system, który do przesyłania poprawek różnicowych wykorzystuje:",
+    "odpowiedzi": {
+     "A": "telefonię komórkową",
+     "B": "satelity geostacjonarne",
+     "C": "satelity systemu GLONASS"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 51,
+    "tresc": "System GMDSS stosuje się do:",
+    "odpowiedzi": {
+     "A": "statków podlegajacych Konwencji SOLAS: o pojemności brutto 300 i powyżej oraz wszystkich pasażerskich, uprawiających żeglugę miedzynarodową",
+     "B": "wszystkich statków, uprawiających żeglugę międzynarodową",
+     "C": "statków o pojemności brutto 3000 i powyżej",
+     "D": "wszystkich statków, uprawiających żeglugę międzynarodową, za wyjątkiem statków żaglowych"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 52,
+    "tresc": "Tzw. Flinders Bar służy do:",
+    "odpowiedzi": {
+     "A": "usunięcia dewiacji powstałej od stali miękkiej",
+     "B": "zwiększenia czułości kompasu magnetycznego",
+     "C": "redukcji deklinacji magnetycznej"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 53,
+    "tresc": "Układ naśladujący żyrokompasu:",
+    "odpowiedzi": {
+     "A": "umożliwia przekazywanie informacji o kursie do wszystkich odbiorników",
+     "B": "zapobiega przegrzaniu żyrokompasu",
+     "C": "zapobiega stykaniu się kuli naśladującej i żyroskopowej"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 54,
+    "tresc": "Urządzenie radarowe z automatycznym śledzeniem ech powinno kontynuować proces śledzenia w przypadku, gdy:",
+    "odpowiedzi": {
+     "A": "obiekt pojawia się na ekranie co najmniej w 3 na 10 kolejnych obrotów anteny radarowej",
+     "B": "obiekt pojawia się na ekranie co najmniej w 5 na 10 kolejnych obrotów anteny radarowej",
+     "C": "obiekt pojawia się na ekranie co najmniej w 3 na 5 kolejnych obrotów anteny radarowej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 55,
+    "tresc": "VDR:",
+    "odpowiedzi": {
+     "A": "rejestruje kurs i prędkość",
+     "B": "rejestruje datę, czas, pozycję, kurs, rozmowy przez UKF, sygnały akustyczne na mostku oraz dane z radaru lub obu radarów, gdy są zainstalowane",
+     "C": "rejestruje prędkości kątowe podczas wykonywania zmian kursu",
+     "D": "rejestruje różnice prędkości nad wodą i nad dnem"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 56,
+    "tresc": "W AIS wykorzystuje się następującą technikę przydziału do pasma radiowego:",
+    "odpowiedzi": {
+     "A": "SOTDMA",
+     "B": "FDMA",
+     "C": "CDMA"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 57,
+    "tresc": "W czasie przechyłów bocznych statku błąd namiaru radarowego wywołany paralaksą jest największy:",
+    "odpowiedzi": {
+     "A": "przy kątach kursowych zbliżonych do 90 o L i P",
+     "B": "przy namiarach dziobowych i rufowych",
+     "C": "przy namiarach dziobowych",
+     "D": "przy namiarach rufowych"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 58,
+    "tresc": "W przypadku stałego błędu logu (zła informacja o prędkości statku własnego) następujące elementy meldunku radarowego zostaną błędnie wyliczone:",
+    "odpowiedzi": {
+     "A": "kurs i prędkość rzeczywista obiektu",
+     "B": "namiar i odległość",
+     "C": "CPA",
+     "D": "TCPA"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 59,
+    "tresc": "W skład segmentu kontrolnego systemu GPS wchodzą stacje kontrolne, rozmieszczone:",
+    "odpowiedzi": {
+     "A": "na obszarze całego globu",
+     "B": "tylko na obszarze Ameryki Północnej",
+     "C": "tylko na obszarze Europy"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 60,
+    "tresc": "W trakcie korzystania z funkcji manewru próbnego śledzenie obiektów poddanych akwizycji jest:",
+    "odpowiedzi": {
+     "A": "zawieszone na czas testowania manewru",
+     "B": "kontynuowane, a wszelkie zmiany parametrów ruchu śledzonych jednostek będą prezentowane dopiero po wyłączeniu funkcji manewru próbnego",
+     "C": "kontynuowane, a wszelkie zmiany parametrów ruchu śledzonych jednostek są prezentowane na bieżąco"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 61,
+    "tresc": "Włączenie opcji Auto Range :",
+    "odpowiedzi": {
+     "A": "spowoduje włączenie automatycznego doboru częstotliwości pracy echosondy",
+     "B": "spowoduje włączenie automatycznego doboru zakresu pracy echosondy",
+     "C": "spowoduje automatyczne uwzględnienie zanurzenia statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 62,
+    "tresc": "Wskazania żyrokompasu muszą być poprawione przez nawigatora o:",
+    "odpowiedzi": {
+     "A": "dewiację prędkościową",
+     "B": "błędy wywołane kołysaniem statku",
+     "C": "błędy wywołane przegłębieniem statku",
+     "D": "błędy inercyjne"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 63,
+    "tresc": "Wymagania dotyczące minimalnego wyposażenia statku w urządzenia nawigacyjne ujęte zostały w konwencji:",
+    "odpowiedzi": {
+     "A": "STCW",
+     "B": "SOLAS",
+     "C": "FAL"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 64,
+    "tresc": "Zestaw odbiorczy DGPS składa się z:",
+    "odpowiedzi": {
+     "A": "odbiornika poprawek różnicowych z anteną",
+     "B": "odbiornika GPS z anteną procesora danych oraz odbiornika poprawek różnicowych z anteną",
+     "C": "odbiornika GPS z anteną oraz procesora danych",
+     "D": "odbiornika GPS z anteną, procesora danych oraz nadajnika z anteną"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 65,
+    "tresc": "Zgodnie z przepisami Konwencji SOLAS w logi powinny być wyposażone:",
+    "odpowiedzi": {
+     "A": "wszystkie statki",
+     "B": "statki o pojemności 300 GT i powyżej oraz pasażerskie bez względu na GT",
+     "C": "statki powyżej 10000 GT",
+     "D": "statki zbudowane po 01.09.1984"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 66,
+    "tresc": "Zgodnie z przepisami Konwencji SOLAS żyrokompasy powinny być instalowane na:",
+    "odpowiedzi": {
+     "A": "wszystkich statkach",
+     "B": "statkach powyżej 10000 GT",
+     "C": "statkach powyżej 300 GT",
+     "D": "statkach o pojemności brutto 500 i większej"
+    },
+    "klucz": "C",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": "D",
+     "tekst": "SOLAS V/19 wymaga żyrokompasu od 500 GT. Tak samo mówi klucz w pytaniu 17."
+    }
+   },
+   {
+    "nr": 67,
+    "tresc": "Zgodnie z rezolucją IMO A.824(19) dla logów instalowanych na statkach po 01 stycznia 1997 błąd pomiaru prędkości może wynosić:",
+    "odpowiedzi": {
+     "A": "5% lub 0,5 węzła (w zależności od tego, która wartość prędkości jest większa)",
+     "B": "2% lub 0,2 węzła (w zależności od tego, która wartość prędkości jest większa)",
+     "C": "10% lub 1 węzeł (w zależności od tego, która wartość prędkości jest większa)",
+     "D": "1% lub 0,1 węzła (w zależności od tego, która wartość prędkości jest większa)"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 68,
+    "tresc": "Zgodnie z wymaganiami techniczno – eksploatacyjnymi zawartymi w rezolucji IMO dopuszczalna wartość błędu wyliczenia CPA wynosi:",
+    "odpowiedzi": {
+     "A": "0,1 Mm",
+     "B": "0,05 Mm",
+     "C": "0,3 Mm",
+     "D": "0,5 Mm"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 69,
+    "tresc": "Zjawisko zamiany śledzonych obiektów polega na:",
+    "odpowiedzi": {
+     "A": "przeniesieniu bramki śledzącej z jednego echa na drugie w momencie gdy oba echa znajdą się w jej obrębie",
+     "B": "zamiany wektora ruchu rzeczywistego na wektor ruchu względnego po wydaniu przez operatora komendy VECTOR MODE",
+     "C": "uaktywnieniu obiektu AIS przez operatora radaru"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 70,
+    "tresc": "Zmiana nastawy czułości (yaw):",
+    "odpowiedzi": {
+     "A": "wpływa na wartość maksymalnego wychylenia płetwy sterowej",
+     "B": "wpływa na zakres stałego, automatycznego wychylenia płetwy sterowej",
+     "C": "powoduje zmianę zakresu strefy martwej martwej regulatora, związanej z myszkowaniem statku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 71,
+    "tresc": "Zmiana nastawy współczynnika całkowania (trim) wpływa na:",
+    "odpowiedzi": {
+     "A": "wartość kąta wychylenia steru oraz czas pozostawania płetwy sterowej w wychyleniu skrajnym",
+     "B": "wartość maksymalnego wychylenia płetwy sterowej",
+     "C": "zakres stałego, automatycznego wychylenia płetwy sterowej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 72,
+    "tresc": "Zmiana nastawy współczynnika wzmocnienia (rudder) wpływa na:",
+    "odpowiedzi": {
+     "A": "wartość kąta wychylenia steru proporcjonalnie do kąta zejścia z kursu",
+     "B": "wartość maksymalnego wychylenia płetwy sterowej",
+     "C": "zakres stałego, automatycznego wychylenia płetwy sterowej"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 73,
+    "tresc": "Zmniejszenie siły ustawiającej kompasu magnetycznego powoduje:",
+    "odpowiedzi": {
+     "A": "znaczną niestabilność tarczy kompasu nawet po niewielkich zmianach kursu",
+     "B": "efekt zastoju, brak reakcji kompasu na zmianę kursu statku",
+     "C": "obie odpowiedzi są właściwe"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 74,
+    "tresc": "Żyrokompas po zakończeniu procedury uruchomienia powinien wykazywać:",
+    "odpowiedzi": {
+     "A": "stałą zmianę kursu",
+     "B": "stałą odchyłkę kursową",
+     "C": "stały kurs"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 75,
+    "tresc": "Żyroskop swobodny to:",
+    "odpowiedzi": {
+     "A": "żyroskop posiadający trzy stopnie swobody",
+     "B": "żyroskop w stanie spoczynku",
+     "C": "żyroskop pod działaniem momentu siły"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 76,
+    "tresc": "Żyroskop umieszczony wewnątrz pływającej kuli:",
+    "odpowiedzi": {
+     "A": "wykazuje niestabilną równowagę",
+     "B": "wykazuje stałe położenie względem Ziemi",
+     "C": "uzyskuje trzy stopnie swobody"
+    },
+    "klucz": "C"
+   }
+  ]
+ },
+ {
+  "dzial": "Bezpieczeństwo nawigacji",
+  "pytania": [
+   {
+    "nr": 1,
+    "tresc": "Co oznacza jeden długi sygnał dźwiękowy statku nadawany syreną okrętową w odstępach nie dłuższych niż 2 minuty?",
+    "odpowiedzi": {
+     "A": "w warunkach dobrej widzialności – „płynę kanałem portowym”",
+     "B": "w wąskich przejściach – „zamierzam wyprzedzić inny statek z prawej burty”",
+     "C": "w warunkach ograniczonej widzialności – statek o napędzie mechanicznym posuwający się po wodzie",
+     "D": "sygnał wątpliwości, gdy jeden statek ma wątpliwość co do intencji drugiego statku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 2,
+    "tresc": "Co oznacza sytuacja, kiedy namiar na obserwowany inny statek w ruchu nie zmienia się a odległość pomiędzy statkami się zmniejsza?",
+    "odpowiedzi": {
+     "A": "statki płyną kursami przecinającymi się ale miną się w bezpiecznej odległości",
+     "B": "statki płyną kursami równoległymi i jeden ze statków jest wyprzedzany przez drugi statek",
+     "C": "statki płyną kursami przecinającymi się i występuje ryzyko zderzenia"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 3,
+    "tresc": "Na jakich akwenach obowiązują postanowienia Konwencji COLREG?",
+    "odpowiedzi": {
+     "A": "na wszystkich akwenach morskich i w portach",
+     "B": "na morzu otwartym i wodach przyległych dostępnych dla statków morskich",
+     "C": "tylko na morzu otwartym",
+     "D": "na morzu otwartym i na redach portów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 4,
+    "tresc": "Jakie światła powinien pokazywać statek pełniący służbę pilotową gdy posuwa się po wodzie?",
+    "odpowiedzi": {
+     "A": "dwa światła widoczne dookoła widnokręgu umieszczone w linii pionowej na szczycie lub w pobliżu szczytu masztu – górne białe a dolne czerwone, światła burtowe i światło rufowe",
+     "B": "dwa światła zielone widoczne dookoła widnokręgu umieszczone w linii pionowej na szczycie masztu, światła masztowe oraz światło rufowe",
+     "C": "trzy światła czerwone widoczne dookoła widnokręgu umieszczone w linii pionowej, światła burtowe i światło rufowe"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 5,
+    "tresc": "Jeżeli dwa statki żaglowe widzące się wzajemnie i mające wiatr z różnych burt spotykają się tak, że istnieje ryzyko zderzenia, to pierwszeństwo drogi ma statek, który:",
+    "odpowiedzi": {
+     "A": "ma wiatr z prawej burty",
+     "B": "ma wiatr z lewej burty",
+     "C": "jest po prawej burcie drugiego statku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 6,
+    "tresc": "Kapitan dowodzi wachtą nawigacyjną:",
+    "odpowiedzi": {
+     "A": "zawsze gdy przebywa na mostku",
+     "B": "gdy wezwał go na mostek oficer wachtowy",
+     "C": "gdy sam jest oficerem pełniącym wachtę"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 7,
+    "tresc": "Kapitan statku odpowiada za organizację wachty:",
+    "odpowiedzi": {
+     "A": "nawigacyjnej",
+     "B": "nawigacyjnej i radiowej",
+     "C": "nawigacyjnej, radiowej i maszynowej (wraz ze starszym mechanikiem)"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 8,
+    "tresc": "Która konwencja formułuje wymogi dotyczące brania/zdawania pilota?",
+    "odpowiedzi": {
+     "A": "COLREG",
+     "B": "SOLAS",
+     "C": "STCW",
+     "D": "MLC"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 9,
+    "tresc": "O obsadzie wachty nawigacyjnej decyduje:",
+    "odpowiedzi": {
+     "A": "kapitan",
+     "B": "starszy oficer pokładowy",
+     "C": "oficer wachtowy"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 10,
+    "tresc": "Określenie \"statek o ograniczonej zdolności manewrowej\" oznacza statek:",
+    "odpowiedzi": {
+     "A": "który ze względu na charakter wykonywanej pracy nie może ustąpić z drogi",
+     "B": "który wskutek wyjątkowych okoliczności nie jest w stanie manewrować zgodnie z wymaganiami prawideł i dlatego nie może ustąpić z drogi",
+     "C": "który stoi w dryfie, ma wyłączone maszyny i urządzenia sterowe, i dlatego nie może ustąpić z drogi"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 11,
+    "tresc": "Po kolizji statek powinien w pierwszej kolejności:",
+    "odpowiedzi": {
+     "A": "jak najszybciej udać się do najbliższego portu schronienia",
+     "B": "udzielić pomocy drugiemu statkowi",
+     "C": "poinformować o wypadku armatora"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 12,
+    "tresc": "Prawidło 5 MPDM odnosi się do:",
+    "odpowiedzi": {
+     "A": "szybkości bezpiecznej",
+     "B": "ryzyka zderzenia",
+     "C": "obserwacji"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 13,
+    "tresc": "Prowadzenie dziennika okrętowego na statku jest:",
+    "odpowiedzi": {
+     "A": "zawsze obowiązkowe",
+     "B": "obowiązkowe, gdy wynika to z zaleceń obowiązującej na statku dokumentacji kodeksu ISM",
+     "C": "obowiązkowe, gdy tak zadecyduje kapitan"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 14,
+    "tresc": "Przed każdą podróżą planowana trasa powinna być sprawdzona pod kątem zgodności z odpowiednimi mapami oraz innymi publikacjami nawigacyjnymi przez:",
+    "odpowiedzi": {
+     "A": "oficera służbowego przygotowującego mostek do wyjścia statku w morze",
+     "B": "oficera pokładowego przygotowującego plan podróży",
+     "C": "kapitana"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 15,
+    "tresc": "Przepisy lokalne:",
+    "odpowiedzi": {
+     "A": "zawsze mają pierwszeństwo nad prawidłami COLREG",
+     "B": "nie mogą być w sprzeczności z prawidłami COLREG",
+     "C": "są podporządkowane prawidłom COLREG",
+     "D": "prawidłowe są odpowiedzi A i B"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 16,
+    "tresc": "Przy korzystaniu z ARPA w \"ślepym\" pilotażu do kontroli pozycji statku można wykorzystać:",
+    "odpowiedzi": {
+     "A": "funkcję manewru próbnego",
+     "B": "funkcję akwizycji automatycznej",
+     "C": "technikę linii równoległych"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 17,
+    "tresc": "Przy żegludze z pilotem, odpowiedzialnym za bezpieczeństwo nawigacyjne statku jest:",
+    "odpowiedzi": {
+     "A": "pilot",
+     "B": "kapitan statku",
+     "C": "oficer wachtowy"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 18,
+    "tresc": "Statek idący wzdłuż wąskiego przejścia lub toru wodnego powinien trzymać się jego:",
+    "odpowiedzi": {
+     "A": "prawej strony",
+     "B": "środka",
+     "C": "lewej strony"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 19,
+    "tresc": "Statek obsadzony załogą niezgodnie z wymaganiami Certyfikatu Bezpiecznej Obsługi:",
+    "odpowiedzi": {
+     "A": "nie powinien wyjść w morze, gdyż nie jest statkiem zdatnym do żeglugi",
+     "B": "może wyjść w morze, jeśli uchybienie nie dotyczy stanowisk oficerskich",
+     "C": "może wyjść w morze, jeżeli taką decyzję podejmie kapitan"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 20,
+    "tresc": "Sygnał \"trzy dźwięki krótkie\" nadany gwizdkiem, gdy statki widzą się wzajemnie, oznacza:",
+    "odpowiedzi": {
+     "A": "zmieniam mój kurs w lewo",
+     "B": "moje maszyny pracują wstecz",
+     "C": "zwrócenie uwagi"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 21,
+    "tresc": "Światło holowania oznacza światło:",
+    "odpowiedzi": {
+     "A": "żólte o tej samej charakterystyce, co światło rufowe",
+     "B": "dodatkowe światło lub światła masztowe",
+     "C": "na holowanym obiekcie"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 22,
+    "tresc": "Trzy światła czerwone, widoczne dookoła widnokręgu, umieszczone w pionie oznaczają:",
+    "odpowiedzi": {
+     "A": "statek na mieliźnie",
+     "B": "statek nieodpowiadający za swoje ruchy",
+     "C": "statek ograniczony swoim zanurzeniem"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 23,
+    "tresc": "W przypadku awarii silnika głównego powodującej całkowite jego unieruchomienie, kapitan statku powinien podjąć decyzję o zapaleniu świateł/wystawieniu znaków lub rozpoczęciu nadawania sygnałów mgłowych statku:",
+    "odpowiedzi": {
+     "A": "o napędzie mechanicznym w dryfie",
+     "B": "o ograniczonej zdolności manewrowej",
+     "C": "nieodpowiadającego za swoje ruchy"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 24,
+    "tresc": "W sterefę rozgraniczenia ruchu mogą wchodzić bez ograniczeń statki:",
+    "odpowiedzi": {
+     "A": "żaglowe",
+     "B": "zajęte połowem",
+     "C": "ograniczone swoim zanurzeniem"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 25,
+    "tresc": "W warunkach ograniczonej widzialności kapitan powinien przebywać na mostku:",
+    "odpowiedzi": {
+     "A": "zawsze",
+     "B": "na akwenie o dużym natężeniu ruchu statków",
+     "C": "gdy nie zna kompetencji swoich oficerów"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 26,
+    "tresc": "Wachta nawigacyjna jednoosobowa jest dozwolona:",
+    "odpowiedzi": {
+     "A": "zawsze, jeżeli kapitan podejmie taką decyzję",
+     "B": "tylko w dzień",
+     "C": "tylko na morzu pełnym"
+    },
+    "klucz": "A",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": "B",
+     "tekst": "STCW dopuszcza oficera jako jedynego obserwatora tylko w dzień i po ocenie warunków."
+    }
+   },
+   {
+    "nr": 27,
+    "tresc": "Wachtą maszynową podczas postoju statku w porcie powinien kierować:",
+    "odpowiedzi": {
+     "A": "oficer mechanik na wszystkich statkach o mocy napędu 3000 kW i więcej",
+     "B": "zawsze oficer mechanik",
+     "C": "oficer, gdy tak zadecyduje starszy oficer mechanik"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 28,
+    "tresc": "Wachtą pokładową podczas postoju statku w porcie powinien kierować:",
+    "odpowiedzi": {
+     "A": "zawsze oficer",
+     "B": "oficer, gdy kapitan uzna to za konieczne",
+     "C": "oficer na statkach o pojemności brutto powyżej 3000"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 29,
+    "tresc": "Wymagania i zalecenia dotyczące organizacji wacht na statku znajdują się w konwencji:",
+    "odpowiedzi": {
+     "A": "STCW",
+     "B": "COLREG",
+     "C": "SOLAS"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 30,
+    "tresc": "Zgodnie z Konwencją STCW każdy oficer lub marynarz wachtowy powinien mieć zapewnione minimum:",
+    "odpowiedzi": {
+     "A": "10 godzin wypoczynku w okresie 24 godzin i 70 godzin w okresie 7 dni",
+     "B": "10 godzin wypoczynku w okresie 24 godzin i 77 godzin w okresie 7 dni",
+     "C": "8 godzin wypoczynku w okresie 24 godzin i 70 godzin w okresie 7 dni"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 31,
+    "tresc": "Zgodnie z wymaganiami Konwencji STCW dopuszczalny, ustalony przez Administrację limit stężenia alkoholu we krwi kapitana, oficera oraz innego członka załogi podczas pełnienia obowiązków z zakresu bezpieczeństwa, ochrony żeglugi i ochrony środowiska morskiego nie może przekraczać:",
+    "odpowiedzi": {
+     "A": "0,20%",
+     "B": "0,05%",
+     "C": "0,50%"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 32,
+    "tresc": "Znak dzienny statku nieodpowiadającego za swoje ruchy to:",
+    "odpowiedzi": {
+     "A": "dwie kule umieszczone w linii pionowej",
+     "B": "trzy kule umieszczone w linii pionowej",
+     "C": "walec"
+    },
+    "klucz": "A"
+   }
+  ]
+ },
+ {
+  "dzial": "Zarządzanie statkiem",
+  "pytania": [
+   {
+    "nr": 1,
+    "tresc": "Audyty potwierdzające certyfikat SMC na statku powinny się odbywać:",
+    "odpowiedzi": {
+     "A": "pomiędzy 2 a 3 rokiem od daty wydania certyfikatu",
+     "B": "co 5 lat od daty wydania certyfikatu",
+     "C": "w okresach rocznych od daty wystawienia certyfikatu"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 2,
+    "tresc": "Certyfikat Zarządzania Bezpieczeństwem jest wydawany:",
+    "odpowiedzi": {
+     "A": "dla statku i potwierdzany corocznie",
+     "B": "dla armatora i potwierdzany corocznie",
+     "C": "dla statku i potwierdzany jeden raz w ciągu pięciu lat"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 3,
+    "tresc": "Co oznacza znak krzyża maltańskiego w oznaczeniu klasy statku?",
+    "odpowiedzi": {
+     "A": "statek może pełnić funkcje jednostki ratowniczej",
+     "B": "statek ma podwyższoną klasę lodową",
+     "C": "konstrukcja statku jest pod nadzorem rzeczoznawców LR",
+     "D": "statek ma podwójne burty"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 4,
+    "tresc": "Co to są \"laydays\"?",
+    "odpowiedzi": {
+     "A": "uzgodniony przedział czasu, w ciągu którego statek musi zakończyć daną podróż morską",
+     "B": "przedział czasu, w którym musi nastąpić załadunek statku i pełne rozliczenie załadowanego towaru",
+     "C": "przedział czasu, w którym armator ma prawo na dokonanie niezbędnych napraw statku podczas czarteru",
+     "D": "uzgodniony przedział czasu, w ciągu którego armator musi podstawić statek czarterującemu pod załadunek w uzgodnionym miejscu"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 5,
+    "tresc": "Continuous Synopsis Record (certyfikat związany z ISPS) potwierdza:",
+    "odpowiedzi": {
+     "A": "zgodność z wymaganiami Kodeksu ISPS",
+     "B": "legalność (poprawność) danych statku",
+     "C": "ciągłość ważności wszystkich certyfikatów statkowych"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 6,
+    "tresc": "„Czas Dozwolony” to pojęcie stosowane w żegludze określające:",
+    "odpowiedzi": {
+     "A": "czas dozwolony na wykonanie podróży morskiej",
+     "B": "czas dozwolony na operację wyładunku/załadunku statku w porcie",
+     "C": "czas do wyjścia statku w morze po wyładunku/załadunku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 7,
+    "tresc": "Czego dotyczy Załącznik I Konwencji MARPOL?",
+    "odpowiedzi": {
+     "A": "ochrony przed zanieczyszczeniami ropą naftową i jej pochodnymi",
+     "B": "ochrony przed zanieczyszczeniami ściekami",
+     "C": "usuwania odpadów stałych ze statków",
+     "D": "ochrony przed zanieczyszczeniami gazowymi ze statku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 8,
+    "tresc": "Czego dotyczy Załącznik IV Konwencji MARPOL?",
+    "odpowiedzi": {
+     "A": "ochrony przed zanieczyszczeniami ropą naftową i jej pochodnymi",
+     "B": "ochrony przed zanieczyszczeniami ściekami",
+     "C": "usuwania odpadów stałych ze statków",
+     "D": "ochrony przed zanieczyszczeniami gazowymi ze statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 9,
+    "tresc": "Czego dotyczy Załącznik V Konwencji MARPOL?",
+    "odpowiedzi": {
+     "A": "ochrony przed zanieczyszczeniami ropą naftową i jej pochodnymi",
+     "B": "ochrony przed zanieczyszczeniami ściekami",
+     "C": "usuwania odpadów stałych ze statków",
+     "D": "ochrony przed zanieczyszczeniami gazowymi ze statku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 10,
+    "tresc": "Czego dotyczy Załącznik VI Konwencji MARPOL?",
+    "odpowiedzi": {
+     "A": "ochrony przed zanieczyszczeniami ropą naftową i jej pochodnymi",
+     "B": "ochrony przed zanieczyszczeniami ściekami",
+     "C": "usuwania odpadów stałych ze statków",
+     "D": "ochrony przed zanieczyszczeniami gazowymi ze statku"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 11,
+    "tresc": "Czy kapitan statku ma obowiązek podpisywania Książki Zapisów Olejowych?",
+    "odpowiedzi": {
+     "A": "tak, u dołu każdej zakończonej strony",
+     "B": "nie, obowiązek ten spoczywa na starszym mechaniku",
+     "C": "tak, na ostatniej stronie",
+     "D": "podpisy składa oficer odpowiedzialny za daną operację"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 12,
+    "tresc": "Czy kilka niezgodności wykrytych podczas audytu ISM może prowadzić do jednej dużej niezgodności?",
+    "odpowiedzi": {
+     "A": "nie może",
+     "B": "tak, jesli dotyczą tego samego obszaru lub działu objetego audytem",
+     "C": "tak, wiecej niż 3 niezgodności prowadzą do niezgodności dużej",
+     "D": "zależy to od decyzji audytora wiodącego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 13,
+    "tresc": "Czy kilka obserwacji podczas audytu ISM może stanowić podstawę do wpisania dużej niezgodności?",
+    "odpowiedzi": {
+     "A": "tak, minimum pięć obserwacji prowadzi do dużej niezgodności",
+     "B": "tak, jesli dotyczą tego samego obszaru lub działu objetego audytem",
+     "C": "nie, kilka obserwacji może prowadzić tylko do niezgodności",
+     "D": "zalezy to od decyzji audytora wiodącego"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 14,
+    "tresc": "Czy statek musi posiadać oryginał Document of Compliance?",
+    "odpowiedzi": {
+     "A": "tak, musi posiadać oryginał do okazania stosownym władzom",
+     "B": "taki dokument w ogóle nie jest wymagany",
+     "C": "nie, musi posiadać kopię tego dokumentu"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 15,
+    "tresc": "Czy zawieszenie DoC ma wpływ na flotę armatora?",
+    "odpowiedzi": {
+     "A": "nie ma bezpośredniego wpływu na statki armatora",
+     "B": "armator ma 3 miesiące na uzupełnienie braków",
+     "C": "statki armatora nie mogą być eksploatowane w związku z automatyczną utratą ważności SMC/Interim SMC",
+     "D": "statki mogą być eksploatowane po dodatkowym audycie instytucji klasyfikacyjnej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 16,
+    "tresc": "Do kogo kierowana jest Notice od Readiness?",
+    "odpowiedzi": {
+     "A": "do czarterującego lub jego agenta",
+     "B": "do załadowcy",
+     "C": "do armatora",
+     "D": "do administracji państwa portu"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 17,
+    "tresc": "Familiarization Training jest wymogiem:",
+    "odpowiedzi": {
+     "A": "Konwencji STCW",
+     "B": "Konwencji MLC",
+     "C": "Kodeksu ISPS",
+     "D": "Kodeksu ISM"
+    },
+    "klucz": "D",
+    "ostrzezenie": {
+     "poziom": "dyskusyjne",
+     "sugerowana": "A",
+     "tekst": "„Familiarization training” to termin ze STCW (A-VI/1). Kodeks ISM także wymaga zapoznania z obowiązkami."
+    }
+   },
+   {
+    "nr": 18,
+    "tresc": "Gdzie znajdziesz informację na temat niebezpiecznych ładunkach masowych mogących ulec upłynnieniu?",
+    "odpowiedzi": {
+     "A": "IMDG Code",
+     "B": "IMSBC Code",
+     "C": "IBC Code"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 19,
+    "tresc": "Ile może wynosić maksymalnie ważność Interim DOC?",
+    "odpowiedzi": {
+     "A": "3 miesiące",
+     "B": "6 miesięcy",
+     "C": "do zawinięcia do najbliższego portu",
+     "D": "12 miesięcy"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 20,
+    "tresc": "Ile poziomów ochrony przewiduje ISPS Code?",
+    "odpowiedzi": {
+     "A": "2",
+     "B": "3",
+     "C": "4"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 21,
+    "tresc": "Ile wynosi ważność Document of Compliance?",
+    "odpowiedzi": {
+     "A": "5 lat przy corocznym potwierdzeniu audytem",
+     "B": "5 lat z potwierdzeniem audytem pomiędzy 2 i 3 rokiem ważności",
+     "C": "3 lata",
+     "D": "1 rok"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 22,
+    "tresc": "Ile wynosi ważność Safety Management Certificate?",
+    "odpowiedzi": {
+     "A": "3 lata",
+     "B": "1 rok",
+     "C": "5 lat przy jednym potwierdzeniu",
+     "D": "2 lata"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 23,
+    "tresc": "Inspekcja państwa portu (PSC) nie wystawia dokumentu o nazwie:",
+    "odpowiedzi": {
+     "A": "Notice of Detention",
+     "B": "Port Clearence Certificate",
+     "C": "Notice of Release"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 24,
+    "tresc": "Jak często armator zobowiązany jest do przeprowadzenia wewnętrznego audytu systemu zarządzania bezpieczeństwem na statku i na lądzie?",
+    "odpowiedzi": {
+     "A": "nie rzadziej niż co 12 miesięcy",
+     "B": "co 5 lat",
+     "C": "co 2,5 roku",
+     "D": "nie rzadziej niż co 3 lata"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 25,
+    "tresc": "Jak długo należy przechowywać na statku Książkę Zapisów Olejowych (Oil Record Book)?",
+    "odpowiedzi": {
+     "A": "pięć lat od ostatniego wpisu",
+     "B": "można zdać zaraz po zapełnieniu wszystkich stron",
+     "C": "rok od ostatniego wpisu",
+     "D": "trzy lata od ostatniego wpisu"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 26,
+    "tresc": "Jak długo należy przechowywać na statku Książkę Zapisów Śmieciowych (Garbage Record Book)?",
+    "odpowiedzi": {
+     "A": "pięć lat od ostatniego wpisu",
+     "B": "dwa lata od ostatniego wpisu",
+     "C": "można zdać zaraz po zapełnieniu wszystkich stron",
+     "D": "trzy lata od ostatniego wpisu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 27,
+    "tresc": "Jaka jest dopuszczalna zawartość siarki w paliwie w obrębie ECA (Emission Control Area)?",
+    "odpowiedzi": {
+     "A": "0,10%",
+     "B": "0,01%",
+     "C": "1%",
+     "D": "0"
+    },
+    "klucz": "C",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": "A",
+     "tekst": "Limit siarki w obszarach ECA to obecnie 0,10%. Wartość 1% jest nieaktualna od 2015 r."
+    }
+   },
+   {
+    "nr": 28,
+    "tresc": "Jaki certyfikat związany jest z Kodeksem ISPS?",
+    "odpowiedzi": {
+     "A": "Maritime Lifesaving Certificate",
+     "B": "Document of Compliance",
+     "C": "Safety Management Certificate",
+     "D": "International Ship Security Certificate (ISSC) lub Interim ISSC"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 29,
+    "tresc": "Jak często statki o niskim profilu ryzyka (LRS) wg. Paris MoU podlegają inspekcji PSC?",
+    "odpowiedzi": {
+     "A": "24-36 miesięcy",
+     "B": "10-12 miesięcy",
+     "C": "5-6 miesięcy",
+     "D": "6-12 miesięcy"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 30,
+    "tresc": "Jak często statki o średnim profilu ryzyka (SRS) wg. Paris MoU podlegają inspekcji PSC?",
+    "odpowiedzi": {
+     "A": "24-36 miesięcy",
+     "B": "10-12 miesięcy",
+     "C": "5-6 miesięcy",
+     "D": "6-12 miesięcy"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 31,
+    "tresc": "Jak często statki o wysokim profilu ryzyka (HRS) wg. Paris MoU podlegają inspekcji PSC?",
+    "odpowiedzi": {
+     "A": "24-36 miesięcy",
+     "B": "10-12 miesięcy",
+     "C": "5-6 miesięcy",
+     "D": "6-12 miesięcy"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 32,
+    "tresc": "Jaki dokument świadczy o stosowaniu się statku do zapisów Konwencji MLC?",
+    "odpowiedzi": {
+     "A": "Maritime Lifesaving Certificate",
+     "B": "Document of Compliance",
+     "C": "Safety Management Certificate",
+     "D": "Maritime Labour Certificate"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 33,
+    "tresc": "Jakich statków dotyczy Konwencja LOADLINE?",
+    "odpowiedzi": {
+     "A": "wszystkich statków w żegludze międzynarodowej",
+     "B": "statków państwa-strony Konwencji w żegludze międzynarodowej (chyba, że są one wyłączone)",
+     "C": "wszystkich statków towarowych o pojemności brutto 500 i powyżej",
+     "D": "tych statków, których armatorzy spełniają kryteria Konwencji"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 34,
+    "tresc": "Jakie certyfikaty wiążą się z Kodeksem ISM?",
+    "odpowiedzi": {
+     "A": "Document of Compliance i Safety Management Certificate",
+     "B": "Safety Manning Certificate",
+     "C": "Cargo Ship Safety Certificate",
+     "D": "Maritime Labour Certificate"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 35,
+    "tresc": "Jakie statki muszą posiadać International Oil Pollution Prevention Certificate?",
+    "odpowiedzi": {
+     "A": "w żegludze międzynarodowej wszystkie tankowce oraz statki towarowe o pojemności brutto 500 i powyżej",
+     "B": "w żegludze międzynarodowej wszystkie statki towarowe o pojemności brutto 500 i powyżej",
+     "C": "w żegludze międzynarodowej tankowce o pojemności brutto 150 i powyżej oraz inne statki o pojemności brutto 400 i powyżej",
+     "D": "tylko tankowce"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 36,
+    "tresc": "Jakie statki obowiązuje Safety Manning Certificate?",
+    "odpowiedzi": {
+     "A": "w żegludze międzynarodowej wszystkie statki pasażerskie oraz statki towarowe o pojemności brutto 500 i powyżej",
+     "B": "w żegludze międzynarodowej wszystkie statki towarowe o pojemności brutto 500 i powyżej",
+     "C": "wszystkie statki w żegludze międzynarodowej niezależnie od wielkości",
+     "D": "tylko statki pasażerskie"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 37,
+    "tresc": "Jakie statki podlegają inspekcji rozszerzonej?",
+    "odpowiedzi": {
+     "A": "masowce",
+     "B": "statki pasażerskie",
+     "C": "zbiornikowce olejowe",
+     "D": "masowce i zbiornikowce olejowe"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 38,
+    "tresc": "Jakie statki zobowiązane sa do posiadania numeru IMO?",
+    "odpowiedzi": {
+     "A": "statki towarowe o pojemności brutto 300 i powyżej oraz pasażerskie o pojemności brutto 100 i powyżej",
+     "B": "wszystkie statki w żegludze międzynarodowej",
+     "C": "wszystkie statki o pojemności brutto 500 i powyżej",
+     "D": "statki znajdujące się w spisach Lloyd's Register of Shipping"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 39,
+    "tresc": "Jakim aktem prawnym jest Kodeks Morski?",
+    "odpowiedzi": {
+     "A": "ratyfikowaną umową międzynarodową IMO",
+     "B": "rozporządzeniem ministra właściwego do spraw gospodarki morskiej",
+     "C": "ustawą"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 40,
+    "tresc": "Kodeks LSA precyzuje wymagania dla:",
+    "odpowiedzi": {
+     "A": "Oficerów Bezpieczeństwa – Safety Officers",
+     "B": "producentów wyposażenia nawigacyjnego",
+     "C": "producentów wyposażenia ratunkowego"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 41,
+    "tresc": "Kodeks FSS precyzuje wymagania dla:",
+    "odpowiedzi": {
+     "A": "Oficerów Bezpieczeństwa – Safety Officer",
+     "B": "producentów wyposażenia pożarowego",
+     "C": "producentów wyposażenia ratunkowego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 42,
+    "tresc": "Kto jest upoważniony do wydawania Document of Compliance?",
+    "odpowiedzi": {
+     "A": "Port State Control",
+     "B": "administracja państwa bandery, organizacja lub inna administracja upoważniona przez państwo bandery",
+     "C": "tylko administracja państwa bandery",
+     "D": "instytucja klasyfikacyjna"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 43,
+    "tresc": "Kto na statku reprezentuje podczas podróży morskiej interesy czarterującego?",
+    "odpowiedzi": {
+     "A": "kapitan",
+     "B": "supercargo",
+     "C": "DPA",
+     "D": "CSO (company security officer)"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 44,
+    "tresc": "Kto wystawia Declaration of Security ?",
+    "odpowiedzi": {
+     "A": "administracja morska państwa bandery",
+     "B": "CSO (company security officer)",
+     "C": "SSO i PFSO"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 45,
+    "tresc": "Kto wystawia \"Letter of Credit\"?",
+    "odpowiedzi": {
+     "A": "armator",
+     "B": "bank w imieniu importera",
+     "C": "czarterujący",
+     "D": "klub P&I"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 46,
+    "tresc": "Który aneks Konwencji MARPOL dotyczy gospodarki śmieciami na statku?",
+    "odpowiedzi": {
+     "A": "Aneks I",
+     "B": "Aneks V",
+     "C": "Aneks III",
+     "D": "Aneks VII"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 47,
+    "tresc": "Który aneks Konwencji MARPOL dotyczy ścieków na statku?",
+    "odpowiedzi": {
+     "A": "Aneks I",
+     "B": "Aneks VII",
+     "C": "Aneks IV",
+     "D": "Aneks V"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 48,
+    "tresc": "Który aneks Konwencji MARPOL dotyczy zanieczyszczenia olejami?",
+    "odpowiedzi": {
+     "A": "Aneks I",
+     "B": "Aneks II",
+     "C": "Aneks IV",
+     "D": "Aneks VII"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 49,
+    "tresc": "Który rozdział Konwencji SOLAS wskazuje obowiązek implementacji Kodeksu ISM na statkach?",
+    "odpowiedzi": {
+     "A": "Rozdział IX",
+     "B": "Rozdział I",
+     "C": "Rozdział V",
+     "D": "Rozdział III"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 50,
+    "tresc": "Który z niżej podanych kodeksów dotyczy ładunków niebezpiecznych masowych?",
+    "odpowiedzi": {
+     "A": "ISMBC",
+     "B": "IMDG",
+     "C": "IBC"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 51,
+    "tresc": "Który z niżej wymienionych certyfikatów potwierdza fakt, że statek stosuje się do wymagań Kodeksu SZB (ISM Code )?",
+    "odpowiedzi": {
+     "A": "Document of Compliance",
+     "B": "Safety Management Certificate",
+     "C": "Safe Manning Certificate"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 52,
+    "tresc": "Który z niżej wymienionych dokumentów nie jest potrzebny na odprawę wejściową do portu?",
+    "odpowiedzi": {
+     "A": "Cargo Declaration",
+     "B": "Crew’s Effects Declaration",
+     "C": "Statement of Facts"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 53,
+    "tresc": "Który z niżej wymienionych kosztów jest kosztem zmiennym?",
+    "odpowiedzi": {
+     "A": "koszt załogi i podmian",
+     "B": "koszt paliwa",
+     "C": "koszt smarów i olejów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 54,
+    "tresc": "Który z niżej wymienionych składników wchodzi w koszty stałe statku?",
+    "odpowiedzi": {
+     "A": "koszt opłat portowych",
+     "B": "koszt smarów i olejów",
+     "C": "koszt paliwa"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 55,
+    "tresc": "Memorandum Paryskie to porozumienie:",
+    "odpowiedzi": {
+     "A": "międzynarodowe w sprawie inspekcji państwa portu",
+     "B": "państw europejskich w sprawie inspekcji państwa portu",
+     "C": "państw europejskich, Kanady i Rosji w sprawie inspekcji państwa portu"
+    },
+    "klucz": "C",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": null,
+     "tekst": "Członkostwo Rosji w Paris MoU jest zawieszone. Żadna odpowiedź nie jest dziś w pełni trafna."
+    }
+   },
+   {
+    "nr": 56,
+    "tresc": "Na jaki okres można przedłużyć każdy certyfikat bezpieczeństwa statku?",
+    "odpowiedzi": {
+     "A": "1 miesiąc",
+     "B": "6 miesięcy",
+     "C": "3 miesiące",
+     "D": "rok"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 57,
+    "tresc": "Na jaki okres można przedłużyć świadectwo klasy?",
+    "odpowiedzi": {
+     "A": "1 miesiąc",
+     "B": "6 miesięcy",
+     "C": "3 miesiące",
+     "D": "rok"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 58,
+    "tresc": "Na jaki okres wystawiane są certyfikaty bezpieczeństwa dla statków pasażerskich?",
+    "odpowiedzi": {
+     "A": "12 miesięcy",
+     "B": "3 lata",
+     "C": "5 lat",
+     "D": "6 miesięcy"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 59,
+    "tresc": "Na jaki okres wystawiane są certyfikaty bezpieczeństwa dla statków towarowych?",
+    "odpowiedzi": {
+     "A": "12 miesięcy",
+     "B": "3 lata",
+     "C": "5 lat",
+     "D": "6 miesięcy"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 60,
+    "tresc": "Narzędziem przymusu jakim dysponuje PSC w stosunku do statków i armatorów nie jest:",
+    "odpowiedzi": {
+     "A": "zatrzymanie statku do momentu usunięcia niezgodności z wymogami konwencyjnymi",
+     "B": "kara pieniężna za rażące zaniedbanie przestrzegania przepisów o ochronie środowiska morskiego",
+     "C": "odmowa wejścia do portów porozumienia"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 61,
+    "tresc": "Osoba wyznaczona (Designated Person) wg wymagań ISM jest osobą wybraną:",
+    "odpowiedzi": {
+     "A": "z załogi statku",
+     "B": "z lądowych pracowników armatora",
+     "C": "z pracowników administracji bandery jaką statek nosi"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 62,
+    "tresc": "Podstawowym współczynnikiem określającym częstotliwość inspekcji na terytorium Paris MOU jest:",
+    "odpowiedzi": {
+     "A": "Target Factor",
+     "B": "typ statku",
+     "C": "profil oceny ryzyka statku – Ship’s Risk Profile"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 63,
+    "tresc": "Pojemność statku GT (brutto) i NT (netto) wyrażamy w:",
+    "odpowiedzi": {
+     "A": "tonach rejestrowych",
+     "B": "są to liczby niemianowane",
+     "C": "w stopach sześciennych"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 64,
+    "tresc": "Port Clearance jest dokumentem zezwalającym na:",
+    "odpowiedzi": {
+     "A": "opuszczenie portu",
+     "B": "uprawianie żeglugi po audycie ISM",
+     "C": "swobodę ruchu osobowego oraz przemieszczanie się w relacji statek-ląd"
+    },
+    "klucz": "C",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": "A",
+     "tekst": "Port clearance to zezwolenie na wyjście z portu. Klucz opisuje wolność ruchów (free pratique) z pytania 65."
+    }
+   },
+   {
+    "nr": 65,
+    "tresc": "Prawo wolności ruchu – Free Pratique – jest dokumentem zezwalającym na:",
+    "odpowiedzi": {
+     "A": "szybkości bezpiecznej",
+     "B": "uprawianie żeglugi po audycie ISM",
+     "C": "swobodę ruchu osobowego oraz przemieszczanie się w relacji statek – ląd"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 66,
+    "tresc": "Tymczasowy certyfikat zarządzania bezpieczeństwem (Interim Safety Management Certificate) może być wystawiany dla:",
+    "odpowiedzi": {
+     "A": "nowo zbudowanego statku opuszczającego stocznię i wchodzącego do eksploatacji",
+     "B": "statku, któremu upłynął termin ważności pełnoterminowego SMC",
+     "C": "statku, który uległ awarii przez co straciły ważność inne certyfikaty"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 67,
+    "tresc": "Używane w umowach czarterowych i instrukcjach na podróż w trampingu określenie Range – odnosi się do:",
+    "odpowiedzi": {
+     "A": "rejonu pływania statku ze względu na wyposażenie radiowe",
+     "B": "zakresu czasu, w którym statek musi zostać podstawiony na redzie portu załadunkowego",
+     "C": "zasięgu portów załadunkowych/wyładunkowych"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 68,
+    "tresc": "Używany w umowach czarterowych termin D emurrage Payment to:",
+    "odpowiedzi": {
+     "A": "premia za szybsze przybycie do portu",
+     "B": "kara za niedotrzymanie raty załadunkowej",
+     "C": "premia za zaoszczędzony czas postoju w porcie"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 69,
+    "tresc": "Używany w umowach czarterowych termin Despatch Money to:",
+    "odpowiedzi": {
+     "A": "premia za szybsze przybycie do portu",
+     "B": "kara za niedotrzymanie raty załadunkowej",
+     "C": "premia za zaoszczędzony czas postoju w porcie"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 70,
+    "tresc": "W którym dokumencie związanym z Konwencją MLC (Maritime Labour Convention ) można znaleźć informację odnośnie składania skargi na armatora przez marynarza?",
+    "odpowiedzi": {
+     "A": "MLC Certificate",
+     "B": "DMLC Part I (Declaration of Maritime Labour Compliance)",
+     "C": "DMLC Part II"
+    },
+    "klucz": "C",
+    "ostrzezenie": {
+     "poziom": "dyskusyjne",
+     "sugerowana": "B",
+     "tekst": "Procedury skarg opisuje też DMLC część I. Obie odpowiedzi mają uzasadnienie."
+    }
+   },
+   {
+    "nr": 71,
+    "tresc": "W którym dokumencie związanym z Konwencją MLC (Maritime Labour Convention ) można znaleźć wymagania administracji bandery odnośnie przestrzegania Konwencji MLC przez armatora?",
+    "odpowiedzi": {
+     "A": "MLC Certificate",
+     "B": "DMLC Part I (Declaration of Maritime Labour Compliance)",
+     "C": "DMLC Part II"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 72,
+    "tresc": "W którym dokumencie związanym z Konwencją MLC (Maritime Labour Convention ) można znaleźć wymagania administracji bandery odnośnie składania skarg na niedotrzymanie warunków kontraktu przez armatora?",
+    "odpowiedzi": {
+     "A": "MLC Certificate",
+     "B": "DMLC Part I (Declaration of Maritime Labour Compliance)",
+     "C": "DMLC Part II"
+    },
+    "klucz": "C",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": "B",
+     "tekst": "Wymagania administracji, także o procedurach skarg, są w DMLC część I. Część II opisuje środki armatora."
+    }
+   },
+   {
+    "nr": 73,
+    "tresc": "W obecnym systemie inspekcji PSC maksymalny okres między rutynowymi inspekcjami może być wydłużony do:",
+    "odpowiedzi": {
+     "A": "12 miesięcy",
+     "B": "24 miesięcy",
+     "C": "36 miesięcy"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 74,
+    "tresc": "W obecnym systemie inspekcji PSC statek o niskim profilu ryzyka będzie poddawany inspekcji co:",
+    "odpowiedzi": {
+     "A": "6 miesięcy",
+     "B": "12 miesięcy",
+     "C": "24-36 miesięcy"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 75,
+    "tresc": "W System Wspomagania Decyzji Kapitana powinny być wyposażone:",
+    "odpowiedzi": {
+     "A": "statki towarowe",
+     "B": "nie ma takiego wymagania",
+     "C": "statki pasażerskie"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 76,
+    "tresc": "Według wymogów ISM Code audyty wewnętrzne na statku należy przeprowadzać w odstępach czasu nie przekraczających:",
+    "odpowiedzi": {
+     "A": "12 miesięcy",
+     "B": "24 miesięcy",
+     "C": "36 miesięcy"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 77,
+    "tresc": "Wykryta podczas audytu niezgodność duża (Major Non-Conformity ) skutkuje:",
+    "odpowiedzi": {
+     "A": "skróceniem czasu na wykonanie działań korygujących",
+     "B": "zawieszeniem ważności Safety Management Certificate",
+     "C": "unieważnieniem Safety Management Certificate"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 78,
+    "tresc": "Z którego zalącznika (Annex) do Konwencji MARPOL wynika obowiązek posiadania przez statek planu SOPEP?",
+    "odpowiedzi": {
+     "A": "Annex IV",
+     "B": "Annex I",
+     "C": "Annex VI"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 79,
+    "tresc": "Formuła określająca sposób rozliczania czasu załadunku/wyładunku (czasu dozwolonego) „W.P. SHEXUU” oznacza „przy odpowiednich warunkach atmosferycznych, oraz:",
+    "odpowiedzi": {
+     "A": "z wyłączeniem niedziel i dni świątecznych, nawet jeśli zostały użyte",
+     "B": "z wyłączeniem niedziel i dni świątecznych, chyba że zostały użyte",
+     "C": "łącznie z niedzielami i dniami świątecznymi, nawet jeśli nie zostały użyte"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 80,
+    "tresc": "Opłata czarterowa HIRE dotyczy następującej umowy czarterowej:",
+    "odpowiedzi": {
+     "A": "single voyage charter party",
+     "B": "consecutive voyages charter party",
+     "C": "time charter party",
+     "D": "round charter party"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 81,
+    "tresc": "Żegluga liniowa. Starszy oficer nie może dopuścić do załadowania na statek towarów, które nie widnieją na następującym dokumencie:",
+    "odpowiedzi": {
+     "A": "Cargo Manifest",
+     "B": "Booking note",
+     "C": "Cargo booking list",
+     "D": "Mate’s receipt"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 82,
+    "tresc": "Klauzula dotycząca możliwości złożenia noty gotowości oznaczona: „NOR Within 24 hrs F H E X” oznacza, że nota może być złożona w następującym momencie:",
+    "odpowiedzi": {
+     "A": "o godzinie 1200 LT w święto",
+     "B": "o godzinie 1200 LT w niedzielę",
+     "C": "o godzinie 1200 LT w piątek"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 83,
+    "tresc": "Opcja w czarterze pozwalająca czarterującemu dodać czas spożytkowany na załadunek i wyładunek podczas rozliczania czasu dozwolonego określa się jako:",
+    "odpowiedzi": {
+     "A": "daily / hourly rate",
+     "B": "laydays",
+     "C": "reversible time",
+     "D": "despatch half demurrage"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 84,
+    "tresc": "W przypadku opcji w czarterze „5000 tons min/max”:",
+    "odpowiedzi": {
+     "A": "decyzja o ostatecznej ilości załadowanego ładunku powinna być podjęta przez przewoźnika w momencie złożenia noty gotowości",
+     "B": "należy załadować dokładnie 5000 ton ładunku",
+     "C": "czarterujący po akceptacji noty gotowości powinien zdecydować o ostatecznej ilości ładunku, w stosunku do planowanych 5000 ton"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 85,
+    "tresc": "W ramach inspekcji państwa bandery statek o polskiej przynależności podlega inspekcji pośredniej, przeprowadzanej w celu potwierdzenia ważności certyfikatu:",
+    "odpowiedzi": {
+     "A": "w okresie od 3 miesięcy przed upływem drugiej daty rocznicowej do 3 miesięcy po tej dacie",
+     "B": "w okresie od 3 miesięcy przed upływem trzeciej daty rocznicowej do 3 miesięcy po tej dacie",
+     "C": "dozwolone jest przeprowadzenie inspekcji w terminie określonym w pkt A lub pkt B powyżej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 86,
+    "tresc": "„Spostrzeżenie” wg. terminologii ISM oznacza:",
+    "odpowiedzi": {
+     "A": "Naoczną obserwację audytora nie opartą następnie w dowodach materialnych",
+     "B": "Stwierdzenie przez audytora faktu, który nie narusza wymagań Kodeksu ISM",
+     "C": "Stwierdzenie przez audytora faktu, który nie narusza wymagań Kodeksu ISM, ale w przyszłości może doprowadzić do niezgodności",
+     "D": "Pisemne stwierdzenie przez audytora naruszenia wymagań Kodeksu ISM, które może w przyszłości doprowadzić do niezgodności"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 87,
+    "tresc": "Tymczasowy certyfikat zarządzania bezpieczeństwem wystawiany jest na okres nieprzekraczający:",
+    "odpowiedzi": {
+     "A": "6 miesięcy",
+     "B": "6 miesięcy z możliwością wyjątkowego przedłużenia o kolejne 6 miesięcy",
+     "C": "12 miesięcy",
+     "D": "5 lat"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 88,
+    "tresc": "Jak długo należy przechowywać na statku Książkę Zapisów o Postępowaniu z Odpadami:",
+    "odpowiedzi": {
+     "A": "pięć lat od ostatniego wpisu",
+     "B": "dwa lata od ostatniego wpisu",
+     "C": "można zdać zaraz po zapełnieniu wszystkich stron"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 89,
+    "tresc": "Konwencja FAL. Statkowy manifest ładunkowy może być przedłożony przed wejściem do portu zamiast:",
+    "odpowiedzi": {
+     "A": "FAL Form 7",
+     "B": "FAL Form 3",
+     "C": "FAL Form 2",
+     "D": "FAL Form 1"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 90,
+    "tresc": "Który dokument związany z Konwencją o Pracy na Morzu (MLC) wypełnia pośrednik pracy",
+    "odpowiedzi": {
+     "A": "MLC Certificate",
+     "B": "DMLC Part I (Declaration of Maritime Labour Compliance)",
+     "C": "DMLC Part II (Declaration of Maritime Labour Compliance)",
+     "D": "żadny z powyższych"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 91,
+    "tresc": "Kapitan statku (lub osoba przez niego upoważniona) przeprowadza kontrole kuchni oraz zapasów i miejsc przechowywania żywności i wody pitnej na statku, co najmniej:",
+    "odpowiedzi": {
+     "A": "raz na kwartał",
+     "B": "raz w miesiącu",
+     "C": "raz w tygodniu"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 92,
+    "tresc": "Po przeprowadzonej kontroli i braku konieczności deratyzacji statku, portowa inspekcja sanitarna wystawia dla statku następujący dokument:",
+    "odpowiedzi": {
+     "A": "Deratting Exemption Certificate",
+     "B": "International Ship Deratting Certificate",
+     "C": "Ship Sanitation Control Certificate",
+     "D": "Ship Sanitation Control Exemption Certificate"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 93,
+    "tresc": "Kto przygotowuje Kwit Sternika (Mate’s Receipt) ?",
+    "odpowiedzi": {
+     "A": "starszy oficer",
+     "B": "oficer pokładowy",
+     "C": "załadowca",
+     "D": "agent statku"
+    },
+    "klucz": "C",
+    "ostrzezenie": {
+     "poziom": "dyskusyjne",
+     "sugerowana": "A",
+     "tekst": "Kwit sternika podpisuje starszy oficer, choć formularz często przygotowuje załadowca."
+    }
+   },
+   {
+    "nr": 94,
+    "tresc": "Która formuła określa, że NOR może być złożony niezależnie, czy statek jest przy nabrzeżu czy nie, czy jest w porcie czy nie, czy posiada wolność ruchów czy nie lub czy został odprawiony celnie czy też nie:",
+    "odpowiedzi": {
+     "A": "WIBON",
+     "B": "WCCON",
+     "C": "WWWW",
+     "D": "WIFPON"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 95,
+    "tresc": "Armator obwiązany jest zapewnić wyżywienie na statku, jednak nie musi uwzględniać:",
+    "odpowiedzi": {
+     "A": "różnic kulturowych w załodze statku",
+     "B": "różnic religijnych w załodze statku",
+     "C": "czasu trwania podroży morskiej",
+     "D": "musi uwzględnić wszystkie powyższe czynniki"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 96,
+    "tresc": "W którym dokumencie Konwencji MLC można znaleźć informację odnośnie przepisów państwa bandery w celu zapewnienia opieki medycznej i zapobiegania wypadkom na danym statku?",
+    "odpowiedzi": {
+     "A": "Morski Certyfikat Pracy",
+     "B": "Deklaracja Zgodności część I",
+     "C": "Deklaracja Zgodności część II",
+     "D": "Marynarska umowa o pracę"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 97,
+    "tresc": "Certyfikat IOPP traci ważność w dniu dzisiejszym. W tym samym dniu statek przeszedł pozytywnie wymagany przegląd i wychodzi w morze. Które z poniższych działań inspektora jest właściwe",
+    "odpowiedzi": {
+     "A": "inspektor musi wystawić nowy certyfikat przed wyjściem w morze",
+     "B": "istniejący certyfikat może być potwierdzony jako ważny do czasu wejścia do następnego portu",
+     "C": "istniejący certyfikat może być potwierdzony jako ważny na okres do 90 dni",
+     "D": "istniejący certyfikat może być potwierdzony jako ważny na okres do 150 dni"
+    },
+    "klucz": "D"
+   }
+  ]
+ },
+ {
+  "dzial": "Bezpieczeństwo statku",
+  "pytania": [
+   {
+    "nr": 1,
+    "tresc": "Aktualna kopia tomu III Międzynarodowego lotniczego i morskiego poradnika poszukiwania i ratownictwa (IAMSAR) powinna znajdować się na:",
+    "odpowiedzi": {
+     "A": "wszystkich statkach o ile administracja nie ograniczy tego wymogu dla określonych kategorii statków",
+     "B": "wszystkich statkach o pojemności brutto 150 i powyżej",
+     "C": "statkach o pojemności brutto 500 i powyżej w żegludze międzynarodowej"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 2,
+    "tresc": "Alarmy pożarowe ogłaszane są sygnałem o charakterystyce którego decyduje:",
+    "odpowiedzi": {
+     "A": "armator",
+     "B": "towarzystwo klasyfikacyjne",
+     "C": "państwo bandery"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 3,
+    "tresc": "Alarmy sterowania awaryjnego powinny być prowadzone według Konwencji SOLAS:",
+    "odpowiedzi": {
+     "A": "minimum 1 raz w miesiącu",
+     "B": "minimum raz na 3 miesiące",
+     "C": "nie ma takiego wymagania"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 4,
+    "tresc": "Cargo Ship Safety Certificate może być zastąpiony następującymi dokumentami:",
+    "odpowiedzi": {
+     "A": "Document of Compliance, Cargo Ship Safety Radio Certificate, Cargo Ship Safety Equipment Certificate",
+     "B": "Cargo Ship Safety Construction Certificate, Cargo Ship Safety Radio Certificate, Certificate of Class",
+     "C": "Cargo Ship Safety Construction Certificate, Cargo Ship Safety Radio Certificate, Cargo Ship Safety Equipment Certificate"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 5,
+    "tresc": "Certyfikat bezpiecznej obsługi statku określa:",
+    "odpowiedzi": {
+     "A": "wykaz wymaganych instrukcji alarmowych i przydzielonej do ich realizacji załogi",
+     "B": "wykaz minimalnej obsady statku wraz z koniecznymi świadectwami i dyplomami",
+     "C": "wykaz urządzeń wymagających instrukcji koniecznych do bezpiecznej obsługi"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 6,
+    "tresc": "Certyfikat bezpiecznej obsługi statku zawiera dane dotyczące:",
+    "odpowiedzi": {
+     "A": "wykazu urządzeń wymagających instrukcji bezpiecznej obsługi",
+     "B": "wykazu wymaganych instrukcji alarmowych i stosowanych języków",
+     "C": "wykazu minimalnej obsady statku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 7,
+    "tresc": "Certyfikat zarządzania bezpieczeństwem jest wydawany:",
+    "odpowiedzi": {
+     "A": "dla statku i potwierdzony corocznie",
+     "B": "dla armatora i potwierdzany corocznie",
+     "C": "dla statku jeden raz w ciągu pięciu lat"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 8,
+    "tresc": "Certyfikat zarządzania bezpieczeństwem (kodeks ISM) wydawany jest:",
+    "odpowiedzi": {
+     "A": "armatorowi maksymalnie na 5 lat i potwierdzany corocznie",
+     "B": "dla statku maksymalnie na 5 lat i potwierdzany w połowie okresu jego ważności",
+     "C": "dla statku maksymalnie na 5 lat i potwierdzany corocznie"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 9,
+    "tresc": "Certyfikat zarządzania bezpieczeństwem potwierdza, że:",
+    "odpowiedzi": {
+     "A": "statek wypełnia wymagania Kodeksu ISM",
+     "B": "wyposażenie statku jest zgodne z wymogami Konwencji SOLAS",
+     "C": "armator wdrożył i wypełnia postanowienia Kodeksu ISM"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 10,
+    "tresc": "Co oznacza sygnał jednoliterowy ,,Q’’?",
+    "odpowiedzi": {
+     "A": "„Mój statek jest zdrowy i proszę o prawo poruszania się”",
+     "B": "„Potrzebuję pomocy”",
+     "C": "„Kierujecie się ku niebezpieczeństwu”"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 11,
+    "tresc": "Co oznacza sygnał jednoliterowy ,,W’’?",
+    "odpowiedzi": {
+     "A": "„Potrzebuję holownika”",
+     "B": "„Jestem niezdolny do ruchu”",
+     "C": "„Potrzebuję pomocy medycznej”"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 12,
+    "tresc": "Co to jest \"obszar specjalny\" w rozumieniu Konwencji MARPOL?",
+    "odpowiedzi": {
+     "A": "akwen, który z przyczyn oceanograficznych i ekologicznych podlega szczególnej ochronie przed zanieczyszczeniem",
+     "B": "akwen, przeznaczony dla okresowych ćwiczeń marynarki wojennej",
+     "C": "akwen, na którym ruch statków jest ograniczony ze względu na niebezpieczeństwa nawigacyjne",
+     "D": "akwen, na którym czasowo zawieszono obowiązujące przepisy"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 13,
+    "tresc": "Czy numer IMO powinien być naniesiony trwale na konstrukcji statku?",
+    "odpowiedzi": {
+     "A": "jeśli taki jest wymóg instytucji klasyfikacyjnej",
+     "B": "tak, w miejscach określonych szczegółowymi przepisami",
+     "C": "nie ma takiego wymagania"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 14,
+    "tresc": "Czy sporządzanie planu podróży wynika z przepisów?",
+    "odpowiedzi": {
+     "A": "tak, z zapisów Konwencji SOLAS",
+     "B": "tak, z zapisów Konwencji COLREG",
+     "C": "nie ma takiego wymagania",
+     "D": "wynika z przepisów wewnętrznych armatora"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 15,
+    "tresc": "Czy stosuje się przepisy dotyczące inspekcji państw portu dla jachtów rekreacyjnych, innych niż komercyjnne i statków rybackich?",
+    "odpowiedzi": {
+     "A": "dla statków rybackich",
+     "B": "tak",
+     "C": "nie"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 16,
+    "tresc": "Czy uproszczone „czarne skrzynki” S-VDR mogą być montowane na statkach pasażerskich?",
+    "odpowiedzi": {
+     "A": "tak",
+     "B": "nie",
+     "C": "tak, ale tylko na niektórych"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 17,
+    "tresc": "Czy w spalarce okrętowej można spalać PVC?",
+    "odpowiedzi": {
+     "A": "nie, chyba że statek posiada specjalny certyfikat IMO",
+     "B": "bezwzględnie nie można",
+     "C": "można, ale nie bliżej niż 12 Mm od lądu",
+     "D": "można, ale popiół należy bezwzględnie zdać na ląd"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 18,
+    "tresc": "Ćwiczenia wejścia do przestrzeni zamkniętych i operacji ratunkowych dla członków załóg odpowiedzialnych za te działania zgodnie z konwencją SOLAS - III/19.3.3 powinny odbywać się co najmniej:",
+    "odpowiedzi": {
+     "A": "raz na 2 miesiące",
+     "B": "raz na miesiąc",
+     "C": "każdorazowo po wymianie członka załogi odpowiedzialnego za te działania"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 19,
+    "tresc": "Designated person – według rozumienia Kodeksu ISM:",
+    "odpowiedzi": {
+     "A": "powinna znajdować się tylko na statku (jest członkiem załogi)",
+     "B": "może znajdować się na lądzie lub na statku w zależności od decyzji armatora",
+     "C": "powinna znajdować się na lądzie (jest pracownikiem lądowym armatora)"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 20,
+    "tresc": "Dokument zgodności (kodeks ISM) wydawany jest:",
+    "odpowiedzi": {
+     "A": "armatorowi maksymalnie na 5 lat i potwierdzany corocznie",
+     "B": "armatorowi maksymalnie na 5 lat i potwierdzany w połowie okresu jego ważności",
+     "C": "dla statku maksymalnie na 5 lat i potwierdzany corocznie"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 21,
+    "tresc": "Dokument zgodności – DoC – wydawany jest dla:",
+    "odpowiedzi": {
+     "A": "armatora",
+     "B": "państwa bandery",
+     "C": "statku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 22,
+    "tresc": "Ergonomia (nauka o pracy ludzkiej) to:",
+    "odpowiedzi": {
+     "A": "dyscyplina wiedzy zajmująca się zasadami i metodami dostosowania warunków pracy do właściwości fizycznych i psychicznych człowieka",
+     "B": "dyscyplina wiedzy zajmująca się sposobem umiejętnego przyswajania wiedzy",
+     "C": "dyscyplina zajmująca się współczesnymi sposobami przekazywania wiedzy (nauczania)"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 23,
+    "tresc": "Harmonizacja systemu przeglądów i wydawania świadectw/certyfikatów odbywa się na mocy:",
+    "odpowiedzi": {
+     "A": "protokołu 1988 do Konwencji SOLAS",
+     "B": "przepisów o konstrukcji statków towarowych",
+     "C": "uzgodnień pomiędzy członkami Rady IMO"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 24,
+    "tresc": "Ile rozdziałów zawiera Konwencja SOLAS?",
+    "odpowiedzi": {
+     "A": "15",
+     "B": "9",
+     "C": "7",
+     "D": "5"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 25,
+    "tresc": "Inspektorzy PSC sprawdzają statki:",
+    "odpowiedzi": {
+     "A": "tylko podnoszące bandery państwa portu",
+     "B": "tylko podnoszące bandery państw obcych",
+     "C": "wszystkie statki niezależnie od bandery"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 26,
+    "tresc": "Jak często CSO lub SSO powinni przeprowadzać alarmy/ćwiczenia sprawdzające efektywność implementacji SSP na statku?",
+    "odpowiedzi": {
+     "A": "raz na trzy miesiące",
+     "B": "raz na dwa tygodnie",
+     "C": "raz na miesiąc",
+     "D": "raz na pół roku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 27,
+    "tresc": "Jak często dokonywany jest przegląd klasowy maszynowni?",
+    "odpowiedzi": {
+     "A": "corocznie",
+     "B": "co pięć lat",
+     "C": "co trzy lata",
+     "D": "co dwa lata"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 28,
+    "tresc": "Jak często należy dokonywać przeglądu klasyfikacyjnego systemu gazu obojętnego?",
+    "odpowiedzi": {
+     "A": "corocznie",
+     "B": "co pięć lat",
+     "C": "co trzy lata",
+     "D": "co dwa lata"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 29,
+    "tresc": "Jak wg. SOLAS definiowane są statki pasażerskie?",
+    "odpowiedzi": {
+     "A": "statki przystosowane do przewozu pasażerów",
+     "B": "statki posiadające miejsca specjalnie dla pasażerów w liczbie co najmniej połowy liczebności załogi",
+     "C": "statki przewożące więcej niż 12 pasażerów",
+     "D": "statki przewożące co najmniej 1 osobę, nie będącą członkiem załogi"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 30,
+    "tresc": "Jaki gaz jest brany pod uwagę przy pomiarze efektywności energetycznej statku?",
+    "odpowiedzi": {
+     "A": "dwutlenek węgla (CO2)",
+     "B": "tlenek węgla (CO)",
+     "C": "dwutlenek azotu (NO2)",
+     "D": "dwutlenek siarki (SO2)"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 31,
+    "tresc": "Jakie elementy konstrukcyjne są niezbędne do otrzymania klasy lodowej?",
+    "odpowiedzi": {
+     "A": "odpowiednia moc maszyn, śruba napędowa w dyszy",
+     "B": "wzmocnienie części dziobowej, dodatkowe agregaty",
+     "C": "kształt dziobnicy, stary strumieniowe",
+     "D": "odpowiednia moc maszyn, wzmocnienia kadłuba"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 32,
+    "tresc": "Jakie statki mają obowiązek posiadania podręcznika szkoleniowego LSA?",
+    "odpowiedzi": {
+     "A": "wszystkie statki",
+     "B": "tylko statki towarowe",
+     "C": "statki o pojemności brutto 500 i powyżej",
+     "D": "statki pasażerskie"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 33,
+    "tresc": "Kadencja Rady IMO trwa:",
+    "odpowiedzi": {
+     "A": "4 lata",
+     "B": "2 lata",
+     "C": "5 lat"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 34,
+    "tresc": "Kodeks LSA precyzuje wymagania dla:",
+    "odpowiedzi": {
+     "A": "oficerów bezpieczeństwa – Safety Officer – na statkach morskich",
+     "B": "producentów wyposażenia ratunkowego",
+     "C": "producentów wyposażenia nawigacyjnego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 35,
+    "tresc": "Kodeks LSA zawiera:",
+    "odpowiedzi": {
+     "A": "wykaz środków ratunkowych wymaganych na statkach morskich",
+     "B": "ogólnie wykaz środków ratunkowych wykorzystywanych na morzu",
+     "C": "parametry techniczo-eksploatacyjne, które muszą być spełniane przez środki ratunkowe"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 36,
+    "tresc": "Komitetem IMO jest:",
+    "odpowiedzi": {
+     "A": "IALA",
+     "B": "MSC",
+     "C": "SDC"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 37,
+    "tresc": "Konserwacja statku i wyposażenia musi być prowadzona według:",
+    "odpowiedzi": {
+     "A": "procedur wprowadzonych przez kierownictwo statku",
+     "B": "procedur uznanych za właściwe przez osobę odpowiedzialną za dane wyposażenie",
+     "C": "procedur wprowadzonych przez armatora"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 38,
+    "tresc": "Kto desygnuje CSO (Company Security Officer)?",
+    "odpowiedzi": {
+     "A": "administracja państwa bandery",
+     "B": "czarterujący",
+     "C": "DPA (Designated Person Ashore)",
+     "D": "armator"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 39,
+    "tresc": "Kto sporządza/wypełnia Declaration of Security zgodnie z zaleceniami Kodeksu ISPS?",
+    "odpowiedzi": {
+     "A": "kapitan lub SSO",
+     "B": "kapitan",
+     "C": "SSO",
+     "D": "DPA (Designated Person Ashore)"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 40,
+    "tresc": "Która część Kodeksu STCW jest obowiązkowa?",
+    "odpowiedzi": {
+     "A": "część A",
+     "B": "część B",
+     "C": "obie części (A i B)",
+     "D": "obie części są tylko zaleceniami"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 41,
+    "tresc": "Memorandum Paryskie jest to:",
+    "odpowiedzi": {
+     "A": "międzynarodowe porozumienie administracji morskich państw Europy (członków Memorandum)",
+     "B": "międzynarodowe porozumienie administracji morskich państw Europy (członków Memorandum), Kanady i USA",
+     "C": "międzynarodowe porozumienie administracji morskich państw Europy (członków Memorandum) i Kanady"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 42,
+    "tresc": "Minimalny wiek osób zatrudnianych na statku w charakterze zawodowej załogi wynosi w świetle przepisów krajowych:",
+    "odpowiedzi": {
+     "A": "16",
+     "B": "18",
+     "C": "21"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 43,
+    "tresc": "Minimum Safe Manning Certificate jest wystawiany:",
+    "odpowiedzi": {
+     "A": "na 5 lat i wymaga jednego potwierdzenia (między 24 a 36 miesiącem)",
+     "B": "na 5 lat i wymaga corocznego potwierdzania (+/- 3 miesiące od każdej rocznicy)",
+     "C": "raz na 5 lat"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 44,
+    "tresc": "Mobbing oddziałuje na załogi statków w sposób:",
+    "odpowiedzi": {
+     "A": "pozytywny (motywuje do lepszej pracy)",
+     "B": "negatywny (uporczywe i długotrwałe nękanie pracownika mające na celu poniżenie lub ośmieszenie go)",
+     "C": "obojętny"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 45,
+    "tresc": "Mobbing pochyły zachodzi pomiędzy:",
+    "odpowiedzi": {
+     "A": "pracownikiem i współpracownikiem (na tym samym poziomie)",
+     "B": "przełożonym przeciwko podwładnym",
+     "C": "podwładnym przeciwko przełożonemu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 46,
+    "tresc": "Numer identyfikacyjny IMO nadawany statkom:",
+    "odpowiedzi": {
+     "A": "może zostać przyznany innym statkom w przypadku zmiany bandery",
+     "B": "nie zmienia się przez cały okres życia statku, niezależnie od zmiany jego rejestracji, pojemności brutto czy wymiarów",
+     "C": "po określonym czasie numer zostaje skancelowany"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 47,
+    "tresc": "Obecnie masowce:",
+    "odpowiedzi": {
+     "A": "muszą być budowane jako statki dwuposzyciowe",
+     "B": "mogą być budowane jako dwu- lub jednoposzyciowe (wybór należy do armatora)",
+     "C": "mogą być budowane jako dwu- lub jednoposzyciowe (wybór należy do państwa bandery)"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 48,
+    "tresc": "Ograniczenia dotyczące żeglugi masowców z pustą ładownią w stanie załadowanym dotyczą:",
+    "odpowiedzi": {
+     "A": "wszystkich masowców",
+     "B": "masowców starszych niż 10 lat",
+     "C": "masowców starszych niż 10 lat i dłuższych niż 150 metrów"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 49,
+    "tresc": "Organami inspekcyjnymi kontrolującymi warunki pracy i życia marynarzy na statku są:",
+    "odpowiedzi": {
+     "A": "Inspekcja Państwa Portu i Inspekcja Państwa Bandery",
+     "B": "Państwowa Inspekcja Pracy i inspektorzy ITF",
+     "C": "Dyrektorzy Urzędów Morskich i Państwowa Inspekcja Pracy"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 50,
+    "tresc": "Osoba/y wyznaczone zgodnie z wymogami Międzynarodowego Kodeksu Zarządzania Bezpieczną Eksploatacją Statków i Zapobieganiem Zanieczyszczeniu (kodeks ISM) w celu utrzymania łączności pomiędzy armatorem a załogą statku powinna znajdować się:",
+    "odpowiedzi": {
+     "A": "powinna/y znajdować na każdym statku danego armatora",
+     "B": "powinna/y znajdować na każdym statku i w biurze armatora",
+     "C": "powinna znajdować się na lądzie w biurze armatora"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 51,
+    "tresc": "Państwowa Inspekcja Pracy – PIP podlega:",
+    "odpowiedzi": {
+     "A": "pracodawcy",
+     "B": "Ministerstwu Pracy",
+     "C": "Sejmowi"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 52,
+    "tresc": "Performance standards of navigational systems and equipment – są zawarte:",
+    "odpowiedzi": {
+     "A": "w odpowiednich rezolucjach IMO",
+     "B": "w Konwencji SOLAS, rozdział V",
+     "C": "w Kodeksie Urządzeń i Systemów Nawigacyjnych"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 53,
+    "tresc": "Po stwierdzeniu poważnych zaniedbań związanych z bezpieczeństwem inspektor PSC:",
+    "odpowiedzi": {
+     "A": "nie ma prawa wydawania decyzji o zatrzymaniu statku",
+     "B": "może zatrzymać statek do momentu usunięcia zaniedbań",
+     "C": "nie może zatrzymać statku, a jedynie podać termin usunięcia zaniedbań"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 54,
+    "tresc": "Po wejściu na mieliznę o podłożu kamiennym napełnianie zbiorników balastowych jest:",
+    "odpowiedzi": {
+     "A": "wskazane",
+     "B": "zabronione",
+     "C": "możliwe dopiero po określeniu występujących przebić kadłuba"
+    },
+    "klucz": "A",
+    "ostrzezenie": {
+     "poziom": "dyskusyjne",
+     "sugerowana": "C",
+     "tekst": "Przy możliwych przebiciach kadłuba rozsądniej najpierw ocenić uszkodzenia."
+    }
+   },
+   {
+    "nr": 55,
+    "tresc": "Po wejściu na piaszczystą mieliznę rzucenie kotwic jest:",
+    "odpowiedzi": {
+     "A": "wskazane",
+     "B": "zabronione",
+     "C": "możliwe dopiero po określeniu głębokości"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 56,
+    "tresc": "Potwierdzeniem posiadania kwalifikacji zawodowych niezbędnych do zajmowania stanowisk nieoficerskich jest:",
+    "odpowiedzi": {
+     "A": "dyplom",
+     "B": "świadectwo",
+     "C": "nie są wymagane takie potwierdzenia"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 57,
+    "tresc": "Organem wykonawczym IMO jest:",
+    "odpowiedzi": {
+     "A": "Rada IMO",
+     "B": "Sekretarz Generalny IMO",
+     "C": "Zgromadzenie Ogólne IMO"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 58,
+    "tresc": "Pracoholizm jest stanem uzależnienia od wykonywanej pracy polegającym na tym, że pracownik traci zdolność oddzielenia spraw zawodowych od życia osobistego i polega on na:",
+    "odpowiedzi": {
+     "A": "myśleniu w wolnym czasie po pracy o problemach związanych z pracą",
+     "B": "bezwzględnym podporządkowaniu życia osobistego pracy zawodowej kosztem rodziny, urlopu i prywatności",
+     "C": "przychodzeniu do pracy na 8 godzin i umiejętności odizolowania się od problemów związanych z pracą"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 59,
+    "tresc": "Problem w przystosowaniu marynarzy do pracy polega na:",
+    "odpowiedzi": {
+     "A": "ciągłej aklimatyzacji, rozłące z rodziną, zmianie stref klimatycznych, zmianie czasu pracy, nowym miejscu pracy i obcowaniu z nową załogą",
+     "B": "zapoznaniu się z nowymi technologiami i instrukcjami związanymi z nawigacją i łącznością",
+     "C": "zbyt długim pobycie w morzu a zbyt krótkim urlopie"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 60,
+    "tresc": "Przycisk alertu o zagrożeniu ochrony statku według SOLAS powinien być zainstalowany:",
+    "odpowiedzi": {
+     "A": "w jednym dowolnym miejscu",
+     "B": "nie ma takich wymagań",
+     "C": "na mostku i co najmniej jednym innym miejscu"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 61,
+    "tresc": "Przycisk alertu o zagrożeniu ochrony statku według SOLAS powinien uruchamiać alarm:",
+    "odpowiedzi": {
+     "A": "na statkach znajdujących się w pobliżu",
+     "B": "w siedzibie armatora",
+     "C": "na pokładzie statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 62,
+    "tresc": "Skuteczność opuszczenia statku przez łódz to:",
+    "odpowiedzi": {
+     "A": "zdolność łodzi ratunkowej wodowanej przez swobodny spadek do oddalenia się od statku po takim wodowaniu bez użycia silnika",
+     "B": "zdolność łodzi ratunkowej wodowanej przez swobodny spadek do oddalenia się od statku po takim wodowaniu z użyciem silnika",
+     "C": "zdolność łodzi ratunkowej wodowanej przez swobodny spadek do oddalenia się od statku po takim wodowaniu z użyciem silnika z prędkością 5 węzłów"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 63,
+    "tresc": "System alertu o zagrożeniu ochrony statku powinien umożliwić jego aktywację z:",
+    "odpowiedzi": {
+     "A": "mostka nawigacyjnego i kabiny kapitana",
+     "B": "mostka nawigacyjnego i kabiny Oficera Ochrony Statku",
+     "C": "mostka nawigacyjnego oraz z co najmniej jednego innego miejsca"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 64,
+    "tresc": "System wspomagania decyzji kapitana statku pasażerskiego:",
+    "odpowiedzi": {
+     "A": "musi być tylko w postaci drukowanej",
+     "B": "może być w formie systemu informatycznego",
+     "C": "nie jest to zdefiniowane"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 65,
+    "tresc": "System wspomagania decyzji kapitana zgodny z prawidłem III/29 konwencji SOLAS wymagany jest na:",
+    "odpowiedzi": {
+     "A": "wszystkich statkach o pojemności brutto 10 000 i powyżej",
+     "B": "wszystkich tankowcach",
+     "C": "wszystkich statkach pasażerskich"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 66,
+    "tresc": "Szalupy ratunkowe swobodnego spadku są wymagane dla statków budowanych po 01.07.2006 przez:",
+    "odpowiedzi": {
+     "A": "Konwencję SOLAS dla statków towarowych",
+     "B": "Konwencję SOLAS dla zbiornikowców",
+     "C": "Konwencję SOLAS dla masowców"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 67,
+    "tresc": "W alarmy wtargnięcia wody powinny być wyposażane tylko:",
+    "odpowiedzi": {
+     "A": "statki towarowe",
+     "B": "masowce oraz staki inne niż masowce, jeśli są jednoposzyciowe",
+     "C": "statki pasażerskie"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 68,
+    "tresc": "W ilu egzemplarzach wydaje się dokument bezpieczeństwa statku?",
+    "odpowiedzi": {
+     "A": "5",
+     "B": "3",
+     "C": "2"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 69,
+    "tresc": "W jakich widełkach czasowych można przeprowadzać roczny przegląd klasowy?",
+    "odpowiedzi": {
+     "A": "nie można przekroczyć daty rocznej",
+     "B": "w okresie od miesiąca przed do miesiąca po dacie rocznej",
+     "C": "nie przeprowadza się rocznych przeglądów klasowych",
+     "D": "w okresie od trzech miesięcy przed do trzech miesięcy po dacie rocznej"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 70,
+    "tresc": "W przypadku gdy po kolizji statków nie następuje ich fizyczne rozejście:",
+    "odpowiedzi": {
+     "A": "można manewrować silnikiem głównym wstecz",
+     "B": "manewrowanie silnikiem wstecz jest zabronione",
+     "C": "manewrowanie silnikiem wstecz jest możliwe po poinformowaniu statku przeciwnego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 71,
+    "tresc": "W przypadku, gdy statek przechodzi pod flagę innego państwa lub zostaje sprzedany innemu właścicielowi, Zapis Historii Statku – CSR:",
+    "odpowiedzi": {
+     "A": "pozostaje na statku",
+     "B": "zostaje przekazany Administracji w celu archiwizacji",
+     "C": "pozostaje u sprzedającego statek"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 72,
+    "tresc": "W przypadku wystąpienia kolizji statków:",
+    "odpowiedzi": {
+     "A": "musi bezwzględnie zostać ogłoszony alarm ogólny",
+     "B": "decyzja o ogłoszeniu alarmu ogólnego jest zawsze uzależniona od subiektywnej oceny kapitana",
+     "C": "bezwzględne ogłoszenie alarmu ogólnego jest uzależnione od zapisu w rozkładzie alarmowym"
+    },
+    "klucz": "C",
+    "ostrzezenie": {
+     "poziom": "dyskusyjne",
+     "sugerowana": "A",
+     "tekst": "W praktyce po kolizji od razu ogłasza się alarm ogólny."
+    }
+   },
+   {
+    "nr": 73,
+    "tresc": "W Statkowej Księdze Zarządzania Bezpieczeństwem powinny znajdować się informacje o:",
+    "odpowiedzi": {
+     "A": "wymaganej obsadzie statku zapewniającej jego bezpieczną eksploatację",
+     "B": "strukturze organizacyjnej całego przedsiębiorstwa",
+     "C": "liczbie środków ratunkowych, które muszą znajdować się na burcie statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 74,
+    "tresc": "W System Wspomagania Decyzji Kapitana powinny być wyposażone:",
+    "odpowiedzi": {
+     "A": "statki towarowe",
+     "B": "nie ma takiego wymagania",
+     "C": "statki pasażerskie"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 75,
+    "tresc": "Według V Rozdziału Konwencji SOLAS statek jest zobowiązany do:",
+    "odpowiedzi": {
+     "A": "wysyłania jednego raportu dziennego swojemu armatorowi",
+     "B": "wysyłania jednego raportu dziennego do administracji państwa bandery",
+     "C": "nie ma przepisów wymagających od statku wysyłania jakichkolwiek raportów dziennych"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 76,
+    "tresc": "Wykrycie oznacza:",
+    "odpowiedzi": {
+     "A": "zlokalizowanie rozbitków",
+     "B": "zlokalizowanie rozbitków lub jednostki ratunkowej",
+     "C": "zlokalizowanie jednostki ratunkowej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 77,
+    "tresc": "Zapis historii statku musi być przechowywany:",
+    "odpowiedzi": {
+     "A": "na statku",
+     "B": "u armatora",
+     "C": "zależy od decyzji armatora (nie jest to określone)"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 78,
+    "tresc": "Zbiorowy wypadek przy pracy ma miejsce, jeśli uczestniczy(-ą) w nim:",
+    "odpowiedzi": {
+     "A": "co najmniej 5 osób",
+     "B": "co najmniej 2 osoby",
+     "C": "co najmniej 6 osób"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 79,
+    "tresc": "ISPS. Deklaracja ochrony (Declaration of Security):",
+    "odpowiedzi": {
+     "A": "powinna być przekazana do regionalnego punktu kontaktowego 24 godz. przed przybyciem",
+     "B": "powinna być przekazana do regionalnego punktu kontaktowego 72 godz. przed przybyciem",
+     "C": "jest podpisywana w porcie przez oficerów ochrony: obiektu portowego i statku",
+     "D": "jest składana przez oficera ochrony armatora do oficera ochrony portu"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 80,
+    "tresc": "Osoby nieposiadające odpowiedniego dyplomu lub świadectwa mogą otrzymać zezwolenie wydane przez dyrektora urzędu morskiego na zajmowanie określonego stanowiska:",
+    "odpowiedzi": {
+     "A": "na czas dojścia do wskazanego portu",
+     "B": "na okres nie dłuższy niż 6 miesięcy",
+     "C": "na okres nie dłuższy niż 12 miesięcy"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 81,
+    "tresc": "Awaryjne źródło energii elektrycznej na statku towarowym powinno zapewnić oświetlenie awaryjne świateł nawigacyjnych, instalacji radiowej i środków łączności wewnętrznej przez okres:",
+    "odpowiedzi": {
+     "A": "3 godzin",
+     "B": "18 godzin",
+     "C": "36 godzin"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 82,
+    "tresc": "Administracja bandery statku może przedłużyć okres wymaganej kontroli technicznej pneumatycznych tratw ratunkowych i pneumatycznych pasów ratunkowych (w uznanej stacji obsługi):",
+    "odpowiedzi": {
+     "A": "do 17 miesięcy",
+     "B": "do 24 miesięcy",
+     "C": "do 36 miesięcy"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 83,
+    "tresc": "Zawieszenie lub wycofanie klasy statku ze względów bezpieczeństwa, od czasu ostatniej inspekcji w regionie Memorandum Paryskiego:",
+    "odpowiedzi": {
+     "A": "to czynnik nadrzędny do przeprowadzenia inspekcji państwa portu",
+     "B": "to nieprzewidziana okoliczność do przeprowadzenia inspekcji państwa portu",
+     "C": "nie ma wpływu na przeprowadzenie inspekcji państwa portu"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 84,
+    "tresc": "Zgodnie z Międzynarodową konwencją o bezpieczeństwie życia na morzu (SOLAS), 1974 pasażerem jest każda osoba oprócz:",
+    "odpowiedzi": {
+     "A": "kapitana i członków załogi",
+     "B": "kapitana i członków załogi oraz dzieci",
+     "C": "kapitana i członków załogi oraz dzieci w wieku poniżej 1 roku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 85,
+    "tresc": "Zgodnie z postanowieniami Międzynarodowych Przepisów Zdrowotnych (IHR, 2005) „wektor” stanowiący zagrożenie dla zdrowia publicznego oznacza:",
+    "odpowiedzi": {
+     "A": "osobę zainfekowaną",
+     "B": "owada lub inne zwierzę, które przenosi czynniki zakaźne",
+     "C": "skażony środek lokomocji w tym statek morski"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 86,
+    "tresc": "Jeśli na statku wystąpił jakikolwiek przypadek choroby, co do której istnieje podejrzenie, że jest chorobą zakaźną to kapitan powinien podać w Załączniku do Morskiej Deklaracji Zdrowia dane osób:",
+    "odpowiedzi": {
+     "A": "aktualnie chorych na pokładzie statku",
+     "B": "osób, które wyzdrowiały lub zostały chore ewakuowane",
+     "C": "osób, które zmarły na pokładzie statku z przyczyny innej niż wypadek",
+     "D": "wszystkich powyższych"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 87,
+    "tresc": "Certyfikat zarządzania bezpieczeństwem (SMC) może być wystawiony lub potwierdzony, jeśli:",
+    "odpowiedzi": {
+     "A": "niezgodność duża nie została usunięta",
+     "B": "niezgodność duża nie została usunięta, ale uzgodniono działania korekcyjne",
+     "C": "niezgodność nie została zamknięta, ale uzgodniono działania korekcyjne",
+     "D": "niezgodność nie została zamknięta"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 88,
+    "tresc": "Armator jest obowiązany dostarczyć członkom załogi statku środki ochrony indywidualnej oraz odzież i obuwie robocze:",
+    "odpowiedzi": {
+     "A": "nieodpłatnie – i środki te są własnością marynarza",
+     "B": "nieodpłatnie – i środki te są własnością armatora",
+     "C": "odpłatnie"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 89,
+    "tresc": "Linie talii używanych do wodowania jednostek ratunkowych powinny być:",
+    "odpowiedzi": {
+     "A": "Wzajemnie przestawianie w odstępach czasu nie dłuższych niż 30 miesięcy",
+     "B": "Poddawane okresowej inspekcji i wymieniane nie rzadziej niż co 5 lat",
+     "C": "Wymieniane co 30 miesięcy"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 90,
+    "tresc": "Podczas inspekcji PSC w regionie Memorandum Paryskiego PSC, każde z uchybień stwierdzonych na statku skutkuje przypisaniem mu 1 punktu. Uchybienia z obszaru Kodeksu ISM skutkują:",
+    "odpowiedzi": {
+     "A": "przypisaniem również 1 pkt",
+     "B": "przypisaniem 2 pkt",
+     "C": "przypisaniem 5 pkt"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 91,
+    "tresc": "SOLAS. Ćwiczenia wejścia do przestrzeni zamkniętych i operacji ratunkowych dla członków załóg odpowiedzialnych za te działania powinny odbywać się co najmniej:",
+    "odpowiedzi": {
+     "A": "raz na 3 miesiące",
+     "B": "raz na miesiąc",
+     "C": "raz na 2 miesiące"
+    },
+    "klucz": "C"
+   }
+  ]
+ },
+ {
+  "dzial": "Prawo morskie",
+  "pytania": [
+   {
+    "nr": 1,
+    "tresc": "Abandon przedmiotu ubezpieczenia polega na:",
+    "odpowiedzi": {
+     "A": "zrzeczeniu się na rzecz ubezpieczyciela praw do przedmiotu ubezpieczenia za zapłatą pełnej sumy ubezpieczenia",
+     "B": "zwrocie ubezpieczającemu wszelkich niezbędnych i celowych wydatków poniesionych w celu zachowania przedmiotu ubezpieczenia",
+     "C": "porzuceniu statku z zamiarem wyzbycia się własności"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 2,
+    "tresc": "Agent morski jest:",
+    "odpowiedzi": {
+     "A": "pełnomocnikiem armatora w określonym porcie lub na określonym obszarze",
+     "B": "osobą, która nie może działać jednocześnie na rzecz drugiej strony zawieranej za jego pośrednictwem umowy",
+     "C": "osobą działającą na podstawie każdorazowego zlecenia"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 3,
+    "tresc": "Bare-boat czarter ma miejsce wtedy, gdy armator zobowiązuje się oddać czarterującemu statek:",
+    "odpowiedzi": {
+     "A": "obsadzony załogą na czas oznaczony",
+     "B": "obsadzony załogą na okres jednej podróży",
+     "C": "bez załogi i wyposażenia"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 4,
+    "tresc": "Bilet pasażerski może być:",
+    "odpowiedzi": {
+     "A": "na okaziciela i imienny",
+     "B": "na zlecenie lub imienny",
+     "C": "tylko imienny"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 5,
+    "tresc": "Błąd nautyczny jest to błąd:",
+    "odpowiedzi": {
+     "A": "w zakresie nawigacji statku",
+     "B": "w zakresie nawigacji lub administracji statku",
+     "C": "przewoźnika w zakresie nawigacji lub administracji statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 6,
+    "tresc": "Certyfikat stwierdzający zabezpieczenie finansowe odpowiedzialności za szkodę spowodowaną zanieczyszczeniem olejami wydaje:",
+    "odpowiedzi": {
+     "A": "ubezpieczyciel lub klub ubezpieczeniowy",
+     "B": "administracja państwa bandery po przedstawieniu przez właściciela statku dokumentu zabezpieczenia finansowego",
+     "C": "nie jest wymagany, wystarczy oryginał polisy ubezpieczeniowej na statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 7,
+    "tresc": "Certyfikat ubezpieczenia odpowiedzialności za roszczenia morskie stanowi dokument, bez którego statek o polskiej przynależności:",
+    "odpowiedzi": {
+     "A": "może być używany w żegludze morskiej przez okres nie dłuższy niż 3 miesiące",
+     "B": "może być używany w żegludze morskiej przez okres nie dłuższy niż 6 miesięcy",
+     "C": "nie może być używany w żegludze morskiej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 8,
+    "tresc": "Czy statki podlegające zapisom konwencji mogą być zwolnione z niektórych jej postanowień?",
+    "odpowiedzi": {
+     "A": "nigdy nie mogą być zwolnione z postanowień konwencji",
+     "B": "mogą być zwolnione z postanowień, nie mających bezpośredniego wpływu na bezpieczeństwo statku",
+     "C": "mogą być zwolnione ze wszystkich lub niektórych na podstawie Cetryfikatu Zwolnienia",
+     "D": "mogą być zwolnione tylko z niektórych postanowień, wskazanych przez PSC"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 9,
+    "tresc": "Czy ubezpieczenie P&I jest obowiązkowe dla armatorów?",
+    "odpowiedzi": {
+     "A": "jest obowiązkowe",
+     "B": "jest obowiązkowe w przypadku niektórych ładunków",
+     "C": "jest zalecane",
+     "D": "nie jest, ale renomowani armatorzy należą do klubów P&I"
+    },
+    "klucz": "D",
+    "ostrzezenie": {
+     "poziom": "prawdopodobny_blad",
+     "sugerowana": "A",
+     "tekst": "Od 300 GT armator musi mieć ubezpieczenie lub inne zabezpieczenie roszczeń morskich (Kodeks morski, art. 102a). Klub P&I nie jest obowiązkowy."
+    }
+   },
+   {
+    "nr": 10,
+    "tresc": "Do awarii wspólnej zalicza się wydatki:",
+    "odpowiedzi": {
+     "A": "wynikające z normalnej eksploatacji statku i przewozu ładunku",
+     "B": "dokonane rozmyślnie i rozsądnie przez dyspaszera",
+     "C": "poniesione w celu uniknięcia wspólnego niebezpieczeństwa grożącego statkowi, ładunkowi i frachtowi"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 11,
+    "tresc": "Do okresu zatrudnienia marynarza zalicza się:",
+    "odpowiedzi": {
+     "A": "czas oczekiwania na repatriację i czas repatriacji",
+     "B": "czas repatriacji, bez czasu oczekiwania na repatriację",
+     "C": "czas repatriacji i połowę czasu oczekiwania na repatriację"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 12,
+    "tresc": "Do postępowania przed izbami morskimi w sprawach wypadków morskich stosuje się odpowiednio przepisy:",
+    "odpowiedzi": {
+     "A": "kodeksu postępowania karnego",
+     "B": "kodeksu postępowania cywilnego",
+     "C": "kodeksu postępowania administracyjnego"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 13,
+    "tresc": "Do rozliczania awarii wspólnej stosuje się, w braku umowy stron:",
+    "odpowiedzi": {
+     "A": "Reguły Yorku-Antwerpii",
+     "B": "Reguły Hasko-Visbijskie",
+     "C": "Reguły Hamburskie"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 14,
+    "tresc": "Do zobowiązań z awarii wspólnej stosuje się:",
+    "odpowiedzi": {
+     "A": "prawo państwa sądu rozpoznającego spór",
+     "B": "prawo obowiązujące w miejscu, w którym po awarii wspólnej zakończono podróż, a jeżeli wszystkie zainteresowane strony w awarii wspólnej są przynależności polskiej – prawo polskie",
+     "C": "prawo państwa nadbrzeżnego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 15,
+    "tresc": "Dyrektorzy urzędów morskich mają prawo stanowić prawo miejscowe w formie:",
+    "odpowiedzi": {
+     "A": "zarządzeń i zarządzeń porządkowych",
+     "B": "rozporządzeń i decyzji administracyjnych",
+     "C": "nie mają uprawnień do stanowienia prawa miejscowego"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 16,
+    "tresc": "Fracht nie należy się:",
+    "odpowiedzi": {
+     "A": "za przewóz ładunku utraconego wskutek jego szczególnych naturalnych właściwości",
+     "B": "od ładunku utraconego w czasie przewozu wskutek jakiegokolwiek wypadku",
+     "C": "za przewóz zwierząt, które padły w czasie przewozu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 17,
+    "tresc": "Frachtujący może odstąpić swoje prawa z umowy przewozu osobie trzeciej:",
+    "odpowiedzi": {
+     "A": "wyłącznie za zgodą przewoźnika",
+     "B": "bez zgody przewoźnika",
+     "C": "jedynie przy przewozie na podstawie umowy bukingowej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 18,
+    "tresc": "Franszyza to:",
+    "odpowiedzi": {
+     "A": "rodzaj ubezpieczeń w przewozach morskich",
+     "B": "zastrzeżenie, że do pewnej granicy szkody nie będzie wypłacane odszkodowanie",
+     "C": "przedawnienie roszczeń morskich"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 19,
+    "tresc": "Gdzie miała miejsce w 2010 ostatnia duża zmiana do Konwencji STCW?",
+    "odpowiedzi": {
+     "A": "w Londynie",
+     "B": "w Hamburgu",
+     "C": "w Manili",
+     "D": "w Sztokholmie"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 20,
+    "tresc": "Granice odpowiedzialności dla roszczeń podlegających ograniczeniu, zgodnie z postanowieniami Konwencji o ograniczeniu odpowiedzialności za roszczenia morskie z 1976 r. są uzależnione od:",
+    "odpowiedzi": {
+     "A": "wagi lub ilości sztuk przewożonego towaru",
+     "B": "tonażu statku",
+     "C": "wartości statku wyrażonej w jednostkach obliczeniowych SDR"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 21,
+    "tresc": "Instytucji aresztu statku w rozumieniu konwencji z 1952 r. w sprawie aresztu statków morskich nie stosuje się do:",
+    "odpowiedzi": {
+     "A": "statków pełniących specjalną służbę państwową",
+     "B": "statków tego samego właściciela innych niż statek, z którego eksploatacji wynikło roszczenie morskie objęte konwencją",
+     "C": "statków sportowych i rekreacyjnych"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 22,
+    "tresc": "Jaką szerokość może mieć wyłączna strefa ekonomiczna?",
+    "odpowiedzi": {
+     "A": "do 12 Mm",
+     "B": "do 200 Mm od tzw. linii podstawowej",
+     "C": "do 100 Mm",
+     "D": "do 50 Mm od tzw. linii podstawowej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 23,
+    "tresc": "Jakich statków dotyczy Konwencja Sztokholmska 2001?",
+    "odpowiedzi": {
+     "A": "statków rybackich w obszarach Europy północno-zachodniej",
+     "B": "statków pasażerskich w obrębie Paris MoU",
+     "C": "jachtów komercyjnych przewożących więcej niż 24 pasażerów",
+     "D": "statków pasażerskich ro-ro na liniach regularnych w obszarze Morza Bałtyckiego i Europy północno-zachodniej"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 24,
+    "tresc": "Jakie statki wyłączone są spod zapisów konwencji?",
+    "odpowiedzi": {
+     "A": "okręty wojenne, statki szkolne i badawcze, jednostki służby państwowej",
+     "B": "okręty wojenne, statki rybackie oraz jednostki służby państwowej",
+     "C": "statki sportowe i rekreacyjne, statki żaglowe",
+     "D": "nie ma wyłączeń spod zapisów konwencyjnych"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 25,
+    "tresc": "Jakie statki wyłączone są spod zapisów Konwencji MARPOL?",
+    "odpowiedzi": {
+     "A": "okręty wojenne, statki szkolne i badawcze, jednostki służby państwowej",
+     "B": "okręty wojenne, statki rybackie oraz jednostki służby państwowej",
+     "C": "okręty wojenne, jednostki pomocnicze marynarki wojennej i inne statki służby państwowej",
+     "D": "żadne statki nie mogą być wyłączone z postanowień Konwencji MARPOL"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 26,
+    "tresc": "Jakie towary transportowane morzem wyłączone są spod Reguł Hasko-Visbijskich?",
+    "odpowiedzi": {
+     "A": "towary niebezpieczne",
+     "B": "ropa naftowa i produkty jej rafinacji",
+     "C": "żywe zwierzęta i zasadniczo towary przewożone na pokładzie",
+     "D": "towary przewożone w kontenerach"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 27,
+    "tresc": "Jednolite reguły dotyczące awarii wspólnej zawarte są w:",
+    "odpowiedzi": {
+     "A": "Regułach Hasko – Visbijskich",
+     "B": "konwencji międzynarodowej o nazwie Reguły Yorku – Antwerpii",
+     "C": "Regułach Yorku – Antwerpii"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 28,
+    "tresc": "Jeżeli przewóz ładunku odbywa się na podstawie umowy bukingowej, to:",
+    "odpowiedzi": {
+     "A": "przewoźnik ma zawsze obowiązek powiadomić frachtującego o czasie i miejscu ładowania statku",
+     "B": "przewoźnik ma obowiązek powiadomić frachtującego o czasie i miejscu ładowania statku, jednak zawiadomienie jest zbędne, jeżeli statek obsługuje linię regularną",
+     "C": "przewoźnik ma obowiązek powiadomić frachtującego o czasie i miejscu ładowania statku, jeżeli zażąda tego frachtujący"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 29,
+    "tresc": "Jeżeli w konosamencie nie wymieniono przewoźnika, to:",
+    "odpowiedzi": {
+     "A": "konosament jest bezwzględnie nieważny",
+     "B": "konosament traci walory dowodowe",
+     "C": "uważa się, że przewoźnik jest armatorem"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 30,
+    "tresc": "Jeżeli zderzenie statków nastąpiło wskutek siły wyższej szkodę ponosi:",
+    "odpowiedzi": {
+     "A": "ten, kto jej doznał",
+     "B": "każdy ze statków w stosunku do stopnia swojej winy",
+     "C": "każdy ze statków w równych częściach"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 31,
+    "tresc": "Jeżeli w chwili zawarcia umowy ubezpieczenia morskiego szkoda objęta ubezpieczeniem już nastąpiła:",
+    "odpowiedzi": {
+     "A": "każda ze stron może żądać rozwiązania umowy przez sąd",
+     "B": "każda ze stron może rozwiązać umowę na podstawie jednostronnego oświadczenia złożonego drugiej stronie",
+     "C": "umowa jest nieważna"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 32,
+    "tresc": "Kapitan jest obowiązany nieść wszelką pomoc ludziom znajdującym się na morzu w niebezpieczeństwie:",
+    "odpowiedzi": {
+     "A": "tylko w sytuacji, gdy zwróci się o to centrum koordynacji ratownictwa",
+     "B": "w sytuacji, gdy występuje interes ekonomiczny armatora",
+     "C": "jeżeli udzielenie tej pomocy nie naraża na poważne niebezpieczeństwo jego statku i osób znajdujących się na nim"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 33,
+    "tresc": "Kapitan statku:",
+    "odpowiedzi": {
+     "A": "nie może przeprowadzać kontroli pomieszczeń mieszkalnych na statku, bez zgody członka załogi",
+     "B": "może przeprowadzać kontrolę stanu pomieszczeń mieszkalnych na statku w każdym czasie, jedynie w przypadku zagrożenia bezpieczeństwa statku",
+     "C": "ma obowiązek przeprowadzać kontrolę stanu pomieszczeń mieszkalnych na statku, co najmniej raz w miesiącu"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 34,
+    "tresc": "Kapitan statku:",
+    "odpowiedzi": {
+     "A": "nie posiada prawa zawarcia umowy o ratownictwo morskie",
+     "B": "posiada prawo zawarcia umowy o ratownictwo morskie jedynie w imieniu armatora",
+     "C": "posiada prawo zawarcia umowy o ratownictwo morskie w imieniu armatora oraz właściciela mienia znajdującego się na statku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 35,
+    "tresc": "Kapitan statku ma prawo zatrzymać w osobnym pomieszczeniu:",
+    "odpowiedzi": {
+     "A": "wyłącznie członka załogi, którego zachowanie zagraża bezpieczeństwu statku",
+     "B": "wyłącznie członka załogi statku oraz inne osoby zatrudnione na statku, których zachowanie zagraża bezpieczeństwu statku",
+     "C": "każdą osobę przebywającą na statku, której zachowanie zagraża bezpieczeństwu statku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 36,
+    "tresc": "Kapitan statku nakazując marynarzowi zejście ze statku:",
+    "odpowiedzi": {
+     "A": "informuje ustnie armatora i marynarza o wydanym poleceniu i jego przyczynie",
+     "B": "wydaje polecenie marynarzowi na piśmie, dokonuje o tym wpisu w dzienniku pokładowym i zawiadamia dyrektora urzędu morskiego właściwego dla portu macierzystego statku",
+     "C": "wydaje polecenie marynarzowi na piśmie i dokonuje o tym wpisu w dzienniku pokładowym"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 37,
+    "tresc": "Kierownictwo nawigacyjne zespołu holowniczego (gdy jeden statek jest holowany przez inny statek) należy do:",
+    "odpowiedzi": {
+     "A": "zawsze do kapitana statku świadczącego usługi holownicze",
+     "B": "zawsze do kapitana statku holowanego",
+     "C": "kapitana statku holowanego, chyba że z umowy lub okoliczności co innego wynika"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 38,
+    "tresc": "Kluby P&I – armatorskie towarzystwa ubezpieczeń wzajemnych oferują swym członkom:",
+    "odpowiedzi": {
+     "A": "ochronę ubezpieczeniową frachtów i ładunków",
+     "B": "ochronę ubezpieczeniową od ryzyka odpowiedzialności cywilnej",
+     "C": "ochronę ubezpieczeniową statków należących do armatora"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 39,
+    "tresc": "Konosament imienny może być przeniesiony przez:",
+    "odpowiedzi": {
+     "A": "wydanie dokumentu",
+     "B": "przelew wierzytelności",
+     "C": "indos"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 40,
+    "tresc": "Konosament na zlecenie przenosi się przez:",
+    "odpowiedzi": {
+     "A": "przelew wierzytelności",
+     "B": "indos",
+     "C": "wręczenie konosamentu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 41,
+    "tresc": "Konosament stanowi o stosunku prawnym między:",
+    "odpowiedzi": {
+     "A": "frachtującym a przewoźnikiem",
+     "B": "frachtującym a odbiorcą",
+     "C": "przewoźnikiem a odbiorcą"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 42,
+    "tresc": "Konosament zabrudzony to:",
+    "odpowiedzi": {
+     "A": "konosament z uwagami dotyczącymi stanu ładunku",
+     "B": "konosament dotyczący niewłaściwej partii ładunku",
+     "C": "konosament, który został częściowo zniszczony"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 43,
+    "tresc": "Konwencja jest to:",
+    "odpowiedzi": {
+     "A": "pisemny traktat międzynarodowy pomiędzy dwoma lub większą ilością państw, mający umocowanie w prawie międzynarodowym",
+     "B": "umowa wiążąca 2/3 państw sygnatariuszy dotycząca wszelkich aspektów bezpieczeństwa na morzu",
+     "C": "rezolucja przygotowana przez Międzynarodową Organizację Morską, która w razie braku sprzeciwu państw członkowskich przez określony okres czasu staje się obowiązującym prawem",
+     "D": "prawo \"zwyczajowe\", które reguluje obszary gospodarki morskiej nie uregulowane szczegółowymi przepisami krajowymi"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 44,
+    "tresc": "Korzystanie z usług pilota:",
+    "odpowiedzi": {
+     "A": "zwalnia kapitana statku pilotowanego od odpowiedzialności za kierownictwo statku na akwenach, na których korzystanie z usług pilota ma charakter obowiązkowy",
+     "B": "zwalnia kapitana statku pilotowanego od odpowiedzialności za szkody wyrządzone w związku z kierownictwem nawigacyjnym statku, o ile kapitan wykaże, że nie ponosi winy w wyborze pilota",
+     "C": "nie zwalnia kapitana od odpowiedzialności za kierownictwo nautyczne statku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 45,
+    "tresc": "Koszty postoju statku w porcie powstałe w związku z zatrzymaniem statku przez PSC pokrywa:",
+    "odpowiedzi": {
+     "A": "kapitan statku",
+     "B": "członek załogi, z którego winy doszło do zatrzymania statku",
+     "C": "armator statku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 46,
+    "tresc": "Księgi polskiego rejestru statków sa prowadzone przez:",
+    "odpowiedzi": {
+     "A": "Polski Rejestr Statków",
+     "B": "dyrektora urzędu morskiego",
+     "C": "izbę morską"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 47,
+    "tresc": "Kto odpowiada za egzekwowanie postanowień konwencji na statkach, podlegających ich zapisom?",
+    "odpowiedzi": {
+     "A": "Port State Control",
+     "B": "instytucja klasyfikacyjna, pod nadzorem której statek się znajduje",
+     "C": "Międzynarodowa Organizacja Morska (IMO)",
+     "D": "administracja państwa bandery na statkach, noszących banderę tego państwa"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 48,
+    "tresc": "Która z konwencji dotyczy przewozu pasażerów i bagażu morzem?",
+    "odpowiedzi": {
+     "A": "Konwencja SOLAS",
+     "B": "Konwencja UNCLOS",
+     "C": "Konwencja Hasko-Visbijska",
+     "D": "Konwencja Ateńska"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 49,
+    "tresc": "Która z konwencji wprowadza ustalony zasięg morza terytorialnego wynoszący 12 Mm?",
+    "odpowiedzi": {
+     "A": "Konwencja SOLAS",
+     "B": "Konwencja UNCLOS",
+     "C": "Konwencja Ateńska",
+     "D": "Konwencja LL"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 50,
+    "tresc": "Którego z działań nie wykonuje Państwowa Komisja Badania Wypadków Morskich:",
+    "odpowiedzi": {
+     "A": "badania incydentów morskich",
+     "B": "rozstrzygania o winie lub o odpowiedzialności",
+     "C": "wydawania zaleceń dotyczących bezpieczeństwa morskiego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 51,
+    "tresc": "Listę portów zawinięć sporządza:",
+    "odpowiedzi": {
+     "A": "kapitan statku lub oficer ochrony statku lub oficer ochrony armatora i powinna ona zawierać wykaz ostatnich 5 portów zawinięć statku",
+     "B": "kapitan statku i powinna ona zawierać wykaz ostatnich 10 portów zawinięć statku",
+     "C": "kapitan statku lub oficer ochrony statku i powinna ona zawierać wykaz ostatnich 5 portów zawinięć statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 52,
+    "tresc": "Ładunek w porcie przeznaczenia może być wydany osobie, która:",
+    "odpowiedzi": {
+     "A": "przedstawi przekaz nadania ładunku",
+     "B": "posiada przynajmniej jeden egzemplarz konosamentu",
+     "C": "wymieniona jest w deklaracji ładunku jako odbiorca"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 53,
+    "tresc": "Martwy fracht jest to należność przewoźnika w sytuacji, gdy:",
+    "odpowiedzi": {
+     "A": "frachtujący po załadowaniu ładunku odstępuje od umowy jeszcze przed rozpoczęciem podróży",
+     "B": "frachtujący w czasie podróży odstępuje od umowy i domaga się wyładowania ładunku",
+     "C": "rozpoczyna on podróż bez ładunku po upływie ustalonego w umowie bukingowej terminu jego dostarczenia"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 54,
+    "tresc": "Martwy fracht to:",
+    "odpowiedzi": {
+     "A": "wynagrodzenie przewoźnika za „przewóz” niezaładowanego nie z jego winy ładunku",
+     "B": "zapłata, która nie może zostać dokonana, bo ładunek został zniszczony",
+     "C": "zapłata, która nie jest uiszczona w terminie"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 55,
+    "tresc": "Morze terytorialne to pas wód ustalony do granicy nie przekraczającej odległości od linii podstawowej:",
+    "odpowiedzi": {
+     "A": "6 Mm",
+     "B": "12 Mm",
+     "C": "24 Mm"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 56,
+    "tresc": "Na obcym morzu terytorialnym statek morski podlega:",
+    "odpowiedzi": {
+     "A": "prawom państwa nadbrzeżnego lub prawu państwa bandery, zależnie od odległości od lądu",
+     "B": "określonym prawom państwa nadbrzeżnego",
+     "C": "tylko międzynarodowej konwencji o prawie morza"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 57,
+    "tresc": "Określenie „komisarz awaryjny” odnosi się do:",
+    "odpowiedzi": {
+     "A": "inspektora kapitanatu portu przygotowującego postępowanie dla Izby Morskiej",
+     "B": "pracownika klasyfikatora wydającego zezwolenie na jednorazową podróż po awarii statku",
+     "C": "instytucji pomocniczej w ubezpieczeniach morskich"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 58,
+    "tresc": "Osoba uratowana nie jest zobowiązana do zapłaty za jej uratowanie. Wynagrodzenie za uratowanie osoby wypłaca:",
+    "odpowiedzi": {
+     "A": "armator statku towarowego lub pasażerskiego",
+     "B": "ubezpieczyciel armatora lub czarterującego",
+     "C": "nikt nie jest zobowiązany do zapłaty za ratowanie życia"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 59,
+    "tresc": "Państwowa Komisja Badania Wypadków Morskich działa przy:",
+    "odpowiedzi": {
+     "A": "Sądzie Okręgowym w Gdyni i w Szczecinie",
+     "B": "ministrze właściwym do spraw gospodarki morskiej",
+     "C": "Prezesie Rady Ministrów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 60,
+    "tresc": "Pasażer:",
+    "odpowiedzi": {
+     "A": "może w każdym czasie samodzielnie przenieść imienny bilet pasażerski na osobę trzecią",
+     "B": "może tylko przed rozpoczęciem podróży samodzielnie przenieść imienny bilet pasażerski na osobę trzecią",
+     "C": "może tylko za zgodą przewoźnika przenieść imienny bilet pasażerski na osobę trzecią"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 61,
+    "tresc": "Po zderzeniu statków, kapitan każdego z nich obowiązany jest:",
+    "odpowiedzi": {
+     "A": "nieść pomoc drugiemu statkowi bez względu na okoliczności oraz podać drugiemu statkowi nazwę, sygnał rozpoznawczy i port macierzysty swojego statku",
+     "B": "nieść pomoc drugiemu statkowi, jeżeli może to uczynić bez poważnego niebezpieczeństwa dla swojego statku oraz podać drugiemu statkowi nazwę, sygnał rozpoznawczy i port macierzysty swojego statku",
+     "C": "nieść pomoc drugiemu statkowi, jeżeli może to uczynić bez poważnego niebezpieczeństwa dla swojego statku oraz podać drugiemu statkowi nazwę statku oraz siedzibę armatora"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 62,
+    "tresc": "Pojęcie bagażu w rozumieniu przepisów Konwencji Ateńskiej z 1974 r. nie obejmuje:",
+    "odpowiedzi": {
+     "A": "pojazdów",
+     "B": "kosztowności",
+     "C": "żywych zwierząt"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 63,
+    "tresc": "Pojęcie ubezpieczenie generalne dotyczy ubezpieczenia:",
+    "odpowiedzi": {
+     "A": "całego statku",
+     "B": "całego statku i ładunku",
+     "C": "ładunków, które ubezpieczający wysyła lub otrzymuje w określonym czasie"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 64,
+    "tresc": "Polisa to:",
+    "odpowiedzi": {
+     "A": "umowa ubezpieczenia",
+     "B": "dowód zawarcia umowy lub ubezpieczenia",
+     "C": "rodzaj ubezpieczeń komunikacyjnych"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 65,
+    "tresc": "Polska przynależność statku stanowiącego polską własność może być zawieszona na wniosek:",
+    "odpowiedzi": {
+     "A": "tylko właściciela statku",
+     "B": "właściciela lub czarterującego statek na czas – Time Charterer",
+     "C": "właściciela lub czarterującego „gołego” statku – Bare-Boat Charterer"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 66,
+    "tresc": "Polska wyłączna strefa ekonomiczna jest:",
+    "odpowiedzi": {
+     "A": "polskim obszarem morskim",
+     "B": "częścią terytorium Rzeczypospolitej Polskiej",
+     "C": "częścią polskiego morza terytorialnego"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 67,
+    "tresc": "Postanowienia umowy o ratownictwo:",
+    "odpowiedzi": {
+     "A": "nigdy nie mogą być zmienione, jeżeli osiągnięto pozytywny wynik ratownictwa",
+     "B": "nie mogą być zmienione jeżeli zadziałała zasada „bez uratowania nie ma wynagrodzenia” (no cure - no pay)",
+     "C": "mogą być zmienione, jeżeli były niesłuszne"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 68,
+    "tresc": "Postanowienie o zawieszeniu polskiej przynależności statku wydaje:",
+    "odpowiedzi": {
+     "A": "minister gospodarki morskiej i żeglugi śródlądowej",
+     "B": "izba morska",
+     "C": "dyrektor urzędu morskiego właściwego dla portu macierzystego statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 69,
+    "tresc": "Protest morski to dokument sporządzony przez kapitana statku:",
+    "odpowiedzi": {
+     "A": "w celu zwolnienia kapitana od odpowiedzialności za braki w ładunku",
+     "B": "jako odpowiedź na zatrzymanie statku",
+     "C": "w celu zwolnienia statku z odpowiedzialności za szkodę"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 70,
+    "tresc": "Protest morski to oświadczenie składane przez kapitana, dotyczące:",
+    "odpowiedzi": {
+     "A": "sprzeciwu w przypadku zatrzymania statku",
+     "B": "sprzeciwu co do sytuacji pierwszeństwa w załadunku",
+     "C": "prawdopodobieństwa szkody w ładunku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 71,
+    "tresc": "Przedmiotem działania Państwowej Komisji Badania Wypadków Morskich jest:",
+    "odpowiedzi": {
+     "A": "badanie i ustalanie przyczyn powstawania wypadków morskich i incydentów morskich",
+     "B": "ustalanie przyczyn powstawania wypadków morskich i incydentów morskich oraz wskazywanie osób, które przyczyniły się do ich powstania",
+     "C": "badanie i ustalanie przyczyn powstawania wypadków morskich i incydentów morskich oraz określania zakresu odpowiedzialności osób, które przyczyniły się do ich powstania"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 72,
+    "tresc": "Odpowiedzialność za szkody na osobie pasażera oraz za szkody w jego bagażu uregulowane są przez jednolite przepisy o charakterze międzynarodowym zawarte w konwencji:",
+    "odpowiedzi": {
+     "A": "Hasko-Visbijskiej",
+     "B": "Hamburskiej",
+     "C": "Ateńskiej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 73,
+    "tresc": "Przewoźnik może odstąpić od umowy przewozu ładunku przed rozpoczęciem podróży, jeżeli:",
+    "odpowiedzi": {
+     "A": "fracht nie został opłacony z góry",
+     "B": "wartość dostarczonej ilości ładunku nie zabezpiecza frachtu i innych należności przewoźnika, mimo udzielonego przez frachtującego zabezpieczenia",
+     "C": "wartość dostarczonej ilości ładunku nie zabezpiecza frachtu i innych należności przewoźnika, a frachtujący nie zapłaci z góry całego frachtu albo nie udzieli zabezpieczenia"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 74,
+    "tresc": "Przewoźnik zwalnia się od odpowiedzialności z tytułu wadliwego zasztauowania ładunku poprzez wykazanie, że:",
+    "odpowiedzi": {
+     "A": "dołożył należytej staranności przy załadowaniu, rozmieszczeniu i zabezpieczeniu ładunku",
+     "B": "powierzył dokonanie czynności ładunkowych osobie, przedsiębiorstwu lub zakładowi, które w zakresie swej działalności zawodowej trudnią się wykonywaniem takich czynności",
+     "C": "w umowie zawartej z załadowcą wyłączył w całości swą odpowiedzialność tego tytułu"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 75,
+    "tresc": "Reasekuracja to:",
+    "odpowiedzi": {
+     "A": "odstąpienie przez ubezpieczyciela części ryzyka oraz części składki ubezpieczeniowej innemu ubezpieczycielowi",
+     "B": "zabezpieczenie armatora przed szkodą",
+     "C": "próba podwójnego ubezpieczenia w zakresie nawigacji statku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 76,
+    "tresc": "Roszczenia z umowy przewozu przedawniają się z upływem:",
+    "odpowiedzi": {
+     "A": "1 roku od dnia wymagalności",
+     "B": "2 lat od dnia wymagalności",
+     "C": "3 lat od dnia wymagalności"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 77,
+    "tresc": "Rozprawa prowadzona przez Izbę Morską kończy się:",
+    "odpowiedzi": {
+     "A": "orzeczeniem",
+     "B": "wyrokiem skazującym",
+     "C": "wyrokiem i karą pieniężną"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 78,
+    "tresc": "Sankcjami nakładanymi przez izby morskie są:",
+    "odpowiedzi": {
+     "A": "pozbawienie prawa wykonywania uprawnień w żegludze morskiej w częściowym lub pełnym zakresie na okres od roku do 5 lat",
+     "B": "pozbawienie na czas oznaczony lub na zawsze prawa wykonywania zawodu lub prawa wykonywania określonej funkcji",
+     "C": "pozbawienie na czas oznaczony lub na zawsze prawa wykonywania zawodu oraz tzw. wytknięcia"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 79,
+    "tresc": "Standardowy formularz Lloyd’s Open Form dotyczy:",
+    "odpowiedzi": {
+     "A": "umowy ubezpieczenia morskiego",
+     "B": "umowy reasekuracji",
+     "C": "umowy o ratownictwo morskie"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 80,
+    "tresc": "Statek, którego kapitan sprawuje kierownictwo nawigacyjne zespołu holowniczego:",
+    "odpowiedzi": {
+     "A": "odpowiada za szkodę wyrządzoną innemu statkowi wchodzącemu w skład zespołu oraz osobom i rzeczom znajdującym się na tym statku na zasadzie ryzyka",
+     "B": "odpowiada za szkodę wyrządzoną innemu statkowi wchodzącemu w skład zespołu oraz osobom i rzeczom znajdującym się na tym statku chyba że udowodni, iż szkoda jest następstwem okoliczności, za które nie ponosi odpowiedzialności",
+     "C": "odpowiada w ograniczonym zakresie, gdyż wszyscy uczestnicy zespołu holowniczego ponoszą solidarną odpowiedzialność"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 81,
+    "tresc": "Statek obowiązany jest posiadać świadectwo pomiarowe. W Polsce organami pomiarowymi są:",
+    "odpowiedzi": {
+     "A": "towarzystwa klasyfikacyjne",
+     "B": "dyrektorzy urzędów morskich",
+     "C": "izby morskie"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 82,
+    "tresc": "Statek w budowie podlega:",
+    "odpowiedzi": {
+     "A": "obligatoryjnemu wpisowi do rejestru statków w budowie",
+     "B": "fakultatywnemu wpisowi do rejestru statków w budowie",
+     "C": "fakultatywnemu wpisowi na wniosek właściciela – do rejestru tymczasowego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 83,
+    "tresc": "Stosunek pracy na statku może być zawarty z:",
+    "odpowiedzi": {
+     "A": "z każdą osobą",
+     "B": "osobą, która ukończyła co najmniej 14 lat",
+     "C": "osobą pełnoletnią, spełniającą standardy zdrowotne"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 84,
+    "tresc": "Straty wynikłe z awarii wspólnej rozdzielone są na:",
+    "odpowiedzi": {
+     "A": "statek i ładunek",
+     "B": "ładunek i fracht",
+     "C": "statek, ładunek i fracht"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 85,
+    "tresc": "Strefa przyległa to obszar morski:",
+    "odpowiedzi": {
+     "A": "stanowiący terytorium Rzeczypospolitej Polskiej o szerokości nie więcej niż 3 mile morskie liczone od linii podstawowej",
+     "B": "przyległy do morza terytorialnego Rzeczypospolitej Polskiej, którego zewnętrzna granica jest oddalona nie więcej niż 3 mile morskie od granicy morza terytorialnego",
+     "C": "przyległy do morza terytorialnego Rzeczypospolitej Polskiej, której zewnętrzna granica jest oddalona nie więcej niż 24 mile morskie od linii podstawowej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 86,
+    "tresc": "Szkoda wyrządzona przez statek zanieczyszczeniem to szkoda:",
+    "odpowiedzi": {
+     "A": "powstała na skutek zanieczyszczenia wyłącznie olejem przewożonym jako ładunek",
+     "B": "wyrządzona działaniem różnych substancji zanieczyszczających, jak również celowym użyciem środków zapobiegawczych zastosowanych po zdarzeniu",
+     "C": "wyrządzona jedynie działaniem substancji zanieczyszczających"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 87,
+    "tresc": "Świadczenie usługi pilotowej w pilotażu obowiązkowym następuje na podstawie:",
+    "odpowiedzi": {
+     "A": "polecenia dyspozytora portu",
+     "B": "decyzji administracyjnej dyrektora urzędu morskiego",
+     "C": "umowy pilotowej zawartej przez armatora z przedsiębiorcą świadczącym usługi pilotowe"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 88,
+    "tresc": "Tymczasowy Morski Certyfikat Pracy wystawia się na okres:",
+    "odpowiedzi": {
+     "A": "dotarcia do portu macierzystego, nie dłuższy niż 6 miesięcy",
+     "B": "niezbędny do uzyskania certyfikatu, nie dłuższy niż 6 miesięcy",
+     "C": "niezbędny do uzyskania certyfikatu, nie dłuższy niż 3 miesiące"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 89,
+    "tresc": "Usługi maklera morskiego w zakresie pośredniczenia w zawieraniu umów podejmowane są na podstawie:",
+    "odpowiedzi": {
+     "A": "stałej umowy zawartej między stronami",
+     "B": "umowy czasowej",
+     "C": "każdorazowego zlecenia"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 90,
+    "tresc": "Ustalenia, czy zachodzi awaria wspólna, obliczenia wysokości strat awarii wspólnej i ich rozdzielenia dokonuje:",
+    "odpowiedzi": {
+     "A": "dyspaszer",
+     "B": "komisarz awaryjny",
+     "C": "makler morski"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 91,
+    "tresc": "W celu zabezpieczenia roszczenia należnego od statku z tytułu opłat portowych, szkód wyrządzonych w urządzeniach portowych, dokach lub drogach żeglugowych oraz z tytułu zanieczyszczenia środowiska:",
+    "odpowiedzi": {
+     "A": "dyrektor urzędu morskiego może zatrzymać statek na okres nie dłuższy niż 48 godzin",
+     "B": "kapitan portu może zatrzymać tymczasowo statek na okres nie dłuższy niż 72 godzin",
+     "C": "statek może być zatrzymany tylko na podstawie postanowienia sądu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 92,
+    "tresc": "W miarę załadunku przewoźnik potwierdza przyjęcie na statek partii ładunku podpisując dokument, który nazywa się:",
+    "odpowiedzi": {
+     "A": "lista ładunkowa",
+     "B": "manifest ładunkowy",
+     "C": "kwit sternika"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 93,
+    "tresc": "W okresie trwania umowy czarteru na czas kapitan:",
+    "odpowiedzi": {
+     "A": "pozostaje w stosunku pracy z czarterującym",
+     "B": "w zakresie eksploatacji statku jest przedstawicielem armatora i powinien wykonywać jego polecania",
+     "C": "w zakresie eksploatacji statku jest przedstawicielem czarterującego i powinien stosować się do jego poleceń"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 94,
+    "tresc": "W przypadku, gdy w okresie ostatnich 24 miesięcy statek polskiej bandery został dwukrotnie zatrzymany przez inspekcję państwa portu z przyczyn leżących po stronie armatora, kapitana lub załogi statku, dyrektor urzędu morskiego właściwy dla portu macierzystego statku:",
+    "odpowiedzi": {
+     "A": "może wystąpić do Izby Morskiej z wnioskiem o wykreślenie statku z rejestru okrętowego",
+     "B": "może wystąpić do Izby Morskiej o czasowe zawieszenie polskiej przynależności",
+     "C": "nie ma prawa wnioskować o skreślanie lub zawieszanie w rejestrze, ale może zarządzić dodatkowe audyty ISM w biurze armatora i na statku lub przeprowadzić inspekcję dorywczą na statku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 95,
+    "tresc": "W przypadku ratownictwa między statkami tego samego armatora:",
+    "odpowiedzi": {
+     "A": "statek ratujący nie ma w ogóle prawa do wynagrodzenia",
+     "B": "wynagrodzenie należy się, o ile usługi ratownicze dały pozytywny rezultat",
+     "C": "wynagrodzenie należy się, o ile kaptan statku ratowanego podpisał wzorcowy formularz umowy przed rozpoczęciem akcji ratunkowej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 96,
+    "tresc": "W przypadku zatrzymania w obcym porcie statku o polskiej przynależności przez inspekcję państwa portu kapitan statku niezwłocznie powiadamia o tym fakcie:",
+    "odpowiedzi": {
+     "A": "tylko armatora statku",
+     "B": "armatora statku i instytucję sprawującą nad nim nadzór klasyfikacyjny",
+     "C": "dyrektora urzędu morskiego właściwego dla portu macierzystego statku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 97,
+    "tresc": "W przypadku zgłoszenia się po odbiór ładunku kilku posiadaczy konosamentu przewoźnik wyładuje ładunek i:",
+    "odpowiedzi": {
+     "A": "odda go na przechowanie w domu składowym na koszt odbiorcy",
+     "B": "odda go na przechowanie w domu składowym na swój koszt",
+     "C": "wyda go posiadaczowi największej ilości egzemplarzy konosamentu"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 98,
+    "tresc": "W ramach inspekcji państwa bandery statek o polskiej przynależności podlega audytowi:",
+    "odpowiedzi": {
+     "A": "wstępnemu, rocznemu, odnowieniowemu, doraźnemu",
+     "B": "wstępnemu, pośredniemu, odnowieniowemu, dodatkowemu",
+     "C": "wstępnemu, rocznemu, pośredniemu, odnowieniowemu, doraźnemu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 99,
+    "tresc": "W rozumieniu Ustawy o bezpieczeństwie morskim organami inspekcyjnymi statków są:",
+    "odpowiedzi": {
+     "A": "urzędy morskie",
+     "B": "dyrektorzy urzędów morskich, a za granicą konsulowie",
+     "C": "kapitanowie portów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 100,
+    "tresc": "W sprawach należących do właściwości organów administracji morskiej, decyzje w pierwszej instancji:",
+    "odpowiedzi": {
+     "A": "wydają dyrektorzy urzędów morskich",
+     "B": "wydaje minister właściwy do spraw gospodarki morskiej",
+     "C": "wydają dyrektorzy urzędów morskich, chyba że w myśl przepisu szczególnego organem właściwym w pierwszej instancji jest minister właściwy do spraw gospodarki morskiej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 101,
+    "tresc": "W sprawach o roszczenia odszkodowawcze z tytułu odpowiedzialności za szkodę wyrządzoną zanieczyszczeniem ze statków właściwy jest:",
+    "odpowiedzi": {
+     "A": "Sąd Okręgowy w Gdańsku",
+     "B": "Izba Morska w Gdyni",
+     "C": "Sąd Okręgowy w Warszawie"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 102,
+    "tresc": "W świetle przepisów prawa osoba odbywająca podróż bez zgody kapitana statku tzw. „ślepy pasażer”:",
+    "odpowiedzi": {
+     "A": "jest pasażerem",
+     "B": "nie jest pasażerem",
+     "C": "jest zaliczana do składu załogi, przy której ta osoba dostała się na statek"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 103,
+    "tresc": "W ubezpieczeniach morskich, ubezpieczyciel:",
+    "odpowiedzi": {
+     "A": "nie odpowiada tylko za szkody spowodowane z winy kapitana",
+     "B": "nie odpowiada za szkody spowodowane z winy kapitana, innego członka załogi lub pilota",
+     "C": "odpowiada za szkody spowodowane z winy kapitana, innego członka załogi lub pilota"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 104,
+    "tresc": "Wygaśnięcie umowy o przewóz ładunku statkiem:",
+    "odpowiedzi": {
+     "A": "zwalnia przewoźnika z pieczy nad ładunkiem",
+     "B": "nie zwalnia przewoźnika z pieczy nad ładunkiem",
+     "C": "zwalnia przewoźnika z pieczy nad ładunkiem, jeżeli w umowie nie określono inaczej"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 105,
+    "tresc": "Wygodne bandery to:",
+    "odpowiedzi": {
+     "A": "bandery, które oferują dobre warunki bytowe dla załóg",
+     "B": "bandery pozwalające odstępować od obowiązkowych ubezpieczeń odpowiedzialności armatora",
+     "C": "przynależność do państw oferujących dogodne warunki prawne i eksploatacyjne oraz maksymalizację zysków z żeglugi armatorowi"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 106,
+    "tresc": "Wynagrodzenie za ratownictwo morskie nie przysługuje jeżeli:",
+    "odpowiedzi": {
+     "A": "ratownictwo morskie udzielone zostało przez statek morski statkowi żeglugi śródlądowej na wodach śródlądowych",
+     "B": "ratowanie nastąpiło pomiędzy statkami tego samego armatora",
+     "C": "ratownictwo nie dało pożytecznego wyniku"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 107,
+    "tresc": "Za naruszenie porządku i dyscypliny pracy oraz zasad przebywania na statku, kapitan statku może zastosować wobec członka złogi statku karę porządkową:",
+    "odpowiedzi": {
+     "A": "nie później niż w terminie 3 dni od przyjęcia wiadomości o naruszeniu",
+     "B": "nie później niż w terminie 7 dni od przyjęcia wiadomości o naruszeniu",
+     "C": "w każdym czasie, aż do czasu zakończenia rejsu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 108,
+    "tresc": "Za naruszenie przez kapitana obowiązku niesienia wszelkiej pomocy ludziom znajdującym się na morzu w niebezpieczeństwie armator:",
+    "odpowiedzi": {
+     "A": "nie odpowiada",
+     "B": "odpowiada jako pracodawca kapitana",
+     "C": "odpowiada jako pracodawca kapitana, chyba ze naruszenie tego obowiązku było skutkiem winy umyślnej lub rażącego niedbalstwa kapitana"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 109,
+    "tresc": "Za szkodę wyrządzoną przez pilota przy świadczeniu usługi pilotowej wobec osób trzecich odpowiada:",
+    "odpowiedzi": {
+     "A": "armator",
+     "B": "pilot (stacja pilotowa)",
+     "C": "kapitan statku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 110,
+    "tresc": "Zakres ustawowego umocowania kapitana do reprezentowania armatora:",
+    "odpowiedzi": {
+     "A": "nie może zostać ograniczony ze skutkiem wobec osób trzecich",
+     "B": "może zostać ograniczony, przy czym wobec osób trzecich ograniczenie jest skuteczne, jeżeli było im znane",
+     "C": "może zostać ograniczony, z wyłączeniem czynności prawnych podejmowanych poza portem macierzystym"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 111,
+    "tresc": "Zgodnie z Konwencją o prawie morza z Montego Bay prawo nieszkodliwego przepływu przysługuje wszystkim statkom przez:",
+    "odpowiedzi": {
+     "A": "morskie wody wewnętrzne",
+     "B": "morze terytorialne",
+     "C": "morze terytorialne i morskie wody wewnętrzne"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 112,
+    "tresc": "Zgodnie z konwencją w sprawie przewozu morzem pasażerów i ich bagażu, „przewoźnik” oznacza osobę, która:",
+    "odpowiedzi": {
+     "A": "zawarła umowę przewozu oraz faktycznie wykonuje przewóz",
+     "B": "zawarła umowę przewozu a przewóz jest faktycznie wykonywany przez wykonującego przewóz",
+     "C": "zawarła umowę przewozu, bez względu na to, czy przewóz jest faktycznie wykonywany przez nią czy przez wykonującego przewóz"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 113,
+    "tresc": "Zgodnie z Międzynarodową konwencją w sprawie zajęcia (aresztu) statków morskich statek może być zajęty tylko na podstawie:",
+    "odpowiedzi": {
+     "A": "decyzji sądu lub innej właściwej władzy sądowej państwa, w którym zajęcie ma być dokonane",
+     "B": "decyzji sądu lub władzy administracyjnej każdego państwa",
+     "C": "decyzji sądu lub władzy administracyjnej państwa bandery statku"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 114,
+    "tresc": "Zgodnie z polskim porządkiem prawnym kapitan portu może zatrzymać statek na wniosek wierzyciela na:",
+    "odpowiedzi": {
+     "A": "72 godziny z wyłączeniem dni uznanych za ustawowo wolne od pracy",
+     "B": "56 godzin z wyłączeniem dni uznanych za ustawowo wolne od pracy",
+     "C": "48 godzin z wyłączeniem dni ustawowo wolnych od pracy"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 115,
+    "tresc": "Zgodnie z przepisami Kodeksu morskiego dyspaszę sporządza się:",
+    "odpowiedzi": {
+     "A": "wyłącznie na zlecenie armatora",
+     "B": "na zlecenie armatora, a w razie zwłoki amatora na zlecenie innego uczestnika awarii wspólnej",
+     "C": "na zlecenie każdej osoby, która ma w tym interes prawny"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 116,
+    "tresc": "Jeżeli Państwo nadbrzeżne wyznaczyło na swoim morzu terytorialnym system rozgraniczenia ruchu statków, to inne statki:",
+    "odpowiedzi": {
+     "A": "zmuszone są zawsze z niego korzystać",
+     "B": "powinny z niego korzystać zgodnie z prawidłem 10 COLREG lub trzymać się z daleka",
+     "C": "mogą dowolnie płynąć, gdyż na morzu terytorialnym obwiązuje prawo swobodnego przepływu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 117,
+    "tresc": "Kapitan statku nie jest zobowiązany przepisami Kodeksu Morskiego aby:",
+    "odpowiedzi": {
+     "A": "okazywać banderę statku jednostkom pływającym Marynarki Wojennej",
+     "B": "okazywać banderę statku jednostkom pływającym Straży Granicznej",
+     "C": "okazywać banderę statku jednostkom pływającym Służby Celno-Skarbowej",
+     "D": "podnosić banderę przy wprowadzaniu statku do portu"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 118,
+    "tresc": "Który z dokumentów nie jest wymieniony w Kodeksie morskim jako niezbędny do przedłożenia przez kapitana podczas składania protestu morskiego:",
+    "odpowiedzi": {
+     "A": "listę załogi",
+     "B": "zeznania świadków wypadku",
+     "C": "dziennik okrętowy",
+     "D": "wypis z dziennika okrętowego poświadczony przez kapitana"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 119,
+    "tresc": "Jeżeli na statku o polskiej przynależności popełniono przestępstwo, kapitan zobowiązany jest powiadomić prokuratora w siedzibie portu macierzystego statku – za pośrednictwem:",
+    "odpowiedzi": {
+     "A": "Państwowej Komisji Badania Wypadków Morskich",
+     "B": "Izby Morskiej w siedzibie portu macierzystego statku",
+     "C": "dyrektora urzędu morskiego"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 120,
+    "tresc": "Kapitan statku może polecić marynarzowi wykonywanie, zgodnej z jego kwalifikacjami zawodowymi, innej pracy niż określona w marynarskiej umowie o pracę:",
+    "odpowiedzi": {
+     "A": "",
+     "B": "do zawinięcia statku do pierwszego portu dogodnego dla armatora, jednak nie dłużej niż 6 tygodni",
+     "C": "do zawinięcia statku do pierwszego portu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 121,
+    "tresc": "Za naruszenie porządku i dyscypliny pracy oraz zasad przebywania na statku, kapitan statku może zastosować wobec członka załogi statku karę porządkową:",
+    "odpowiedzi": {
+     "A": "nie później niż w terminie 3 dni od przyjęcia wiadomości o naruszeniu",
+     "B": "nie później niż w terminie 7 dni od przyjęcia wiadomości o naruszeniu",
+     "C": "w każdym czasie, aż do czasu zakończenia zatrudnienia członka załogi na statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 122,
+    "tresc": "Kwestie przeprowadzania inspekcji i audytów na statkach o polskiej przynależności reguluje:",
+    "odpowiedzi": {
+     "A": "ustawa z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim",
+     "B": "ustawa z dnia 21 marca 1991 r. o obszarach morskich RP i administracji morskiej",
+     "C": "ustawa z dnia 18 września 2001r. - Kodeks morski"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 123,
+    "tresc": "Jeżeli statek zmieni przynależność państwową, to od tego momentu zgodnie z Międzynarodową konwencją o pomierzaniu pojemności statków z 1969 r. jego świadectwo pomiarowe:",
+    "odpowiedzi": {
+     "A": "zawsze traci ważność",
+     "B": "pozostaje ważne w okresie nieprzekraczającym 3 miesięcy, jeśli nowe państwo bandery jest stroną wyżej wymienionej konwencji",
+     "C": "pozostaje zawsze ważne w okresie nieprzekraczającym 6 miesięcy"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 124,
+    "tresc": "Izba morska wszczyna postępowanie w sprawie wypadku morskiego:",
+    "odpowiedzi": {
+     "A": "tylko z urzędu",
+     "B": "tylko na wniosek armatora statku",
+     "C": "na wniosek zainteresowanego lub organu administracji morskiej"
+    },
+    "klucz": "C"
+   },
+   {
+    "nr": 125,
+    "tresc": "Jeżeli wyraźnie nie wskazano w treści poszczególnych rozdziałów i prawideł, to co do zasady Konwencja SOLAS 74 nie ma zastosowania do statków:",
+    "odpowiedzi": {
+     "A": "o pojemności brutto mniejszej niż 300",
+     "B": "o pojemności brutto mniejszej niż 500",
+     "C": "o długości mniejszej niż 24 metry"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 126,
+    "tresc": "Co do zasady Konwencja o liniach ładunkowych (Load Lines, 1969) nie ma zastosowania do statków:",
+    "odpowiedzi": {
+     "A": "o pojemności brutto mniejszej niż 500",
+     "B": "o długości mniejszej niż 24 metry",
+     "C": "o długości mniejszej niż 12 metrów"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 127,
+    "tresc": "W przypadku zderzenia statków, kapitan nie jest obowiązany podać drugiemu statkowi:",
+    "odpowiedzi": {
+     "A": "nazwy portu do którego płynie",
+     "B": "nazwiska kapitana statku",
+     "C": "nazwy portu rejestracji statku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 128,
+    "tresc": "Przewóz ładunku. Do okresu ładowania (laytime) wlicza się przerwy wywołane:",
+    "odpowiedzi": {
+     "A": "przyczynami zachodzącymi po stronie załadowcy",
+     "B": "siłą wyższą",
+     "C": "przyczynami zachodzącymi po stronie przewoźnika"
+    },
+    "klucz": "A"
+   },
+   {
+    "nr": 129,
+    "tresc": "Fracht nie należy się przewoźnikowi:",
+    "odpowiedzi": {
+     "A": "za przewóz ładunku utraconego wskutek jego szczególnych naturalnych właściwości",
+     "B": "od ładunku utraconego w czasie przewozu wskutek jakiegokolwiek wypadku",
+     "C": "za przewóz zwierząt, które padły w czasie przewozu"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 130,
+    "tresc": "Odbiorca ładunku powinien poinformować na piśmie przewoźnika o brakach lub szkodach zewnętrznie niedostrzegalnych:",
+    "odpowiedzi": {
+     "A": "w chwili odbioru ładunku",
+     "B": "najpóźniej w ciągu 3 dni od chwili odbioru ładunku",
+     "C": "najpóźniej w ciągu 15 dni od odbioru ładunku"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 131,
+    "tresc": "Armator nie ponosi odpowiedzialności, jeśli szkoda powstała wskutek:",
+    "odpowiedzi": {
+     "A": "siły wyższej",
+     "B": "wyłącznej winy umyślnej osoby trzeciej",
+     "C": "zaniechania władz odpowiedzialnych za utrzymanie pomocy nawigacyjnych",
+     "D": "wszystkich powyższych okoliczności"
+    },
+    "klucz": "D"
+   },
+   {
+    "nr": 132,
+    "tresc": "Przy ubezpieczeniu statku, ubezpieczyciel nie odpowiada za szkody powstałe wskutek:",
+    "odpowiedzi": {
+     "A": "winy pilota statku",
+     "B": "wieku i zużycia statku",
+     "C": "błędu nautycznego"
+    },
+    "klucz": "B"
+   },
+   {
+    "nr": 133,
+    "tresc": "Ubezpieczenie morskie „Casco” to ubezpieczenie",
+    "odpowiedzi": {
+     "A": "ładunku i frachtu",
+     "B": "kadłuba i maszyn statku",
+     "C": "odpowiedzialności cywilnej związanej z eksploatacją statku"
+    },
+    "klucz": "B"
+   }
+  ]
+ }
+]

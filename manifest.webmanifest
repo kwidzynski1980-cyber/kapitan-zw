@@ -1,0 +1,11 @@
+{
+  "id": "./", "name": "Kapitan żeglugi wielkiej", "short_name": "Kapitan ż.w.",
+  "description": "Nauka do egzaminu na kapitana żeglugi wielkiej", "lang": "pl",
+  "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
+  "background_color": "#F8FAFB", "theme_color": "#CFE4EF",
+  "icons": [
+    { "src": "ikony/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikony/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikony/512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
