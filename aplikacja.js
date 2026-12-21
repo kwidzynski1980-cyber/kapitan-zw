@@ -1,4 +1,5 @@
 import * as L from './logika.js';
+import { svgFlagi, pytaniaFlag } from './flagi.js';
 
 const KLUCZ = 'kapitan-zw-1', KLUCZ_DOD = 'kapitan-zw-dod', KLUCZ_SYNC = 'kapitan-zw-sync', KLUCZ_URZ = 'kapitan-zw-urz';
 const PLIK_SYNC = 'postepy-kapitan-zw.json', OPIS_SYNC = 'Kapitan żeglugi wielkiej: postępy nauki (aplikacja kapitan-zw)';
@@ -10,6 +11,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const pyt = (n) => L.odmiana(n, 'pytanie', 'pytania', 'pytań');
 const odpow = (n) => L.odmiana(n, 'odpowiedź', 'odpowiedzi', 'odpowiedzi');
 
+const FLAGI = pytaniaFlag();
 let zmiany = false, baza, st, cmkJson, dodBufor = null, dodOtwarte = false, obrazyUrl = {}, instalacja = null, ostatniTyk = Date.now(), aktywnosc = Date.now(), ostatniZapis = Date.now(), zapisBlad = false;
 
 // ---------- zapis ----------
@@ -38,7 +40,11 @@ const nav = (a) => `<nav aria-label="Menu">${[['Start', '#/', 'start'], ['Błęd
 const tor = (c, maly) => `<div class="tor${maly ? ' c' : ''}"><i style="width:${(100 * c.opanowane) / c.razem}%"></i>${maly ? '' : `<i style="width:${(100 * c.powtorka) / c.razem}%"></i>`}</div>`;
 const FALE = '<svg aria-hidden="true" width="390" height="190" viewBox="0 0 390 190" fill="none"><path d="M390 0H236c-14 26 8 42 34 50 34 10 30 40 58 54 22 11 44 6 62 2z" fill="var(--sea2)"/><path d="M390 0H300c-6 18 12 24 28 30 24 9 26 30 62 34z" fill="var(--sand)"/><path d="M206 0c-16 34 10 56 42 66 34 11 28 42 62 58 30 13 56 8 80 2M170 0c-18 44 14 72 52 84 36 12 34 44 72 60 34 13 66 8 96 2" stroke="var(--mut)" stroke-opacity=".45"/></svg>';
 const trescOdp = (t) => (t.trim() ? esc(t) : '<i>brak treści w materiale źródłowym</i>');
-const obraz = (p) => (p.obraz && obrazyUrl[p.obraz] ? `<figure class="obraz"><img src="${obrazyUrl[p.obraz]}" alt="Rysunek do pytania"></figure>` : '');
+// W pytaniach „Która flaga oznacza…” odpowiedzią jest litera, a pokazujemy jej flagę.
+const odpTresc = (p, l, szer = 96) => (p.odpFlagi ? svgFlagi(p.odpowiedzi[l], szer, 'Flaga') : trescOdp(p.odpowiedzi[l]));
+const obraz = (p) => (p.flaga ? `<figure class="obraz flaga">${svgFlagi(p.flaga, 150, 'Flaga z pytania')}</figure>`
+  : p.obraz && obrazyUrl[p.obraz] ? `<figure class="obraz"><img src="${obrazyUrl[p.obraz]}" alt="Rysunek do pytania"></figure>` : '');
+const tytulPyt = (p) => `${esc(p.tresc)}${p.flaga ? ` <span class="mflg">${svgFlagi(p.flaga, 36)}</span>` : ''}`;
 const pelnaNazwa = (d) => (d.skrot ? `${d.nazwa} · ${d.skrot}` : d.nazwa);
 
 function ostrzezenie(p) {
@@ -61,7 +67,8 @@ function pytaj(tytul, tekst, tak, nie = 'Anuluj') {
 
 // ---------- zestawy, zakresy i sesje ----------
 const Z = (z) => baza.zestawy[z] || baza.zestawy.cmk;
-const wszystkie = () => [...baza.zestawy.cmk.ids, ...baza.zestawy.dod.ids];
+const ZESTAWY = ['cmk', 'dod', 'flagi'];
+const wszystkie = () => ZESTAWY.flatMap((z) => baza.zestawy[z].ids);
 // Zakres: "all", "g0" (grupa) albo numer działu w zestawie.
 function zakres(z, w) {
   const zs = Z(z);
@@ -107,7 +114,7 @@ const problemy = () => L.problematyczne(wszystkie(), st.q);
 const zleOpis = (w) => `źle ${w.zle} z ${w.ok + w.zle} (${Math.round(100 * L.procentZlych(w))}%)`;
 function kartaProblem() {
   const n = problemy().length;
-  return `<li><a class="karta" href="#/problematyczne"><span><span class="para"><b>Problematyczne</b>${ik('uwaga', 22)}</span><small>Pytania z ponad 30% złych odpowiedzi po co najmniej 5 próbach, z obu zestawów</small>
+  return `<li><a class="karta" href="#/problematyczne"><span><span class="para"><b>Problematyczne</b>${ik('uwaga', 22)}</span><small>Pytania z ponad 30% złych odpowiedzi po co najmniej 5 próbach, ze wszystkich zestawów</small>
   <span class="licz"><span>${n ? `<b style="color:var(--acc)">${n}</b> ${pyt(n)} do ćwiczenia` : 'Na razie brak. Pojawią się tu same.'}</span></span></span></a></li>`;
 }
 
@@ -116,13 +123,13 @@ function ekranProblematyczne() {
   const lista = (z) => {
     const zs = Z(z), x = ids.filter((id) => baza.pytania[id].z === z);
     if (!x.length) return '';
-    return `<section class="grupa full"><h2>${zs.nazwa} (${x.length})</h2><ul class="lista">${x.map((id) => { const p = baza.pytania[id]; return `<li class="blad"><h3>${esc(p.tresc)}</h3><small>${esc(pelnaNazwa(zs.dzialy[p.dzial]))} · <span class="tbad">${zleOpis(st.q[id])}</span></small></li>`; }).join('')}</ul></section>`;
+    return `<section class="grupa full"><h2>${zs.nazwa} (${x.length})</h2><ul class="lista">${x.map((id) => { const p = baza.pytania[id]; return `<li class="blad"><h3>${tytulPyt(p)}</h3><small>${esc(pelnaNazwa(zs.dzialy[p.dzial]))} · <span class="tbad">${zleOpis(st.q[id])}</span></small></li>`; }).join('')}</ul></section>`;
   };
   const opis = `Pytania, na które odpowiadasz źle częściej niż w ${Math.round(L.PROBLEM_PROG * 100)}% przypadków, po co najmniej ${L.PROBLEM_MIN} próbach. Zostają też w swoich działach. Pytanie wypada stąd, gdy odsetek złych odpowiedzi spadnie do ${Math.round(L.PROBLEM_PROG * 100)}%.`;
   if (!ids.length) return `${gora('Start', '#/')}<main><div><h1 class="duzy" tabindex="-1">Problematyczne</h1><p style="margin-top:8px">${opis}</p></div><p>Na razie nie ma takich pytań.</p></main>${nav('Start')}`;
   return `${gora('Start', '#/')}<form data-f="problem" style="display:contents"><main><div><h1 class="duzy" tabindex="-1">Problematyczne</h1><p style="margin-top:8px">${opis}</p></div>
   <div id="ile">${wyborIlosci(ids.length)}</div><label class="przel">Losowa kolejność<input type="checkbox" name="losowo"></label><p class="maly" style="padding:0;margin-top:-14px">Bez losowania najpierw te z najwyższym odsetkiem złych odpowiedzi.</p>
-  ${lista('cmk')}${lista('dod')}</main><div class="dol"><button class="btn g">Ucz się: ${ids.length} ${pyt(ids.length)}</button></div></form>`;
+  ${ZESTAWY.map(lista).join('')}</main><div class="dol"><button class="btn g">Ucz się: ${ids.length} ${pyt(ids.length)}</button></div></form>`;
 }
 
 function ekranStart() {
@@ -134,7 +141,7 @@ function ekranStart() {
     <span class="licz"><span><b style="color:var(--acc)">${k.opanowane}</b> z ${k.razem} opanowane</span><span><b>${k.powtorka}</b> do powtórki</span></span></span></a></li>`;
   };
   return `<header class="hero">${FALE}<div><h1 tabindex="-1">Kapitan żeglugi wielkiej</h1><p>${c.opanowane} z ${c.razem} pytań opanowane</p></div></header>
-  <main>${kartaSesji()}<ul class="karty">${karta('cmk', 'Urzędowa baza pytań egzaminacyjnych CMK, 6 działów')}${karta('dod', 'Z aplikacji Baza Pytań: kapitańskie spoza CMK, dział pokładowy, angielski')}${kartaProblem()}</ul>
+  <main>${kartaSesji()}<ul class="karty">${karta('cmk', 'Urzędowa baza pytań egzaminacyjnych CMK, 6 działów')}${karta('dod', 'Z aplikacji Baza Pytań: kapitańskie spoza CMK, dział pokładowy, angielski')}${karta('flagi', 'Międzynarodowy Kod Sygnałowy: 26 flag, ich znaczenia i rozpoznawanie')}${kartaProblem()}</ul>
   ${instalacja ? '<button class="btn" data-a="instaluj">Dodaj do ekranu głównego</button>' : ''}</main>${nav('Start')}`;
 }
 
@@ -180,7 +187,7 @@ function ekranDzial(z, i) {
 function ekranEgzamin(z) {
   if (z === 'dod' && !dodOtwarte) return ekranOdblokuj();
   const zs = Z(z), n = (w) => { const x = zakres(zs.z, w).ids.length; return `${x} ${pyt(x)}`; };
-  const grupy = zs.grupy.map((g, k) => opcja('zakres', `g${k}`, g, n(`g${k}`))).join('');
+  const grupy = zs.grupy.length > 1 ? zs.grupy.map((g, k) => opcja('zakres', `g${k}`, g, n(`g${k}`))).join('') : '';
   const dzialy = zs.grupy.map((g) => `${zs.grupy.length > 1 || zs.z === 'dod' ? `<p class="maly" style="padding:8px 0 0">${esc(g)}</p>` : ''}${zs.dzialy.filter((d) => d.grupa === g).map((d) => opcja('zakres', String(d.i), d.nazwa, n(String(d.i)))).join('')}`).join('');
   return `${gora(zs.nazwa, `#/z/${zs.z}`)}<form data-f="egzamin" data-z="${zs.z}" style="display:contents"><main><div><h1 class="duzy" tabindex="-1">Egzamin próbny</h1><p style="margin-top:8px">${zs.nazwa}. Wynik na końcu, próg zaliczenia 60%.</p></div>
   <div id="ile">${wyborIlosci(zs.ids.length)}</div><fieldset><legend>Zakres</legend>${opcja('zakres', 'all', `Cały zestaw`, n('all'), true)}${grupy}${dzialy}</fieldset></main><div class="dol"><button class="btn g">Rozpocznij</button></div></form>`;
@@ -195,7 +202,7 @@ function ekranSesja() {
     let k = '', em = '';
     if (egz && odp === l) k = 'wyb';
     if (pokaz && l === p.klucz) { k = 'ok'; em = `✓ ${p.ostrzezenie || p.pochodzenie ? 'Odpowiedź według klucza' : 'Poprawna odpowiedź'}`; } else if (pokaz && l === odp) { k = 'zle'; em = '✕ Twoja odpowiedź'; }
-    return `<button type="button" class="o ${k}" data-a="odp" data-l="${l}"${egz ? ` aria-pressed="${odp === l}"` : ''}${pokaz || !t.trim() ? ' disabled' : ''}><b>${l}</b><span>${trescOdp(t)}${em ? `<em>${em}</em>` : ''}</span></button>`;
+    return `<button type="button" class="o ${k}" data-a="odp" data-l="${l}"${egz ? ` aria-pressed="${odp === l}"` : ''}${pokaz || !t.trim() ? ' disabled' : ''}><b>${l}</b><span>${odpTresc(p, l)}${em ? `<em>${em}</em>` : ''}</span></button>`;
   }).join('');
   const pas = `<div class="pasek" role="progressbar" aria-label="Postęp" aria-valuemin="1" aria-valuemax="${s.ids.length}" aria-valuenow="${s.i + 1}"><i style="width:${(100 * (s.i + 1)) / s.ids.length}%"></i></div>`;
   const dzial = pelnaNazwa(Z(p.z).dzialy[p.dzial]);
@@ -218,7 +225,7 @@ function ekranSesja() {
 
 function pozycja(id, odp) {
   const p = baza.pytania[id], o = odp?.[id];
-  return `<li class="blad"><h3>${esc(p.tresc)}</h3>${obraz(p)}${o === p.klucz ? '' : `<div class="l tbad">${ik('x', 18)}<span>${odp ? (o ? `${o}. ${trescOdp(p.odpowiedzi[o])}` : 'Brak odpowiedzi') : ''}</span></div>`}<div class="l tok">${ik('ok', 18)}<span>${p.klucz}. ${trescOdp(p.odpowiedzi[p.klucz])}</span></div>${ostrzezenie(p)}</li>`;
+  return `<li class="blad"><h3>${esc(p.tresc)}</h3>${obraz(p)}${o === p.klucz ? '' : `<div class="l tbad">${ik('x', 18)}<span>${odp ? (o ? `${o}. ${odpTresc(p, o, 60)}` : 'Brak odpowiedzi') : ''}</span></div>`}<div class="l tok">${ik('ok', 18)}<span>${p.klucz}. ${odpTresc(p, p.klucz, 60)}</span></div>${ostrzezenie(p)}</li>`;
 }
 
 let pokazWszystkie = false;
@@ -242,10 +249,10 @@ function ekranBledy() {
     const zs = Z(z), x = zs.ids.filter((id) => ids.includes(id));
     if (!x.length) return '';
     return `<section class="stos"><div class="para"><h2 class="s">${zs.nazwa} (${x.length})</h2></div><button class="btn g" data-a="bledy" data-z="${z}">Powtórz błędy: ${zs.nazwa}</button></section>
-    ${zs.dzialy.map((d) => { const y = d.ids.filter((id) => ids.includes(id)); return y.length ? `<section class="grupa full"><h2>${esc(pelnaNazwa(d))} (${y.length})</h2><ul class="lista">${y.map((id) => `<li class="blad"><h3>${esc(baza.pytania[id].tresc)}</h3></li>`).join('')}</ul></section>` : ''; }).join('')}`;
+    ${zs.dzialy.map((d) => { const y = d.ids.filter((id) => ids.includes(id)); return y.length ? `<section class="grupa full"><h2>${esc(pelnaNazwa(d))} (${y.length})</h2><ul class="lista">${y.map((id) => `<li class="blad"><h3>${tytulPyt(baza.pytania[id])}</h3></li>`).join('')}</ul></section>` : ''; }).join('')}`;
   };
   return `<main style="padding-top:calc(26px + env(safe-area-inset-top))"><div><h1 class="duzy" tabindex="-1">Błędy</h1><p style="margin-top:6px;font-size:17px">${ids.length ? `${ids.length} ${pyt(ids.length)} z ostatnią odpowiedzią złą. Znikają stąd po poprawnej odpowiedzi.` : 'Nie masz teraz błędów. Pytania z błędną odpowiedzią pojawią się tutaj.'}</p></div>
-  ${zestaw('cmk')}${zestaw('dod')}</main>${nav('Błędy')}`;
+  ${ZESTAWY.map(zestaw).join('')}</main>${nav('Błędy')}`;
 }
 
 const godzina = new Intl.DateTimeFormat('pl', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
@@ -273,7 +280,8 @@ function ekranPostepy() {
   <section><div class="kafle">${kafel(L.czasSlownie(suma.czas), 'łączny czas nauki')}${kafel(suma.odp.toLocaleString('pl'), `${odpow(suma.odp)} łącznie`)}${kafel(rozne.toLocaleString('pl'), `${L.odmiana(rozne, 'przerobione pytanie', 'różne pytania', 'różnych pytań')} z ${c.razem.toLocaleString('pl')}`)}</div>
   <p class="maly" style="padding:8px 0 0">${suma.urz > 1 ? `Suma z ${suma.urz} urządzeń. ` : ''}Czas liczony od ${dataRok.format(st.stat.od)}, tylko przy otwartym pytaniu.</p></section>
   <section><h2 class="s" style="margin-bottom:12px">Pytania CMK</h2><ul class="stos">${Z('cmk').dzialy.map((d) => pasek(d.nazwa, d.ids)).join('')}</ul></section>
-  ${dodOtwarte ? `<section><h2 class="s" style="margin-bottom:12px">Pytania dodatkowe</h2><ul class="stos">${Z('dod').grupy.map((g, k) => pasek(g, zakres('dod', `g${k}`).ids)).join('')}</ul></section>` : ''}<section>
+  ${dodOtwarte ? `<section><h2 class="s" style="margin-bottom:12px">Pytania dodatkowe</h2><ul class="stos">${Z('dod').grupy.map((g, k) => pasek(g, zakres('dod', `g${k}`).ids)).join('')}</ul></section>` : ''}
+  <section><h2 class="s" style="margin-bottom:12px">Alfabet flagowy</h2><ul class="stos">${Z('flagi').dzialy.map((d) => pasek(d.nazwa, d.ids)).join('')}</ul></section><section>
   <div class="leg"><span><i style="background:var(--acc)"></i>opanowane</span><span><i style="background:var(--sea2)"></i>do powtórki</span><span><i style="background:var(--track)"></i>nowe</span></div></section>
   <section class="full"><h2 class="s" style="padding:0 16px 9px">Ostatnie egzaminy próbne</h2>${widoczneEgzaminy().length ? `<ul class="lista">${widoczneEgzaminy().slice(0, 10).map((e) => { const w = L.wynik(e.ids, e.odp, baza.pytania); return `<li><a class="wiersz" href="#/wynik/${e.ts}"><span><b style="font-weight:600">${esc(e.tytul)}</b><br><small style="color:var(--mut);font-size:14px">${data.format(e.ts)}</small></span><span class="${w.zaliczony ? 'tok' : 'tbad'}" style="flex:none;text-align:right;font-weight:600">${w.procent}%<br><small style="font-size:14px">${w.zaliczony ? 'zaliczony' : 'niezaliczony'}</small></span>${ik('dalej', 20)}</a></li>`; }).join('')}</ul>` : '<p style="padding:0 16px">Nie masz jeszcze żadnego egzaminu.</p>'}</section>
   <fieldset><legend>Wygląd</legend><div class="ile" style="grid-template-columns:repeat(3,1fr)">${[['auto', 'Jak telefon'], ['jasny', 'Jasny'], ['ciemny', 'Ciemny']].map(([w, n]) => `<label><input type="radio" name="motyw" value="${w}"${st.motyw === w ? ' checked' : ''}>${n}</label>`).join('')}</div></fieldset>
@@ -430,7 +438,7 @@ async function synchronizuj() {
   }
 }
 // Po synchronizacji odświeżamy tylko ekrany przeglądowe, żeby nie przerwać pytania ani formularza.
-function odswiez() { if (!okno.open && /^#\/(postepy|bledy|z\/(cmk|dod))?$/.test(location.hash || '#/')) rysuj(true); }
+function odswiez() { if (!okno.open && /^#\/(postepy|bledy|z\/(cmk|dod|flagi))?$/.test(location.hash || '#/')) rysuj(true); }
 
 async function polacz(f) {
   const token = f.token.value.trim(), btn = f.querySelector('.btn');
@@ -452,7 +460,7 @@ function zbuduj(dod) {
   obrazyUrl = {};
   if (dod) for (const [n, b64] of Object.entries(dod.obrazki)) obrazyUrl[n] = URL.createObjectURL(new Blob([Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))], { type: 'image/png' }));
   dodOtwarte = !!dod;
-  baza = L.zbudujBaze(cmkJson, dod ? dod.pytania : []);
+  baza = L.zbudujBaze(cmkJson, dod ? dod.pytania : [], FLAGI);
 }
 const b64 = (u8) => btoa(String.fromCharCode(...u8)), zB64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 async function otworzZapisanym() {

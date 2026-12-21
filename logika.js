@@ -4,7 +4,7 @@ export const PROG = 0.6;
 const PRZERWY = [2, 5, 12, 30, 60]; // dni do kolejnej powtórki po kolejnych poprawnych odpowiedziach
 
 // Dwa zestawy: CMK (urzędowa baza, id "1-5") i dodatkowe z aplikacji Baza Pytań (id "d123").
-export function zbudujBaze(cmk, dod) {
+export function zbudujBaze(cmk, dod, flagi = []) {
   const pytania = {}, zestawy = {};
   const dodaj = (z, nazwa, json, grupa, skrot, id) => {
     const dzialy = json.map((d, i) => {
@@ -15,6 +15,7 @@ export function zbudujBaze(cmk, dod) {
   };
   dodaj('cmk', 'Pytania CMK', cmk, (d, i) => `Funkcja ${i < 3 ? 1 : 2}`, () => '', (d, i, p) => `${i + 1}-${p.nr}`);
   dodaj('dod', 'Pytania dodatkowe', dod || [], (d) => d.grupa, (d) => d.skrot, (d, i, p) => `d${p.id}`);
+  dodaj('flagi', 'Alfabet flagowy', flagi, () => 'Międzynarodowy Kod Sygnałowy', () => '', (d, i, p) => p.id);
   return { zestawy, pytania };
 }
 

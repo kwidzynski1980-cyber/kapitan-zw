@@ -81,3 +81,5 @@ dialog{border:0;border-radius:14px;padding:20px;max-width:340px;width:calc(100% 
 .kroki li{counter-increment:k;position:relative;padding-left:40px}.kroki li::before{content:counter(k);position:absolute;left:0;top:-2px;width:28px;height:28px;border-radius:50%;background:var(--sea);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:600}
 .kroki b{display:block;font-weight:600;font-size:17px;margin-bottom:4px}
 .pole input[type=password]{text-transform:none;letter-spacing:0}
+.obraz.flaga{background:none;border:0;padding:4px 0}.flg{display:block;flex:none}.obraz .flg{margin:0 auto;max-width:100%;height:auto}
+.o .flg{margin-top:-2px}.blad .l .flg{display:inline-block;vertical-align:middle}.mflg .flg{display:inline-block;vertical-align:-6px;margin-left:4px}
