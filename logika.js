@@ -18,7 +18,7 @@ export function zbudujBaze(cmk, dod) {
   return { zestawy, pytania };
 }
 
-export const pustyStan = (teraz = Date.now()) => ({ v: 1, q: {}, egzaminy: [], sesja: null, ostatnia: null, motyw: 'auto', stat: { czas: 0, odp: 0, od: teraz } });
+export const pustyStan = (teraz = Date.now()) => ({ v: 1, q: {}, egzaminy: [], sesja: null, ostatnia: null, motyw: 'auto', stat: { czas: 0, odp: 0, od: teraz }, inne: {}, reset: 0 });
 
 // Starsze zapisy nie miały statystyk: liczbę odpowiedzi da się odtworzyć, czasu nie.
 export function uzupelnij(d, teraz) {
@@ -32,12 +32,12 @@ export function czasSlownie(ms) {
   return h ? `${h} godz. ${m % 60} min` : `${m} min`;
 }
 
-// Zwraca nowy wpis postępu: s = seria poprawnych, t = termin powtórki (ms), ok/zle = liczniki.
+// Zwraca nowy wpis postępu: s = seria poprawnych, t = termin powtórki (ms), ok/zle = liczniki, u = czas odpowiedzi (do scalania urządzeń).
 export function ocen(wpis, dobrze, teraz) {
   const w = wpis || { s: 0, t: 0, ok: 0, zle: 0 };
-  if (!dobrze) return { s: 0, t: teraz, ok: w.ok, zle: w.zle + 1 };
+  if (!dobrze) return { s: 0, t: teraz, ok: w.ok, zle: w.zle + 1, u: teraz };
   const s = w.s + 1;
-  return { s, t: teraz + PRZERWY[Math.min(s, PRZERWY.length) - 1] * DZIEN, ok: w.ok + 1, zle: w.zle };
+  return { s, t: teraz + PRZERWY[Math.min(s, PRZERWY.length) - 1] * DZIEN, ok: w.ok + 1, zle: w.zle, u: teraz };
 }
 
 export function status(wpis, teraz) {
@@ -89,24 +89,66 @@ export function czas(ms) {
   return (h ? h + ':' : '') + z(Math.floor((s % 3600) / 60)) + ':' + z(s % 60);
 }
 
-// Kopia zapasowa pochodzi z pliku, więc przepuszczamy tylko znane pytania i poprawne typy.
+// Kopia zapasowa i dane z synchronizacji pochodzą spoza aplikacji, więc przepuszczamy tylko znane pytania i poprawne typy.
+const liczba = (x) => Number.isFinite(x) && x >= 0;
+const zZnanych = (pytania) => (typeof pytania === 'function' ? pytania : (id) => Object.hasOwn(pytania, id));
+function czystyQ(q, znane) {
+  const w = {};
+  for (const [id, x] of Object.entries(q && typeof q === 'object' ? q : {})) {
+    if (znane(id) && x && [x.s, x.t, x.ok, x.zle].every(liczba)) w[id] = { s: x.s, t: x.t, ok: x.ok, zle: x.zle, ...(liczba(x.u) ? { u: x.u } : {}) };
+  }
+  return w;
+}
+const czysteEgzaminy = (a, znane) => (Array.isArray(a) ? a : []).filter((e) => e && liczba(e.ts) && liczba(e.czas) && typeof e.tytul === 'string' && Array.isArray(e.ids) && e.ids.length && e.ids.every(znane) && e.odp && typeof e.odp === 'object')
+  .slice(0, 50).map((e) => ({ ts: e.ts, czas: e.czas, tytul: e.tytul.slice(0, 80), rodzaj: 'egzamin', ids: e.ids, odp: Object.fromEntries(e.ids.filter((id) => 'ABCD'.includes(e.odp[id] || '-')).map((id) => [id, e.odp[id]])) }));
+const czystaStat = (t) => (t && [t.czas, t.odp, t.od].every(liczba) ? { czas: t.czas, odp: t.odp, od: t.od } : null);
+
 export function wczytajKopie(tekst, pytania) {
-  const znane = typeof pytania === 'function' ? pytania : (id) => Object.hasOwn(pytania, id);
+  const znane = zZnanych(pytania);
   const d = JSON.parse(tekst);
   if (!d || d.v !== 1 || typeof d.q !== 'object' || !d.q) throw new Error('zły format');
-  const liczba = (x) => Number.isFinite(x) && x >= 0;
   const st = pustyStan();
-  delete st.stat;
-  for (const [id, w] of Object.entries(d.q)) {
-    if (znane(id) && w && [w.s, w.t, w.ok, w.zle].every(liczba)) st.q[id] = { s: w.s, t: w.t, ok: w.ok, zle: w.zle };
-  }
-  st.egzaminy = (Array.isArray(d.egzaminy) ? d.egzaminy : []).filter((e) => e && liczba(e.ts) && liczba(e.czas) && typeof e.tytul === 'string' && Array.isArray(e.ids) && e.ids.length && e.ids.every(znane) && e.odp && typeof e.odp === 'object')
-    .slice(0, 50).map((e) => ({ ts: e.ts, czas: e.czas, tytul: e.tytul.slice(0, 80), rodzaj: 'egzamin', ids: e.ids, odp: Object.fromEntries(e.ids.filter((id) => 'ABCD'.includes(e.odp[id] || '-')).map((id) => [id, e.odp[id]])) }));
+  st.q = czystyQ(d.q, znane);
+  st.egzaminy = czysteEgzaminy(d.egzaminy, znane);
   if (['auto', 'jasny', 'ciemny'].includes(d.motyw)) st.motyw = d.motyw;
-  const t = d.stat;
-  st.stat = t && [t.czas, t.odp, t.od].every(liczba) ? { czas: t.czas, odp: t.odp, od: t.od } : { czas: 0, odp: Object.values(st.q).reduce((s, w) => s + w.ok + w.zle, 0), od: Date.now() };
+  st.stat = czystaStat(d.stat) || { czas: 0, odp: Object.values(st.q).reduce((s, w) => s + w.ok + w.zle, 0), od: Date.now() };
   return st;
 }
+
+// ---------- synchronizacja urządzeń ----------
+// Dokument w chmurze: postępy wszystkich urządzeń razem, statystyki osobno dla każdego urządzenia (sumują się).
+export const dokument = (st, urz) => ({ v: 2, q: st.q, egzaminy: st.egzaminy, stat: { ...(st.inne || {}), [urz]: st.stat }, reset: st.reset || 0 });
+
+// Scala stan tego urządzenia z dokumentem z chmury. Przy pytaniu wygrywa nowsza odpowiedź,
+// egzaminy się sumują, a „Usuń wszystkie postępy” (reset) kasuje wszystko sprzed tej chwili na każdym urządzeniu.
+export function scal(st, zdalny, urz, pytania, teraz = Date.now()) {
+  const znane = zZnanych(pytania);
+  const z = zdalny && typeof zdalny === 'object' ? zdalny : {};
+  const reset = Math.max(st.reset || 0, liczba(z.reset) ? z.reset : 0);
+  const q = {}, zq = czystyQ(z.q, znane), suma = (w) => w.ok + w.zle;
+  for (const id of new Set([...Object.keys(st.q), ...Object.keys(zq)])) {
+    const a = st.q[id], b = zq[id];
+    const w = !a ? b : !b ? a : (b.u || 0) > (a.u || 0) || ((b.u || 0) === (a.u || 0) && suma(b) > suma(a)) ? b : a;
+    if ((w.u || 0) > reset || (!reset && !w.u)) q[id] = w;
+  }
+  const egz = new Map();
+  for (const e of [...czysteEgzaminy(z.egzaminy, znane), ...st.egzaminy]) if (e.ts > reset) egz.set(e.ts, e);
+  const inne = {};
+  const zs = z.stat && typeof z.stat === 'object' ? z.stat : {};
+  for (const k of new Set([...Object.keys(st.inne || {}), ...Object.keys(zs)])) {
+    if (k === urz || !/^[a-z0-9]{6,24}$/.test(k)) continue;
+    const poResecie = (x) => (x && x.od >= reset ? x : null);
+    const a = poResecie(czystaStat((st.inne || {})[k])), b = poResecie(czystaStat(zs[k]));
+    const w = !a ? b : !b ? a : { czas: Math.max(a.czas, b.czas), odp: Math.max(a.odp, b.odp), od: Math.min(a.od, b.od) };
+    if (w) inne[k] = w;
+  }
+  const moja = czystaStat(zs[urz]);
+  let stat = moja && moja.od >= reset && st.stat.od >= reset ? { czas: Math.max(st.stat.czas, moja.czas), odp: Math.max(st.stat.odp, moja.odp), od: Math.min(st.stat.od, moja.od) } : st.stat;
+  if (stat.od < reset) stat = moja && moja.od >= reset ? moja : { czas: 0, odp: 0, od: teraz };
+  return { ...st, q, egzaminy: [...egz.values()].sort((a, b) => b.ts - a.ts).slice(0, 50), inne, stat, reset };
+}
+
+export const sumaStat = (st) => Object.values(st.inne || {}).reduce((s, x) => ({ czas: s.czas + x.czas, odp: s.odp + x.odp, urz: s.urz + 1 }), { czas: st.stat.czas, odp: st.stat.odp, urz: 1 });
 
 // ---------- szyfrowanie pytań dodatkowych ----------
 // Format pliku: "KZW1" + sól (16 B) + IV (12 B) + AES-GCM(gzip(JSON)). Klucz z hasła przez PBKDF2.

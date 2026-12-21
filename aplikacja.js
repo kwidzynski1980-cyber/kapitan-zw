@@ -1,6 +1,8 @@
 import * as L from './logika.js';
 
-const KLUCZ = 'kapitan-zw-1', KLUCZ_DOD = 'kapitan-zw-dod';
+const KLUCZ = 'kapitan-zw-1', KLUCZ_DOD = 'kapitan-zw-dod', KLUCZ_SYNC = 'kapitan-zw-sync', KLUCZ_URZ = 'kapitan-zw-urz';
+const PLIK_SYNC = 'postepy-kapitan-zw.json', OPIS_SYNC = 'Kapitan żeglugi wielkiej: postępy nauki (aplikacja kapitan-zw)';
+const LINK_TOKENU = 'https://github.com/settings/tokens/new?scopes=gist&description=' + encodeURIComponent('Kapitan zw: synchronizacja');
 const BEZCZYNNOSC = 3 * 60000; // dłużej bez dotknięcia ekranu nie liczymy do czasu nauki
 const app = document.getElementById('app');
 const okno = document.getElementById('okno');
@@ -8,7 +10,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const pyt = (n) => L.odmiana(n, 'pytanie', 'pytania', 'pytań');
 const odpow = (n) => L.odmiana(n, 'odpowiedź', 'odpowiedzi', 'odpowiedzi');
 
-let baza, st, cmkJson, dodBufor = null, dodOtwarte = false, obrazyUrl = {}, instalacja = null, ostatniTyk = Date.now(), aktywnosc = Date.now(), ostatniZapis = Date.now(), zapisBlad = false;
+let zmiany = false, baza, st, cmkJson, dodBufor = null, dodOtwarte = false, obrazyUrl = {}, instalacja = null, ostatniTyk = Date.now(), aktywnosc = Date.now(), ostatniZapis = Date.now(), zapisBlad = false;
 
 // ---------- zapis ----------
 function wczytaj() {
@@ -19,7 +21,7 @@ function wczytaj() {
   return L.pustyStan();
 }
 function zapisz() {
-  ostatniZapis = Date.now();
+  ostatniZapis = Date.now(); zmiany = true;
   try { localStorage.setItem(KLUCZ, JSON.stringify(st)); zapisBlad = false; } catch { zapisBlad = true; }
 }
 
@@ -92,6 +94,7 @@ function zakoncz() {
   st.ostatnia = r; st.sesja = null;
   zapisz();
   location.replace(`#/wynik/${r.ts}`);
+  synchronizuj();
 }
 
 // ---------- ekrany ----------
@@ -223,19 +226,36 @@ function ekranBledy() {
   ${zestaw('cmk')}${zestaw('dod')}</main>${nav('Błędy')}`;
 }
 
+const godzina = new Intl.DateTimeFormat('pl', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+function sekcjaSync() {
+  if (!sync) return `<section><h2 class="s">Synchronizacja</h2><p style="margin:6px 0 12px;color:var(--mut)">Połącz telefon i tablet, żeby postępy, błędy i egzaminy były wspólne.</p><a class="btn" href="#/synchronizacja">Włącz synchronizację</a></section>`;
+  const stan = syncTrwa ? 'Synchronizuję…' : sync.blad ? `<span class="tbad">${esc(sync.blad)}</span>` : sync.ostatnia ? `Włączona. Ostatnio: ${godzina.format(sync.ostatnia)}.` : 'Włączona.';
+  return `<section><h2 class="s">Synchronizacja</h2><p role="status" style="margin:6px 0 12px">${stan}</p><div class="rzad"><button class="btn" data-a="synchronizuj"${syncTrwa ? ' disabled' : ''}>Synchronizuj teraz</button><button class="btn" data-a="wylaczsync">Wyłącz</button></div></section>`;
+}
+
+function ekranSynchronizacja(blad = '') {
+  return `${gora('Postępy', '#/postepy')}<form data-f="token" style="display:contents"><main><div><h1 class="duzy" tabindex="-1">Synchronizacja</h1>
+  <p style="margin-top:8px">Postępy zapisujemy w tajnym giście na Twoim koncie GitHub. Nie da się go wyszukać, ale kto zna link, może go odczytać. Są w nim tylko postępy, bez pytań i bez hasła do pytań dodatkowych.</p></div>
+  <ol class="kroki"><li><b>Utwórz token na GitHubie.</b> Zaloguj się, ustaw ważność, na przykład na rok, zostaw zaznaczone tylko pole „gist” i kliknij „Generate token”. Skopiuj token, zaczyna się od „ghp_”.<a class="btn" style="margin-top:10px" href="${LINK_TOKENU}" target="_blank" rel="noopener">Otwórz GitHub</a></li>
+  <li><b>Wklej token tutaj.</b><label class="pole" style="margin-top:10px"><span class="vh">Token</span><input name="token" type="password" autocomplete="off" spellcheck="false" required placeholder="ghp_…"${blad ? ' aria-invalid="true" aria-describedby="blad-tokenu"' : ''}></label>${blad ? `<p id="blad-tokenu" role="alert" class="tbad" style="margin-top:8px">${esc(blad)}</p>` : ''}</li>
+  <li><b>Na drugim urządzeniu wklej ten sam token.</b> Zapisz go w bezpiecznym miejscu, na przykład w menedżerze haseł. Token daje dostęp tylko do Twoich gistów. Gdy zgubisz urządzenie, usuń token na GitHubie.</li></ol></main>
+  <div class="dol"><button class="btn g">Połącz</button></div></form>`;
+}
+
 function ekranPostepy() {
-  const t = Date.now(), c = L.policz(wszystkie(), st.q, t), rozne = wszystkie().filter((id) => st.q[id]).length;
+  const t = Date.now(), c = L.policz(wszystkie(), st.q, t), rozne = wszystkie().filter((id) => st.q[id]).length, suma = L.sumaStat(st);
   const data = new Intl.DateTimeFormat('pl', { day: 'numeric', month: 'long' }), dataRok = new Intl.DateTimeFormat('pl', { day: 'numeric', month: 'long', year: 'numeric' });
   const pasek = (nazwa, ids) => { const k = L.policz(ids, st.q, t); return `<li><div class="para" style="margin-bottom:6px"><b style="font-size:16px">${esc(nazwa)}</b><span style="font-size:16px">${Math.round((100 * k.opanowane) / k.razem)}%</span></div>${tor(k)}</li>`; };
   const kafel = (wart, opis) => `<div class="kafel"><b>${wart}</b><span>${opis}</span></div>`;
   return `<main style="padding-top:calc(26px + env(safe-area-inset-top))"><div><h1 class="duzy" tabindex="-1">Postępy</h1><p style="margin-top:6px;font-size:17px">${c.opanowane} z ${c.razem} pytań opanowane</p></div>
-  <section><div class="kafle">${kafel(L.czasSlownie(st.stat.czas), 'łączny czas nauki')}${kafel(st.stat.odp.toLocaleString('pl'), `${odpow(st.stat.odp)} łącznie`)}${kafel(rozne.toLocaleString('pl'), `${L.odmiana(rozne, 'przerobione pytanie', 'różne pytania', 'różnych pytań')} z ${c.razem.toLocaleString('pl')}`)}</div>
-  <p class="maly" style="padding:8px 0 0">Czas liczony od ${dataRok.format(st.stat.od)}, tylko przy otwartym pytaniu.</p></section>
+  <section><div class="kafle">${kafel(L.czasSlownie(suma.czas), 'łączny czas nauki')}${kafel(suma.odp.toLocaleString('pl'), `${odpow(suma.odp)} łącznie`)}${kafel(rozne.toLocaleString('pl'), `${L.odmiana(rozne, 'przerobione pytanie', 'różne pytania', 'różnych pytań')} z ${c.razem.toLocaleString('pl')}`)}</div>
+  <p class="maly" style="padding:8px 0 0">${suma.urz > 1 ? `Suma z ${suma.urz} urządzeń. ` : ''}Czas liczony od ${dataRok.format(st.stat.od)}, tylko przy otwartym pytaniu.</p></section>
   <section><h2 class="s" style="margin-bottom:12px">Pytania CMK</h2><ul class="stos">${Z('cmk').dzialy.map((d) => pasek(d.nazwa, d.ids)).join('')}</ul></section>
   ${dodOtwarte ? `<section><h2 class="s" style="margin-bottom:12px">Pytania dodatkowe</h2><ul class="stos">${Z('dod').grupy.map((g, k) => pasek(g, zakres('dod', `g${k}`).ids)).join('')}</ul></section>` : ''}<section>
   <div class="leg"><span><i style="background:var(--acc)"></i>opanowane</span><span><i style="background:var(--sea2)"></i>do powtórki</span><span><i style="background:var(--track)"></i>nowe</span></div></section>
   <section class="full"><h2 class="s" style="padding:0 16px 9px">Ostatnie egzaminy próbne</h2>${widoczneEgzaminy().length ? `<ul class="lista">${widoczneEgzaminy().slice(0, 10).map((e) => { const w = L.wynik(e.ids, e.odp, baza.pytania); return `<li><a class="wiersz" href="#/wynik/${e.ts}"><span><b style="font-weight:600">${esc(e.tytul)}</b><br><small style="color:var(--mut);font-size:14px">${data.format(e.ts)}</small></span><span class="${w.zaliczony ? 'tok' : 'tbad'}" style="flex:none;text-align:right;font-weight:600">${w.procent}%<br><small style="font-size:14px">${w.zaliczony ? 'zaliczony' : 'niezaliczony'}</small></span>${ik('dalej', 20)}</a></li>`; }).join('')}</ul>` : '<p style="padding:0 16px">Nie masz jeszcze żadnego egzaminu.</p>'}</section>
   <fieldset><legend>Wygląd</legend><div class="ile" style="grid-template-columns:repeat(3,1fr)">${[['auto', 'Jak telefon'], ['jasny', 'Jasny'], ['ciemny', 'Ciemny']].map(([w, n]) => `<label><input type="radio" name="motyw" value="${w}"${st.motyw === w ? ' checked' : ''}>${n}</label>`).join('')}</div></fieldset>
+  ${sekcjaSync()}
   <section><h2 class="s">Kopia zapasowa</h2><p style="margin:6px 0 12px;color:var(--mut)">Postępy są zapisane tylko w tym telefonie. Plik z kopią pozwoli je odzyskać.</p><div class="rzad"><button class="btn" data-a="eksport">Zapisz kopię</button><button class="btn" data-a="import">Wczytaj kopię</button></div><input type="file" id="plik" accept="application/json,.json" hidden>
   <button class="link tbad" style="margin-top:8px" data-a="wyczysc">Usuń wszystkie postępy</button></section></main>${nav('Postępy')}`;
 }
@@ -248,7 +268,7 @@ function rysuj(zostan = false) {
   const y = scrollY;
   // Stare adresy #/dzial/3 i #/egzamin dotyczą pytań CMK.
   const z = /^\d+$/.test(cz[1] || '') ? 'cmk' : cz[1], w = /^\d+$/.test(cz[1] || '') ? cz[1] : cz[2];
-  const html = cz[0] === 'odblokuj' ? ekranOdblokuj() : cz[0] === 'z' ? ekranZestaw(z) : cz[0] === 'dzial' ? ekranDzial(z, +w) : cz[0] === 'egzamin' ? ekranEgzamin(z || 'cmk') : cz[0] === 'sesja' ? ekranSesja() : cz[0] === 'wynik' ? ekranWynik(+cz[1]) : cz[0] === 'bledy' ? ekranBledy() : cz[0] === 'postepy' ? ekranPostepy() : ekranStart();
+  const html = cz[0] === 'synchronizacja' ? ekranSynchronizacja() : cz[0] === 'odblokuj' ? ekranOdblokuj() : cz[0] === 'z' ? ekranZestaw(z) : cz[0] === 'dzial' ? ekranDzial(z, +w) : cz[0] === 'egzamin' ? ekranEgzamin(z || 'cmk') : cz[0] === 'sesja' ? ekranSesja() : cz[0] === 'wynik' ? ekranWynik(+cz[1]) : cz[0] === 'bledy' ? ekranBledy() : cz[0] === 'postepy' ? ekranPostepy() : ekranStart();
   app.innerHTML = html + (zapisBlad ? '<p role="alert" class="ostrz" style="margin:0 16px 16px">Nie udało się zapisać postępów. Pamięć telefonu może być pełna albo przeglądarka działa w trybie prywatnym.</p>' : '');
   if (zostan) scrollTo(0, y); else { scrollTo(0, 0); if (poprzedni) app.querySelector('h1')?.focus({ preventScroll: true }); }
   poprzedni = h;
@@ -293,7 +313,9 @@ const akcje = {
     a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
   },
   import: () => document.getElementById('plik').click(),
-  wyczysc: async () => { if (await pytaj('Usunąć postępy?', 'Usuniemy wyniki, błędy, egzaminy i statystyki. Nie da się tego cofnąć.', 'Usuń')) { st = { ...L.pustyStan(), motyw: st.motyw }; zapisz(); rysuj(); } },
+  wyczysc: async () => { if (await pytaj('Usunąć postępy?', `Usuniemy wyniki, błędy, egzaminy i statystyki${sync ? ' na wszystkich połączonych urządzeniach' : ''}. Nie da się tego cofnąć.`, 'Usuń')) { const t = Date.now(); st = { ...L.pustyStan(t), motyw: st.motyw, reset: t }; zapisz(); rysuj(); synchronizuj(); } },
+  synchronizuj: () => synchronizuj(),
+  wylaczsync: async () => { if (await pytaj('Wyłączyć synchronizację?', 'Token zostanie usunięty z tego urządzenia. Postępy zostaną tutaj i w giście.', 'Wyłącz')) { sync = null; localStorage.removeItem(KLUCZ_SYNC); rysuj(true); } },
 };
 app.addEventListener('click', (e) => { const b = e.target.closest('[data-a]'); if (b && !b.disabled) akcje[b.dataset.a](b); });
 
@@ -307,13 +329,14 @@ app.addEventListener('change', async (e) => {
     try { nowy = L.wczytajKopie(await t.files[0].text(), (id) => znane(id) || /^d\d+$/.test(id)); } catch { t.value = ''; await pytaj('Nie można wczytać pliku', 'To nie jest kopia zapasowa z tej aplikacji.', 'OK', null); return; }
     t.value = '';
     const n = Object.keys(nowy.q).length;
-    if (await pytaj('Wczytać kopię?', `Kopia ma postępy dla ${n} pytań. Zastąpi obecne postępy.`, 'Wczytaj')) { st = nowy; zapisz(); motyw(); rysuj(); }
+    if (await pytaj('Wczytać kopię?', `Kopia ma postępy dla ${n} pytań. ${sync ? 'Połączymy ją z postępami z synchronizacji.' : 'Zastąpi obecne postępy.'}`, 'Wczytaj')) { st = { ...nowy, inne: st.inne, reset: st.reset }; zapisz(); motyw(); rysuj(); synchronizuj(); }
   }
 });
 
 app.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (e.target.dataset.f === 'haslo') return odblokuj(e.target);
+  if (e.target.dataset.f === 'token') return polacz(e.target);
   const f = e.target, d = new FormData(f), z = zakres(f.dataset.z, f.dataset.f === 'dzial' ? f.dataset.w : d.get('zakres'));
   const tryb = d.get('tryb') || 'egzamin', losowo = f.dataset.f === 'egzamin' || d.has('losowo');
   start(tryb === 'egzamin' ? 'egzamin' : 'nauka', z.tytul, L.wybierz({ ids: z.ids, q: st.q, tryb, ile: +d.get('ile'), losowo, teraz: Date.now() }), location.hash);
@@ -334,6 +357,71 @@ setInterval(() => {
   if (t - ostatniZapis > 30000) zapisz();
 }, 1000);
 document.addEventListener('visibilitychange', () => { if (document.hidden && st) zapisz(); });
+
+// ---------- synchronizacja przez gist na GitHubie ----------
+let sync = (() => { try { return JSON.parse(localStorage.getItem(KLUCZ_SYNC)); } catch { return null; } })(), syncTrwa = false;
+const urz = localStorage.getItem(KLUCZ_URZ) || (() => { const x = Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => (b % 36).toString(36)).join(''); localStorage.setItem(KLUCZ_URZ, x); return x; })();
+const znaneSync = (id) => znane(id) || /^d\d+$/.test(id); // postępy z pytań dodatkowych zostają, nawet gdy są tu zablokowane
+const zapiszSync = () => { try { if (sync) localStorage.setItem(KLUCZ_SYNC, JSON.stringify(sync)); } catch { /* brak miejsca */ } };
+
+async function gh(token, sciezka, opcje = {}) {
+  const r = await fetch('https://api.github.com' + sciezka, { ...opcje, cache: 'no-store', headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opcje.body ? { 'Content-Type': 'application/json' } : {}) } });
+  if (!r.ok) { const e = new Error(`GitHub ${r.status}`); e.status = r.status; throw e; }
+  return r.json();
+}
+async function znajdzGist(token) {
+  for (let s = 1; s <= 5; s++) {
+    const lista = await gh(token, `/gists?per_page=100&page=${s}`);
+    const g = lista.find((x) => x.files && x.files[PLIK_SYNC]);
+    if (g || lista.length < 100) return g ? g.id : null;
+  }
+  return null;
+}
+const opisBledu = (e) => (e.status === 401 ? 'Token jest nieprawidłowy albo wygasł. Wyłącz synchronizację i połącz ponownie z nowym tokenem.'
+  : e.status === 403 || e.status === 404 ? 'Token nie ma uprawnienia „gist”. Utwórz nowy token z zaznaczonym polem „gist”.'
+    : 'Brak połączenia z GitHubem. Spróbuję ponownie później.');
+
+async function synchronizuj() {
+  if (!sync || syncTrwa || !baza) return;
+  syncTrwa = true; zmiany = false; odswiez();
+  try {
+    let g = null;
+    if (sync.gist) g = await gh(sync.token, `/gists/${sync.gist}`).catch((e) => { if (e.status === 404) return null; throw e; });
+    if (!g) { const id = await znajdzGist(sync.token); if (id) g = await gh(sync.token, `/gists/${id}`); }
+    let zdalny = null;
+    const f = g?.files?.[PLIK_SYNC];
+    if (f) { try { zdalny = JSON.parse(f.truncated ? await (await fetch(f.raw_url, { cache: 'no-store' })).text() : f.content); } catch { /* uszkodzony plik nadpiszemy scalonym */ } }
+    // Scalamy na bieżącym stanie, po pobraniu: odpowiedzi udzielone w trakcie pobierania nie przepadną.
+    st = L.scal(st, zdalny, urz, znaneSync);
+    try { localStorage.setItem(KLUCZ, JSON.stringify(st)); } catch { zapisBlad = true; }
+    const dok = JSON.stringify(L.dokument(st, urz));
+    if (!g) g = await gh(sync.token, '/gists', { method: 'POST', body: JSON.stringify({ description: OPIS_SYNC, public: false, files: { [PLIK_SYNC]: { content: dok } } }) });
+    else if (dok !== JSON.stringify(zdalny)) await gh(sync.token, `/gists/${g.id}`, { method: 'PATCH', body: JSON.stringify({ files: { [PLIK_SYNC]: { content: dok } } }) });
+    if (sync) sync = { ...sync, gist: g.id, ostatnia: Date.now(), blad: null };
+  } catch (e) {
+    console.error(e);
+    zmiany = true;
+    if (sync) sync = { ...sync, blad: opisBledu(e) };
+  } finally {
+    syncTrwa = false; zapiszSync(); odswiez();
+  }
+}
+// Po synchronizacji odświeżamy tylko ekrany przeglądowe, żeby nie przerwać pytania ani formularza.
+function odswiez() { if (!okno.open && /^#\/(postepy|bledy|z\/(cmk|dod))?$/.test(location.hash || '#/')) rysuj(true); }
+
+async function polacz(f) {
+  const token = f.token.value.trim(), btn = f.querySelector('.btn');
+  btn.disabled = true; btn.textContent = 'Łączę…';
+  try { await gh(token, '/gists?per_page=1'); } catch (e) {
+    app.innerHTML = ekranSynchronizacja(e.status ? opisBledu(e) : 'Brak połączenia z internetem. Połącz się i spróbuj ponownie.'); app.querySelector('input').focus(); return;
+  }
+  sync = { token }; zapiszSync();
+  location.hash = '#/postepy';
+  await synchronizuj();
+}
+addEventListener('online', () => synchronizuj());
+document.addEventListener('visibilitychange', () => { if (!document.hidden) synchronizuj(); });
+setInterval(() => { if (zmiany && !document.hidden) synchronizuj(); }, 120000);
 
 // ---------- start ----------
 function zbuduj(dod) {
@@ -370,6 +458,7 @@ try {
   st = wczytaj();
   if (st.sesja && !st.sesja.ids.every(znane)) st.sesja = null;
   motyw(); rysuj();
+  synchronizuj();
 } catch (e) {
   console.error(e);
   app.innerHTML = '<p class="ladowanie">Nie udało się wczytać pytań. Połącz się z internetem i otwórz aplikację ponownie.</p>';

@@ -1,5 +1,5 @@
 // WERSJA jest ustawiana przez: node przygotuj.mjs
-const WERSJA = '41b95637c6';
+const WERSJA = '45574b1b11';
 const CACHE = `kapitan-${WERSJA}`, CZCIONKI = 'kapitan-czcionki-1';
 // PLIKI ustawia: node przygotuj.mjs
 const PLIKI = ["./","index.html","styl.css","aplikacja.js","logika.js","pytania.json","dodatkowe.bin","manifest.webmanifest","ikony/192.png","ikony/512.png"];
