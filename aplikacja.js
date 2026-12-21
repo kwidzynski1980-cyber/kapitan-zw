@@ -103,6 +103,28 @@ function kartaSesji() {
   return s ? `<section class="kom"><p><b>${s.rodzaj === 'egzamin' ? 'Niedokończony egzamin' : 'Niedokończona nauka'}</b><br>${esc(s.tytul)}, pytanie ${s.i + 1} z ${s.ids.length}</p><a class="btn" href="#/sesja">Wróć do pytań</a></section>` : '';
 }
 
+const problemy = () => L.problematyczne(wszystkie(), st.q);
+const zleOpis = (w) => `źle ${w.zle} z ${w.ok + w.zle} (${Math.round(100 * L.procentZlych(w))}%)`;
+function kartaProblem() {
+  const n = problemy().length;
+  return `<li><a class="karta" href="#/problematyczne"><span><span class="para"><b>Problematyczne</b>${ik('uwaga', 22)}</span><small>Pytania z ponad 30% złych odpowiedzi po co najmniej 5 próbach, z obu zestawów</small>
+  <span class="licz"><span>${n ? `<b style="color:var(--acc)">${n}</b> ${pyt(n)} do ćwiczenia` : 'Na razie brak. Pojawią się tu same.'}</span></span></span></a></li>`;
+}
+
+function ekranProblematyczne() {
+  const ids = problemy();
+  const lista = (z) => {
+    const zs = Z(z), x = ids.filter((id) => baza.pytania[id].z === z);
+    if (!x.length) return '';
+    return `<section class="grupa full"><h2>${zs.nazwa} (${x.length})</h2><ul class="lista">${x.map((id) => { const p = baza.pytania[id]; return `<li class="blad"><h3>${esc(p.tresc)}</h3><small>${esc(pelnaNazwa(zs.dzialy[p.dzial]))} · <span class="tbad">${zleOpis(st.q[id])}</span></small></li>`; }).join('')}</ul></section>`;
+  };
+  const opis = `Pytania, na które odpowiadasz źle częściej niż w ${Math.round(L.PROBLEM_PROG * 100)}% przypadków, po co najmniej ${L.PROBLEM_MIN} próbach. Zostają też w swoich działach. Pytanie wypada stąd, gdy odsetek złych odpowiedzi spadnie do ${Math.round(L.PROBLEM_PROG * 100)}%.`;
+  if (!ids.length) return `${gora('Start', '#/')}<main><div><h1 class="duzy" tabindex="-1">Problematyczne</h1><p style="margin-top:8px">${opis}</p></div><p>Na razie nie ma takich pytań.</p></main>${nav('Start')}`;
+  return `${gora('Start', '#/')}<form data-f="problem" style="display:contents"><main><div><h1 class="duzy" tabindex="-1">Problematyczne</h1><p style="margin-top:8px">${opis}</p></div>
+  <div id="ile">${wyborIlosci(ids.length)}</div><label class="przel">Losowa kolejność<input type="checkbox" name="losowo"></label><p class="maly" style="padding:0;margin-top:-14px">Bez losowania najpierw te z najwyższym odsetkiem złych odpowiedzi.</p>
+  ${lista('cmk')}${lista('dod')}</main><div class="dol"><button class="btn g">Ucz się: ${ids.length} ${pyt(ids.length)}</button></div></form>`;
+}
+
 function ekranStart() {
   const t = Date.now(), c = L.policz(wszystkie(), st.q, t);
   const karta = (z, opis) => {
@@ -112,7 +134,7 @@ function ekranStart() {
     <span class="licz"><span><b style="color:var(--acc)">${k.opanowane}</b> z ${k.razem} opanowane</span><span><b>${k.powtorka}</b> do powtórki</span></span></span></a></li>`;
   };
   return `<header class="hero">${FALE}<div><h1 tabindex="-1">Kapitan żeglugi wielkiej</h1><p>${c.opanowane} z ${c.razem} pytań opanowane</p></div></header>
-  <main>${kartaSesji()}<ul class="karty">${karta('cmk', 'Urzędowa baza pytań egzaminacyjnych CMK, 6 działów')}${karta('dod', 'Z aplikacji Baza Pytań: kapitańskie spoza CMK, dział pokładowy, angielski')}</ul>
+  <main>${kartaSesji()}<ul class="karty">${karta('cmk', 'Urzędowa baza pytań egzaminacyjnych CMK, 6 działów')}${karta('dod', 'Z aplikacji Baza Pytań: kapitańskie spoza CMK, dział pokładowy, angielski')}${kartaProblem()}</ul>
   ${instalacja ? '<button class="btn" data-a="instaluj">Dodaj do ekranu głównego</button>' : ''}</main>${nav('Start')}`;
 }
 
@@ -268,7 +290,7 @@ function rysuj(zostan = false) {
   const y = scrollY;
   // Stare adresy #/dzial/3 i #/egzamin dotyczą pytań CMK.
   const z = /^\d+$/.test(cz[1] || '') ? 'cmk' : cz[1], w = /^\d+$/.test(cz[1] || '') ? cz[1] : cz[2];
-  const html = cz[0] === 'synchronizacja' ? ekranSynchronizacja() : cz[0] === 'odblokuj' ? ekranOdblokuj() : cz[0] === 'z' ? ekranZestaw(z) : cz[0] === 'dzial' ? ekranDzial(z, +w) : cz[0] === 'egzamin' ? ekranEgzamin(z || 'cmk') : cz[0] === 'sesja' ? ekranSesja() : cz[0] === 'wynik' ? ekranWynik(+cz[1]) : cz[0] === 'bledy' ? ekranBledy() : cz[0] === 'postepy' ? ekranPostepy() : ekranStart();
+  const html = cz[0] === 'problematyczne' ? ekranProblematyczne() : cz[0] === 'synchronizacja' ? ekranSynchronizacja() : cz[0] === 'odblokuj' ? ekranOdblokuj() : cz[0] === 'z' ? ekranZestaw(z) : cz[0] === 'dzial' ? ekranDzial(z, +w) : cz[0] === 'egzamin' ? ekranEgzamin(z || 'cmk') : cz[0] === 'sesja' ? ekranSesja() : cz[0] === 'wynik' ? ekranWynik(+cz[1]) : cz[0] === 'bledy' ? ekranBledy() : cz[0] === 'postepy' ? ekranPostepy() : ekranStart();
   app.innerHTML = html + (zapisBlad ? '<p role="alert" class="ostrz" style="margin:0 16px 16px">Nie udało się zapisać postępów. Pamięć telefonu może być pełna albo przeglądarka działa w trybie prywatnym.</p>' : '');
   if (zostan) scrollTo(0, y); else { scrollTo(0, 0); if (poprzedni) app.querySelector('h1')?.focus({ preventScroll: true }); }
   poprzedni = h;
@@ -337,6 +359,7 @@ app.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (e.target.dataset.f === 'haslo') return odblokuj(e.target);
   if (e.target.dataset.f === 'token') return polacz(e.target);
+  if (e.target.dataset.f === 'problem') { const d = new FormData(e.target), ids = problemy(); return start('nauka', 'Problematyczne', (d.has('losowo') ? L.tasuj(ids) : ids).slice(0, +d.get('ile')), '#/problematyczne'); }
   const f = e.target, d = new FormData(f), z = zakres(f.dataset.z, f.dataset.f === 'dzial' ? f.dataset.w : d.get('zakres'));
   const tryb = d.get('tryb') || 'egzamin', losowo = f.dataset.f === 'egzamin' || d.has('losowo');
   start(tryb === 'egzamin' ? 'egzamin' : 'nauka', z.tytul, L.wybierz({ ids: z.ids, q: st.q, tryb, ile: +d.get('ile'), losowo, teraz: Date.now() }), location.hash);

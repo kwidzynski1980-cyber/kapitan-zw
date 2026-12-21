@@ -179,3 +179,12 @@ export async function zaszyfruj(obiekt, haslo, sol) {
   const szyfr = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, k, gz));
   return new Uint8Array([...new TextEncoder().encode(MAGIA), ...sol, ...iv, ...szyfr]);
 }
+
+// ---------- pytania problematyczne ----------
+// Pytanie jest problematyczne, gdy po co najmniej 5 odpowiedziach złe stanowią więcej niż 30%. Zostaje też w swoim dziale.
+export const PROBLEM_MIN = 5, PROBLEM_PROG = 0.3;
+export const procentZlych = (w) => (w && w.ok + w.zle ? w.zle / (w.ok + w.zle) : 0);
+export const czyProblem = (w) => !!w && w.ok + w.zle >= PROBLEM_MIN && procentZlych(w) > PROBLEM_PROG;
+// Najtrudniejsze najpierw: najwyższy odsetek złych, przy remisie więcej prób.
+export const problematyczne = (ids, q) => ids.filter((id) => czyProblem(q[id]))
+  .sort((a, b) => procentZlych(q[b]) - procentZlych(q[a]) || (q[b].ok + q[b].zle) - (q[a].ok + q[a].zle));
