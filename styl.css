@@ -83,3 +83,11 @@ dialog{border:0;border-radius:14px;padding:20px;max-width:340px;width:calc(100% 
 .pole input[type=password]{text-transform:none;letter-spacing:0}
 .obraz.flaga{background:none;border:0;padding:4px 0}.flg{display:block;flex:none}.obraz .flg{margin:0 auto;max-width:100%;height:auto}
 .o .flg{margin-top:-2px}.blad .l .flg{display:inline-block;vertical-align:middle}.mflg .flg{display:inline-block;vertical-align:-6px;margin-left:4px}
+.noc,.dzien{display:block;max-width:100%;height:auto;border-radius:8px;flex:none}.obraz.flaga .noc,.obraz.flaga .dzien{margin:0 auto}.noc{border:1px solid var(--line)}
+.odp.dwa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.dwa .o{flex-direction:column;gap:6px;padding:10px}.dwa .o>span{width:100%;flex:none}.dwa .o .noc,.dwa .o .dzien{width:100%}
+.mflg .noc,.mflg .dzien,.blad .l .noc,.blad .l .dzien{display:inline-block;vertical-align:middle;margin-left:4px}
+.wyj{display:flex;flex-direction:column;gap:10px;font-size:16px}.blad .wyj{margin-top:8px;font-size:15px}.wyj b{font-weight:600}.wyj .link{display:flex;align-items:center}
+.rys{margin:0}.rys img{display:block;max-width:100%;max-height:380px;border-radius:8px;border:1px solid var(--line)}.rys figcaption,.widoki figcaption{margin-top:6px;font-size:14px;color:var(--mut)}
+.widoki{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.widoki figure{margin:0}.widoki figure:only-child{grid-column:1/-1}.widoki .noc{width:100%}
+@keyframes blysk{0%,35%{opacity:1}45%,100%{opacity:.12}}.blysk{animation:blysk .8s infinite}
+@media (prefers-reduced-motion:reduce){.blysk{animation:none}}

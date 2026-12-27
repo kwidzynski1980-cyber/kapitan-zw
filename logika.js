@@ -4,7 +4,7 @@ export const PROG = 0.6;
 const PRZERWY = [2, 5, 12, 30, 60]; // dni do kolejnej powtórki po kolejnych poprawnych odpowiedziach
 
 // Dwa zestawy: CMK (urzędowa baza, id "1-5") i dodatkowe z aplikacji Baza Pytań (id "d123").
-export function zbudujBaze(cmk, dod, flagi = []) {
+export function zbudujBaze(cmk, dod, flagi = [], swiatla = []) {
   const pytania = {}, zestawy = {};
   const dodaj = (z, nazwa, json, grupa, skrot, id) => {
     const dzialy = json.map((d, i) => {
@@ -16,7 +16,32 @@ export function zbudujBaze(cmk, dod, flagi = []) {
   dodaj('cmk', 'Pytania CMK', cmk, (d, i) => `Funkcja ${i < 3 ? 1 : 2}`, () => '', (d, i, p) => `${i + 1}-${p.nr}`);
   dodaj('dod', 'Pytania dodatkowe', dod || [], (d) => d.grupa, (d) => d.skrot, (d, i, p) => `d${p.id}`);
   dodaj('flagi', 'Alfabet flagowy', flagi, () => 'Międzynarodowy Kod Sygnałowy', () => '', (d, i, p) => p.id);
+  dodaj('swiatla', 'Światła statków', swiatla, () => 'COLREG, prawidła 23–30', () => '', (d, i, p) => p.id);
   return { zestawy, pytania };
+}
+
+// Niektóre odpowiedzi w bazie mają wpisane „a) ”; przy zmiennej kolejności myliłoby się to z literą na przycisku.
+export const bezLitery = (p, l) => { const t = p.odpowiedzi[l].trimStart(); return t.toLowerCase().startsWith(`${l.toLowerCase()})`) ? t.slice(2).trimStart() : p.odpowiedzi[l]; };
+// Kolejność wyświetlania odpowiedzi: litery z klucza ustawione losowo, np. „CADB”. Zapis postępów i klucz zostają przy literach z bazy.
+// „A i B są poprawne” wskazuje litery, więc takie pytanie zostaje bez zmian; „żadne z powyższych” zostaje na swoim miejscu.
+const LITERY_W_TRESCI = /(?:^|[\s(])[a-c] (?:i|oraz|lub|and|or) (?:pkt )?[b-e](?=$|[\s).,])/i, LITERY_RAZEM = /^[A-E]i[A-E]$/;
+const NA_MIEJSCU = /powyższ|(?:of|the) (?:the )?above$|z wymienionych|wszystkie odpowiedzi/i, OBA = /^(?:obie|oba|obydw\S*|both)(?=\s)/i;
+export function kolejnosc(p, los = Math.random) {
+  const l = Object.keys(p.odpowiedzi), t = (x) => p.odpowiedzi[x].trim();
+  // Gdy litery są we wszystkich odpowiedziach, dotyczą listy w treści pytania i kolejność można zmieniać. „Kategorie A i B” to nazwy, nie odpowiedzi.
+  const litery = l.filter((x) => (LITERY_W_TRESCI.test(t(x)) || LITERY_RAZEM.test(t(x))) && !/kategori/i.test(t(x)));
+  if (litery.length && litery.length < l.length) return l.join('');
+  const oba = l.filter((x) => OBA.test(t(x))), stoi = (x) => NA_MIEJSCU.test(t(x)) || (oba.length === 1 && oba[0] === x && x === l.at(-1));
+  const ruchome = l.filter((x) => !stoi(x));
+  for (let i = ruchome.length - 1; i > 0; i--) { const j = Math.floor(los() * (i + 1)); [ruchome[i], ruchome[j]] = [ruchome[j], ruchome[i]]; }
+  return l.map((x) => (stoi(x) ? x : ruchome.shift())).join('');
+}
+
+// Inna kolejność niż poprzednio; przy pytaniach, których nie wolno tasować, zostaje ta sama.
+export function nowaKolejnosc(p, poprzednia, los = Math.random) {
+  let k = kolejnosc(p, los);
+  for (let i = 0; k === poprzednia && i < 30; i++) k = kolejnosc(p, los);
+  return k;
 }
 
 export const pustyStan = (teraz = Date.now()) => ({ v: 1, q: {}, egzaminy: [], sesja: null, ostatnia: null, motyw: 'auto', stat: { czas: 0, odp: 0, od: teraz }, inne: {}, reset: 0 });

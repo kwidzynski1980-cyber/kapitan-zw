@@ -1,5 +1,6 @@
 import * as L from './logika.js';
 import { svgFlagi, pytaniaFlag } from './flagi.js';
+import * as S from './swiatla.js';
 
 const KLUCZ = 'kapitan-zw-1', KLUCZ_DOD = 'kapitan-zw-dod', KLUCZ_SYNC = 'kapitan-zw-sync', KLUCZ_URZ = 'kapitan-zw-urz';
 const PLIK_SYNC = 'postepy-kapitan-zw.json', OPIS_SYNC = 'Kapitan żeglugi wielkiej: postępy nauki (aplikacja kapitan-zw)';
@@ -11,7 +12,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const pyt = (n) => L.odmiana(n, 'pytanie', 'pytania', 'pytań');
 const odpow = (n) => L.odmiana(n, 'odpowiedź', 'odpowiedzi', 'odpowiedzi');
 
-const FLAGI = pytaniaFlag();
+const FLAGI = pytaniaFlag(), SWIATLA = S.pytaniaSwiatel();
 let zmiany = false, baza, st, cmkJson, dodBufor = null, dodOtwarte = false, obrazyUrl = {}, instalacja = null, ostatniTyk = Date.now(), aktywnosc = Date.now(), ostatniZapis = Date.now(), zapisBlad = false;
 
 // ---------- zapis ----------
@@ -41,10 +42,18 @@ const tor = (c, maly) => `<div class="tor${maly ? ' c' : ''}"><i style="width:${
 const FALE = '<svg aria-hidden="true" width="390" height="190" viewBox="0 0 390 190" fill="none"><path d="M390 0H236c-14 26 8 42 34 50 34 10 30 40 58 54 22 11 44 6 62 2z" fill="var(--sea2)"/><path d="M390 0H300c-6 18 12 24 28 30 24 9 26 30 62 34z" fill="var(--sand)"/><path d="M206 0c-16 34 10 56 42 66 34 11 28 42 62 58 30 13 56 8 80 2M170 0c-18 44 14 72 52 84 36 12 34 44 72 60 34 13 66 8 96 2" stroke="var(--mut)" stroke-opacity=".45"/></svg>';
 const trescOdp = (t) => (t.trim() ? esc(t) : '<i>brak treści w materiale źródłowym</i>');
 // W pytaniach „Która flaga oznacza…” odpowiedzią jest litera, a pokazujemy jej flagę.
-const odpTresc = (p, l, szer = 96) => (p.odpFlagi ? svgFlagi(p.odpowiedzi[l], szer, 'Flaga') : trescOdp(p.odpowiedzi[l]));
-const obraz = (p) => (p.flaga ? `<figure class="obraz flaga">${svgFlagi(p.flaga, 150, 'Flaga z pytania')}</figure>`
+const noc = ([id, str], szer, opis) => S.svgNoc(S.widok(S.statek(id), str), szer, opis);
+const odpTresc = (p, l, szer = 96) => (p.odpFlagi ? svgFlagi(p.odpowiedzi[l], szer, 'Flaga') : p.odpNoc ? noc(p.odpowiedzi[l].split(' '), szer * 1.35, 'Światła') : p.odpZnak ? S.svgZnak(p.odpowiedzi[l], szer * 1.35, 'Znak dzienny') : trescOdp(L.bezLitery(p, l)));
+const obraz = (p) => (p.noc ? `<figure class="obraz flaga">${noc(p.noc, 340, 'Światła z pytania')}</figure>` : p.znak ? `<figure class="obraz flaga">${S.svgZnak(p.znak, 240, 'Znak dzienny z pytania')}</figure>` : p.flaga ? `<figure class="obraz flaga">${svgFlagi(p.flaga, 150, 'Flaga z pytania')}</figure>`
   : p.obraz && obrazyUrl[p.obraz] ? `<figure class="obraz"><img src="${obrazyUrl[p.obraz]}" alt="Rysunek do pytania"></figure>` : '');
-const tytulPyt = (p) => `${esc(p.tresc)}${p.flaga ? ` <span class="mflg">${svgFlagi(p.flaga, 36)}</span>` : ''}`;
+const tytulPyt = (p) => `${esc(p.tresc)}${p.flaga ? ` <span class="mflg">${svgFlagi(p.flaga, 36)}</span>` : p.noc ? ` <span class="mflg">${noc(p.noc, 60)}</span>` : p.znak ? ` <span class="mflg">${S.svgZnak(p.znak, 60)}</span>` : ''}`;
+const rysunek = (s) => (S.BEZ_RYSUNKU.includes(s.id) ? '' : `<figure class="rys"><img src="swiatla/${s.id}.webp" alt="${esc(s.nazwa)}: rysunek statku ze światłami" loading="lazy"><figcaption>${S.UWAGA_RYSUNKU[s.id] ? `${S.UWAGA_RYSUNKU[s.id]} ` : ''}Rysunek: US Coast Guard, domena publiczna.</figcaption></figure>`);
+// Wyjaśnienie po odpowiedzi; na liście wyników bez rysunku, żeby lista była krótka.
+function wyjasnienie(p, zRysunkiem) {
+  if (!p.statek) return '';
+  const s = S.statek(p.statek), dzien = p.znak || p.odpZnak;
+  return `<section class="wyj"><p><b>Prawidło ${s.praw}.</b> ${dzien ? `Znak dzienny: ${S.OPIS_ZNAKU[S.kluczZnaku(s)]}.` : esc(s.opis)}</p>${zRysunkiem ? `${rysunek(s)}<a class="link" href="#/karta/${s.id}">Zobacz kartę: ${esc(s.nazwa)}</a>` : ''}</section>`;
+}
 const pelnaNazwa = (d) => (d.skrot ? `${d.nazwa} · ${d.skrot}` : d.nazwa);
 
 function ostrzezenie(p) {
@@ -52,7 +61,7 @@ function ostrzezenie(p) {
   const poch = p.pochodzenie ? `<p class="poch">${ik('info', 18)}<span>${esc(p.pochodzenie)}</span></p>` : '';
   if (!o) return poch;
   const t = o.poziom === 'dyskusyjne' ? 'Odpowiedź dyskusyjna' : 'Klucz może być błędny';
-  return `<section class="ostrz" aria-label="Ostrzeżenie">${ik('uwaga')}<div><b>${t}</b><p>${esc(o.tekst)}</p><p>${o.sugerowana ? `Sugerowana odpowiedź: <b>${o.sugerowana}</b>. ` : ''}Punkt liczymy według klucza.</p></div></section>${poch}`;
+  return `<section class="ostrz" aria-label="Ostrzeżenie">${ik('uwaga')}<div><b>${t}</b><p>${esc(o.tekst)}</p><p>${o.sugerowana ? `Sugerowana odpowiedź: <b>${esc(L.bezLitery(p, o.sugerowana))}</b>${/[.!?]$/.test(p.odpowiedzi[o.sugerowana].trim()) ? '' : '.'} ` : ''}Punkt liczymy według klucza.</p></div></section>${poch}`;
 }
 
 function pytaj(tytul, tekst, tak, nie = 'Anuluj') {
@@ -67,7 +76,7 @@ function pytaj(tytul, tekst, tak, nie = 'Anuluj') {
 
 // ---------- zestawy, zakresy i sesje ----------
 const Z = (z) => baza.zestawy[z] || baza.zestawy.cmk;
-const ZESTAWY = ['cmk', 'dod', 'flagi'];
+const ZESTAWY = ['cmk', 'dod', 'flagi', 'swiatla'];
 const wszystkie = () => ZESTAWY.flatMap((z) => baza.zestawy[z].ids);
 // Zakres: "all", "g0" (grupa) albo numer działu w zestawie.
 function zakres(z, w) {
@@ -84,7 +93,10 @@ const doPowtorki = (ids) => ids.filter((id) => L.status(st.q[id], Date.now()) ==
 async function start(rodzaj, tytul, ids, powrot) {
   if (!ids.length) return;
   if (st.sesja?.rodzaj === 'egzamin' && !(await pytaj('Porzucić egzamin?', `Masz niedokończony egzamin: ${st.sesja.tytul}. Jego odpowiedzi przepadną.`, 'Porzuć'))) return;
-  st.sesja = { rodzaj, tytul, powrot, ids, i: 0, odp: {}, flagi: [], czas: 0 };
+  // Ostatnia kolejność odpowiedzi zostaje tylko na tym urządzeniu, nie jest synchronizowana.
+  const kol = Object.fromEntries(ids.map((id) => [id, L.nowaKolejnosc(baza.pytania[id], st.kol?.[id])]));
+  st.kol = { ...st.kol, ...kol };
+  st.sesja = { rodzaj, tytul, powrot, ids, i: 0, odp: {}, flagi: [], czas: 0, kol };
   ostatniTyk = aktywnosc = Date.now();
   zapisz();
   if (location.hash === '#/sesja') rysuj(); else if (/^#\/wynik/.test(location.hash)) location.replace('#/sesja'); else location.hash = '#/sesja';
@@ -141,7 +153,7 @@ function ekranStart() {
     <span class="licz"><span><b style="color:var(--acc)">${k.opanowane}</b> z ${k.razem} opanowane</span><span><b>${k.powtorka}</b> do powtórki</span></span></span></a></li>`;
   };
   return `<header class="hero">${FALE}<div><h1 tabindex="-1">Kapitan żeglugi wielkiej</h1><p>${c.opanowane} z ${c.razem} pytań opanowane</p></div></header>
-  <main>${kartaSesji()}<ul class="karty">${karta('cmk', 'Urzędowa baza pytań egzaminacyjnych CMK, 6 działów')}${karta('dod', 'Z aplikacji Baza Pytań: kapitańskie spoza CMK, dział pokładowy, angielski')}${karta('flagi', 'Międzynarodowy Kod Sygnałowy: 26 flag, ich znaczenia i rozpoznawanie')}${kartaProblem()}</ul>
+  <main>${kartaSesji()}<ul class="karty">${karta('cmk', 'Urzędowa baza pytań egzaminacyjnych CMK, 6 działów')}${karta('dod', 'Z aplikacji Baza Pytań: kapitańskie spoza CMK, dział pokładowy, angielski')}${karta('flagi', 'Międzynarodowy Kod Sygnałowy: 26 flag, ich znaczenia i rozpoznawanie')}${karta('swiatla', 'Karty statków i test: światła w nocy i znaki dzienne według COLREG')}${kartaProblem()}</ul>
   ${instalacja ? '<button class="btn" data-a="instaluj">Dodaj do ekranu głównego</button>' : ''}</main>${nav('Start')}`;
 }
 
@@ -160,9 +172,28 @@ function ekranZestaw(z) {
     return `<li><a class="wiersz" href="#/dzial/${zs.z}/${d.i}"><span><span class="para"><b>${esc(d.nazwa)}</b><span aria-label="${k.opanowane} z ${k.razem} opanowane">${k.opanowane} / ${k.razem}</span></span>${tor(k, true)}</span>${ik('dalej', 20)}</a></li>`;
   }).join('')}</ul></section>`;
   const uwaga = zs.z === 'dod' ? '<p class="poch">' + ik('info', 18) + '<span>Część kluczy w tym zestawie ustaliły modele AI, a część pytań ułożyło AI. Przy takich pytaniach pokazujemy to po odpowiedzi.</span></p>' : '';
-  return `${gora('Start', '#/')}<main><div><h1 class="duzy" tabindex="-1">${zs.nazwa}</h1><p style="margin-top:6px;font-size:17px">${c.opanowane} z ${c.razem} pytań opanowane</p></div>${uwaga}${kartaSesji()}
+  const karty = zs.z === 'swiatla' ? `<a class="btn" href="#/karty">Karty statków do nauki (${S.STATKI.length})</a>` : '';
+  return `${gora('Start', '#/')}<main><div><h1 class="duzy" tabindex="-1">${zs.nazwa}</h1><p style="margin-top:6px;font-size:17px">${c.opanowane} z ${c.razem} pytań opanowane</p></div>${uwaga}${kartaSesji()}${karty}
   <div class="rzad"><a class="btn g" href="#/egzamin/${zs.z}">Egzamin próbny</a><button class="btn" data-a="powtorka" data-z="${zs.z}"${c.powtorka ? '' : ' disabled'}>Powtórka: ${c.powtorka}</button></div>
   ${zs.grupy.map(grupa).join('')}</main>${nav('Start')}`;
+}
+
+function ekranKarty() {
+  const grupy = [...new Set(S.STATKI.map((s) => s.grupa))];
+  return `${gora('Światła statków', '#/z/swiatla')}<main><div><h1 class="duzy" tabindex="-1">Karty statków</h1><p style="margin-top:8px">Światła widziane z różnych stron, znak dzienny i numer prawidła.</p></div>
+  ${grupy.map((g) => `<section class="grupa full"><h2>${esc(g)}</h2><ul class="lista">${S.STATKI.filter((s) => s.grupa === g).map((s) => `<li><a class="wiersz" href="#/karta/${s.id}">${noc([s.id, S.stronyStatku(s)[0]], 84)}<span><b style="font-weight:600">${esc(s.nazwa)}</b></span>${ik('dalej', 20)}</a></li>`).join('')}</ul></section>`).join('')}</main>${nav('Start')}`;
+}
+
+function ekranKarta(id) {
+  const i = S.STATKI.findIndex((s) => s.id === id), s = S.STATKI[i];
+  if (!s) return ekranKarty();
+  const dookola = S.tylkoDookolne(s) && !s.strony, k = S.kluczZnaku(s), pop = S.STATKI[i - 1], nast = S.STATKI[i + 1];
+  const blysk = s.sw.some((l) => l.blysk) ? '<p class="maly" style="padding:0">Przerywana obwódka oznacza światło błyskowe.</p>' : '';
+  return `${gora('Karty statków', '#/karty', `<div class="p">${i + 1} z ${S.STATKI.length}</div>`)}<main><div><p class="maly" style="padding:0 0 4px">${esc(s.grupa)} · prawidło ${s.praw}</p><h1 class="duzy" style="font-size:26px" tabindex="-1">${esc(s.nazwa)}</h1></div>
+  <div class="widoki">${S.stronyStatku(s).map((x) => `<figure>${noc([s.id, x], 340, `Światła, widok ${S.STRONY[x]}`)}<figcaption>${dookola ? 'Widoczne ze wszystkich stron. Rysunek z lewej burty.' : `Widok ${S.STRONY[x]}`}</figcaption></figure>`).join('')}</div>${blysk}
+  <section><h2 class="s">W nocy</h2><p style="margin-top:6px">${esc(s.opis)}</p></section>
+  ${k ? `<section><h2 class="s">W dzień</h2><p style="margin:6px 0 10px">Znak: ${S.OPIS_ZNAKU[k]}.</p>${S.svgZnak(k, 200, 'Znak dzienny')}</section>` : ''}
+  ${rysunek(s)}</main><div class="dol"><div class="rzad">${pop ? `<a class="btn" href="#/karta/${pop.id}">Poprzednia</a>` : ''}${nast ? `<a class="btn g" href="#/karta/${nast.id}">Następna</a>` : '<a class="btn g" href="#/z/swiatla">Do pytań</a>'}</div></div>`;
 }
 
 function wyborIlosci(max) {
@@ -198,11 +229,12 @@ function ekranSesja() {
   if (!s) return ekranStart();
   const id = s.ids[s.i], p = baza.pytania[id], odp = s.odp[id], egz = s.rodzaj === 'egzamin', ost = s.i === s.ids.length - 1;
   const pokaz = !egz && !!odp;
-  const opcje = Object.entries(p.odpowiedzi).map(([l, t]) => {
+  const opcje = [...(s.kol?.[id] || Object.keys(p.odpowiedzi).join(''))].map((l, nr) => {
+    const t = p.odpowiedzi[l];
     let k = '', em = '';
     if (egz && odp === l) k = 'wyb';
     if (pokaz && l === p.klucz) { k = 'ok'; em = `✓ ${p.ostrzezenie || p.pochodzenie ? 'Odpowiedź według klucza' : 'Poprawna odpowiedź'}`; } else if (pokaz && l === odp) { k = 'zle'; em = '✕ Twoja odpowiedź'; }
-    return `<button type="button" class="o ${k}" data-a="odp" data-l="${l}"${egz ? ` aria-pressed="${odp === l}"` : ''}${pokaz || !t.trim() ? ' disabled' : ''}><b>${l}</b><span>${odpTresc(p, l)}${em ? `<em>${em}</em>` : ''}</span></button>`;
+    return `<button type="button" class="o ${k}" data-a="odp" data-l="${l}"${egz ? ` aria-pressed="${odp === l}"` : ''}${pokaz || !t.trim() ? ' disabled' : ''}><b>${'ABCD'[nr]}</b><span>${odpTresc(p, l)}${em ? `<em>${em}</em>` : ''}</span></button>`;
   }).join('');
   const pas = `<div class="pasek" role="progressbar" aria-label="Postęp" aria-valuemin="1" aria-valuemax="${s.ids.length}" aria-valuenow="${s.i + 1}"><i style="width:${(100 * (s.i + 1)) / s.ids.length}%"></i></div>`;
   const dzial = pelnaNazwa(Z(p.z).dzialy[p.dzial]);
@@ -210,7 +242,7 @@ function ekranSesja() {
   if (egz) {
     const f = s.flagi.includes(id);
     return `<header class="gora egz"><div class="t">Egzamin próbny<small>${esc(dzial)}</small></div><div class="p"><b>${s.i + 1} z ${s.ids.length}</b>czas <span id="czas">${L.czas(s.czas)}</span></div></header>${pas}
-    <main>${tresc}<div class="odp">${opcje}</div><div><button type="button" class="chip" data-a="flaga" aria-pressed="${f}">${ik('flaga', 18)}${f ? 'Oznaczone' : 'Oznacz'}</button></div>
+    <main>${tresc}<div class="odp${p.odpNoc || p.odpZnak ? ' dwa' : ''}">${opcje}</div><div><button type="button" class="chip" data-a="flaga" aria-pressed="${f}">${ik('flaga', 18)}${f ? 'Oznaczone' : 'Oznacz'}</button></div>
     <section aria-label="Numery pytań" class="siatka">${s.ids.map((x, k) => `<button type="button" data-a="skok" data-i="${k}" class="${s.odp[x] ? 'jest' : ''}${s.flagi.includes(x) ? ' fl' : ''}" aria-label="Pytanie ${k + 1}${s.odp[x] ? ', z odpowiedzią' : ''}${s.flagi.includes(x) ? ', oznaczone' : ''}"${k === s.i ? ' aria-current="true"' : ''}>${k + 1}</button>`).join('')}</section></main>
     <div class="dol"><div class="rzad"><button class="btn${ost ? ' g' : ''}" data-a="koniec">Zakończ</button>${ost ? '' : '<button class="btn g" data-a="nast">Dalej</button>'}</div></div>`;
   }
@@ -219,13 +251,13 @@ function ekranSesja() {
     const dni = Math.round((st.q[id].t - Date.now()) / L.DZIEN);
     info = odp === p.klucz ? `Dobrze. Pytanie wróci za ${dni} dni.` : 'Pytanie trafiło do powtórki.';
   }
-  return `${gora(dzial, s.powrot, `<div class="p">${s.i + 1} z ${s.ids.length}</div>`)}${pas}<main>${tresc}<div class="odp">${opcje}</div>${pokaz ? ostrzezenie(p) : ''}</main>
+  return `${gora(dzial, s.powrot, `<div class="p">${s.i + 1} z ${s.ids.length}</div>`)}${pas}<main>${tresc}<div class="odp${p.odpNoc || p.odpZnak ? ' dwa' : ''}">${opcje}</div>${pokaz ? ostrzezenie(p) + wyjasnienie(p, true) : ''}</main>
   <div class="dol"><p role="status">${info}</p><button class="btn g" data-a="${ost ? 'koniec' : 'nast'}"${pokaz ? '' : ' disabled'}>${ost ? 'Zakończ' : 'Następne pytanie'}</button></div>`;
 }
 
 function pozycja(id, odp) {
   const p = baza.pytania[id], o = odp?.[id];
-  return `<li class="blad"><h3>${esc(p.tresc)}</h3>${obraz(p)}${o === p.klucz ? '' : `<div class="l tbad">${ik('x', 18)}<span>${odp ? (o ? `${o}. ${odpTresc(p, o, 60)}` : 'Brak odpowiedzi') : ''}</span></div>`}<div class="l tok">${ik('ok', 18)}<span>${p.klucz}. ${odpTresc(p, p.klucz, 60)}</span></div>${ostrzezenie(p)}</li>`;
+  return `<li class="blad"><h3>${esc(p.tresc)}</h3>${obraz(p)}${o === p.klucz ? '' : `<div class="l tbad">${ik('x', 18)}<span>${odp ? (o ? odpTresc(p, o, 60) : 'Brak odpowiedzi') : ''}</span></div>`}<div class="l tok">${ik('ok', 18)}<span>${odpTresc(p, p.klucz, 60)}</span></div>${ostrzezenie(p)}${wyjasnienie(p)}</li>`;
 }
 
 let pokazWszystkie = false;
@@ -281,7 +313,8 @@ function ekranPostepy() {
   <p class="maly" style="padding:8px 0 0">${suma.urz > 1 ? `Suma z ${suma.urz} urządzeń. ` : ''}Czas liczony od ${dataRok.format(st.stat.od)}, tylko przy otwartym pytaniu.</p></section>
   <section><h2 class="s" style="margin-bottom:12px">Pytania CMK</h2><ul class="stos">${Z('cmk').dzialy.map((d) => pasek(d.nazwa, d.ids)).join('')}</ul></section>
   ${dodOtwarte ? `<section><h2 class="s" style="margin-bottom:12px">Pytania dodatkowe</h2><ul class="stos">${Z('dod').grupy.map((g, k) => pasek(g, zakres('dod', `g${k}`).ids)).join('')}</ul></section>` : ''}
-  <section><h2 class="s" style="margin-bottom:12px">Alfabet flagowy</h2><ul class="stos">${Z('flagi').dzialy.map((d) => pasek(d.nazwa, d.ids)).join('')}</ul></section><section>
+  <section><h2 class="s" style="margin-bottom:12px">Alfabet flagowy</h2><ul class="stos">${Z('flagi').dzialy.map((d) => pasek(d.nazwa, d.ids)).join('')}</ul></section>
+  <section><h2 class="s" style="margin-bottom:12px">Światła statków</h2><ul class="stos">${Z('swiatla').dzialy.map((d) => pasek(d.nazwa, d.ids)).join('')}</ul></section><section>
   <div class="leg"><span><i style="background:var(--acc)"></i>opanowane</span><span><i style="background:var(--sea2)"></i>do powtórki</span><span><i style="background:var(--track)"></i>nowe</span></div></section>
   <section class="full"><h2 class="s" style="padding:0 16px 9px">Ostatnie egzaminy próbne</h2>${widoczneEgzaminy().length ? `<ul class="lista">${widoczneEgzaminy().slice(0, 10).map((e) => { const w = L.wynik(e.ids, e.odp, baza.pytania); return `<li><a class="wiersz" href="#/wynik/${e.ts}"><span><b style="font-weight:600">${esc(e.tytul)}</b><br><small style="color:var(--mut);font-size:14px">${data.format(e.ts)}</small></span><span class="${w.zaliczony ? 'tok' : 'tbad'}" style="flex:none;text-align:right;font-weight:600">${w.procent}%<br><small style="font-size:14px">${w.zaliczony ? 'zaliczony' : 'niezaliczony'}</small></span>${ik('dalej', 20)}</a></li>`; }).join('')}</ul>` : '<p style="padding:0 16px">Nie masz jeszcze żadnego egzaminu.</p>'}</section>
   <fieldset><legend>Wygląd</legend><div class="ile" style="grid-template-columns:repeat(3,1fr)">${[['auto', 'Jak telefon'], ['jasny', 'Jasny'], ['ciemny', 'Ciemny']].map(([w, n]) => `<label><input type="radio" name="motyw" value="${w}"${st.motyw === w ? ' checked' : ''}>${n}</label>`).join('')}</div></fieldset>
@@ -298,7 +331,7 @@ function rysuj(zostan = false) {
   const y = scrollY;
   // Stare adresy #/dzial/3 i #/egzamin dotyczą pytań CMK.
   const z = /^\d+$/.test(cz[1] || '') ? 'cmk' : cz[1], w = /^\d+$/.test(cz[1] || '') ? cz[1] : cz[2];
-  const html = cz[0] === 'problematyczne' ? ekranProblematyczne() : cz[0] === 'synchronizacja' ? ekranSynchronizacja() : cz[0] === 'odblokuj' ? ekranOdblokuj() : cz[0] === 'z' ? ekranZestaw(z) : cz[0] === 'dzial' ? ekranDzial(z, +w) : cz[0] === 'egzamin' ? ekranEgzamin(z || 'cmk') : cz[0] === 'sesja' ? ekranSesja() : cz[0] === 'wynik' ? ekranWynik(+cz[1]) : cz[0] === 'bledy' ? ekranBledy() : cz[0] === 'postepy' ? ekranPostepy() : ekranStart();
+  const html = cz[0] === 'problematyczne' ? ekranProblematyczne() : cz[0] === 'synchronizacja' ? ekranSynchronizacja() : cz[0] === 'odblokuj' ? ekranOdblokuj() : cz[0] === 'karty' ? ekranKarty() : cz[0] === 'karta' ? ekranKarta(cz[1]) : cz[0] === 'z' ? ekranZestaw(z) : cz[0] === 'dzial' ? ekranDzial(z, +w) : cz[0] === 'egzamin' ? ekranEgzamin(z || 'cmk') : cz[0] === 'sesja' ? ekranSesja() : cz[0] === 'wynik' ? ekranWynik(+cz[1]) : cz[0] === 'bledy' ? ekranBledy() : cz[0] === 'postepy' ? ekranPostepy() : ekranStart();
   app.innerHTML = html + (zapisBlad ? '<p role="alert" class="ostrz" style="margin:0 16px 16px">Nie udało się zapisać postępów. Pamięć telefonu może być pełna albo przeglądarka działa w trybie prywatnym.</p>' : '');
   if (zostan) scrollTo(0, y); else { scrollTo(0, 0); if (poprzedni) app.querySelector('h1')?.focus({ preventScroll: true }); }
   poprzedni = h;
@@ -356,7 +389,7 @@ app.addEventListener('change', async (e) => {
   if (t.name === 'tryb') { const ids = zakres(f.dataset.z, f.dataset.w).ids; f.querySelector('#ile').innerHTML = wyborIlosci(t.value === 'bledy' ? L.policz(ids, st.q, Date.now()).bledy : ids.length); }
   if (t.id === 'plik' && t.files[0]) {
     let nowy;
-    try { nowy = L.wczytajKopie(await t.files[0].text(), (id) => znane(id) || /^d\d+$/.test(id)); } catch { t.value = ''; await pytaj('Nie można wczytać pliku', 'To nie jest kopia zapasowa z tej aplikacji.', 'OK', null); return; }
+    try { nowy = L.wczytajKopie(await t.files[0].text(), znaneSync); } catch { t.value = ''; await pytaj('Nie można wczytać pliku', 'To nie jest kopia zapasowa z tej aplikacji.', 'OK', null); return; }
     t.value = '';
     const n = Object.keys(nowy.q).length;
     if (await pytaj('Wczytać kopię?', `Kopia ma postępy dla ${n} pytań. ${sync ? 'Połączymy ją z postępami z synchronizacji.' : 'Zastąpi obecne postępy.'}`, 'Wczytaj')) { st = { ...nowy, inne: st.inne, reset: st.reset }; zapisz(); motyw(); rysuj(); synchronizuj(); }
@@ -392,7 +425,8 @@ document.addEventListener('visibilitychange', () => { if (document.hidden && st)
 // ---------- synchronizacja przez gist na GitHubie ----------
 let sync = (() => { try { return JSON.parse(localStorage.getItem(KLUCZ_SYNC)); } catch { return null; } })(), syncTrwa = false;
 const urz = localStorage.getItem(KLUCZ_URZ) || (() => { const x = Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => (b % 36).toString(36)).join(''); localStorage.setItem(KLUCZ_URZ, x); return x; })();
-const znaneSync = (id) => znane(id) || /^d\d+$/.test(id); // postępy z pytań dodatkowych zostają, nawet gdy są tu zablokowane
+// Zostają też postępy z pytań tu zablokowanych (dodatkowe) i z sekcji, które zna dopiero nowsza wersja na drugim urządzeniu.
+const znaneSync = (id) => znane(id) || /^[a-z]\d[\w-]{0,30}$/i.test(id);
 const zapiszSync = () => { try { if (sync) localStorage.setItem(KLUCZ_SYNC, JSON.stringify(sync)); } catch { /* brak miejsca */ } };
 
 async function gh(token, sciezka, opcje = {}) {
@@ -438,7 +472,7 @@ async function synchronizuj() {
   }
 }
 // Po synchronizacji odświeżamy tylko ekrany przeglądowe, żeby nie przerwać pytania ani formularza.
-function odswiez() { if (!okno.open && /^#\/(postepy|bledy|z\/(cmk|dod|flagi))?$/.test(location.hash || '#/')) rysuj(true); }
+function odswiez() { if (!okno.open && /^#\/(postepy|bledy|z\/(cmk|dod|flagi|swiatla))?$/.test(location.hash || '#/')) rysuj(true); }
 
 async function polacz(f) {
   const token = f.token.value.trim(), btn = f.querySelector('.btn');
@@ -460,7 +494,7 @@ function zbuduj(dod) {
   obrazyUrl = {};
   if (dod) for (const [n, b64] of Object.entries(dod.obrazki)) obrazyUrl[n] = URL.createObjectURL(new Blob([Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))], { type: 'image/png' }));
   dodOtwarte = !!dod;
-  baza = L.zbudujBaze(cmkJson, dod ? dod.pytania : [], FLAGI);
+  baza = L.zbudujBaze(cmkJson, dod ? dod.pytania : [], FLAGI, SWIATLA);
 }
 const b64 = (u8) => btoa(String.fromCharCode(...u8)), zB64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 async function otworzZapisanym() {

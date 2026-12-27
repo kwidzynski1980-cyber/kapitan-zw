@@ -1,8 +1,8 @@
 // WERSJA jest ustawiana przez: node przygotuj.mjs
-const WERSJA = '8f9fd76483';
+const WERSJA = '297b89bcff';
 const CACHE = `kapitan-${WERSJA}`, CZCIONKI = 'kapitan-czcionki-1';
 // PLIKI ustawia: node przygotuj.mjs
-const PLIKI = ["./","index.html","styl.css","aplikacja.js","logika.js","flagi.js","pytania.json","dodatkowe.bin","manifest.webmanifest","ikony/192.png","ikony/512.png"];
+const PLIKI = ["./","index.html","styl.css","aplikacja.js","logika.js","flagi.js","swiatla.js","pytania.json","dodatkowe.bin","manifest.webmanifest","ikony/192.png","ikony/512.png","swiatla/hol.webp","swiatla/hol200.webp","swiatla/holowany.webp","swiatla/holram.webp","swiatla/kot49.webp","swiatla/kot50.webp","swiatla/miel.webp","swiatla/miny.webp","swiatla/nap12.webp","swiatla/nap49.webp","swiatla/nap50.webp","swiatla/nuc.webp","swiatla/nucidz.webp","swiatla/nurek.webp","swiatla/pchacz.webp","swiatla/pilot.webp","swiatla/pilotkot.webp","swiatla/podusz.webp","swiatla/pogl.webp","swiatla/ram.webp","swiatla/ramkot.webp","swiatla/ryb.webp","swiatla/rybsiec.webp","swiatla/traw.webp","swiatla/trawstop.webp","swiatla/zagiel.webp","swiatla/zagielrg.webp","swiatla/zagsil.webp","swiatla/zan.webp"];
 const CSS = 'https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Barlow:wght@400;600&display=swap';
 
 // Czcionki są dodatkiem: ich brak nie może zablokować działania offline.
